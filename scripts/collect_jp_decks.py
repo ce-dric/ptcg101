@@ -40,6 +40,10 @@ _NUMBERED = re.compile(r"^MC_(\d+)_([A-Za-z0-9]+)$")
 _ENERGY = re.compile(r"^MC_([A-Z]+)_([A-Za-z0-9]+)$")
 _CARD_NUMBERED = re.compile(r"^MC-(\d{3})(?:-([A-Za-z0-9]+))?$")
 _CARD_ENERGY = re.compile(rf"^MC-({'|'.join(ENERGY_CODES)})(?:-([A-Za-z0-9]+))?$")
+_KANA = re.compile(r"[\u3040-\u30ff]")
+_HANGUL = re.compile(r"[가-힣]")
+_KOREAN_CATEGORIES = {"포켓몬", "트레이너스", "에너지"}
+_IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif")
 
 
 def card_id_from_official(official_id: str) -> str:
@@ -187,6 +191,22 @@ def transform_feed(raw: list[dict]) -> tuple[list[dict], list[dict], list[dict],
     return decks, cards, deck_cards, meta
 
 
+def require_korean_name(value: str, label: str) -> None:
+    """화면용 이름에 한글이 있고 가나가 없는지 본다."""
+    if not value or value != value.strip() or _KANA.search(value) or not _HANGUL.search(value):
+        raise ValueError(f"{label} 이름은 한국어여야 한다.")
+
+
+def _japanese_image_text(value: str) -> bool:
+    lowered = value.lower()
+    return "pokemon-card.com" in lowered or "pokecahack.com" in lowered
+
+
+def _image_file_url(value: str) -> bool:
+    path = value.lower().split("?", 1)[0]
+    return path.endswith(_IMAGE_SUFFIXES)
+
+
 def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict]) -> None:
     """화면으로 새면 안 되는 값과 장수 조건을 검사한다."""
     card_ids = [card["card_id"] for card in cards]
@@ -203,11 +223,8 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
     for deck in decks:
         if deck["series"] != SERIES:
             raise ValueError(f"{deck['deck_no']} series가 MC가 아니다.")
-        if deck["featured_pokemon"] != []:
-            raise ValueError(
-                f"{deck['deck_no']} featured_pokemon은 한국어 이름이 확정되기 전에는 "
-                "빈 배열이어야 한다."
-            )
+        for name in deck["featured_pokemon"]:
+            require_korean_name(name, deck["deck_no"])
         if deck["kr_deck_code"] is not None:
             raise ValueError(f"{deck['deck_no']} 덱 코드는 아직 검증 전이라 비워야 한다.")
         if deck["verification_status"] != "pending":
@@ -225,16 +242,22 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
 
     for card in cards:
         if card["name_ko"] is not None:
-            raise ValueError(f"{card['card_id']} name_ko는 한국 카드 DB 매핑 전이라 비워야 한다.")
+            require_korean_name(card["name_ko"], card["card_id"])
         if not card["name_ja"]:
             raise ValueError(f"{card['card_id']} name_ja가 없다.")
-        if card["image_url"] is not None or card["image_source"] is not None:
-            raise ValueError(f"{card['card_id']} 일본 카드 이미지 주소를 넣으면 안 된다.")
-        if card["image_permission"] != "pending":
-            raise ValueError(f"{card['card_id']} image_permission은 pending이어야 한다.")
+        if card["image_url"] is not None or card["image_permission"] != "pending":
+            raise ValueError(f"{card['card_id']} 이미지 주소는 이용 허락 전이라 비운다.")
+        source = card["image_source"] or ""
+        if source and (_japanese_image_text(source) or _image_file_url(source)):
+            raise ValueError(f"{card['card_id']}에 일본판 이미지 주소를 넣으면 안 된다.")
         if card["collection_no"] != collection_no_for(card["card_id"]):
             raise ValueError(f"{card['card_id']} collection_no가 규칙과 다르다.")
-        if card["category"] != category_for(card["card_id"]):
+        expected_category = category_for(card["card_id"])
+        category = card["category"]
+        if expected_category == "energy":
+            if category != "energy":
+                raise ValueError(f"{card['card_id']} 기본 에너지 category는 energy여야 한다.")
+        elif category not in (None, *_KOREAN_CATEGORIES):
             raise ValueError(f"{card['card_id']} category가 규칙과 다르다.")
 
     blob = json.dumps(
@@ -244,6 +267,58 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
     for snippet in FORBIDDEN_TEXT:
         if snippet in blob:
             raise ValueError(f"데이터에 들어가면 안 되는 문자열이 있다: {snippet}")
+
+
+def preserve_korean_fields(
+    cards: list[dict],
+    decks: list[dict],
+    deck_cards: list[dict],
+    out: Path,
+) -> None:
+    """다시 수집할 때 이미 확인한 한국어 이름과 출처를 유지한다.
+
+    이미지 파일 주소는 유지하지 않는다. name_ja가 바뀌면 이전 한국어 이름은 버린다.
+    """
+    cards_path = out / "cards.json"
+    if not cards_path.exists():
+        return
+    previous = {
+        item["card_id"]: item
+        for item in json.loads(cards_path.read_text(encoding="utf-8"))
+    }
+    for card in cards:
+        old = previous.get(card["card_id"])
+        if not old or old.get("name_ja") != card.get("name_ja"):
+            continue
+        name = old.get("name_ko")
+        if not isinstance(name, str):
+            continue
+        require_korean_name(name, card["card_id"])
+        card["name_ko"] = name
+        source = old.get("image_source")
+        if isinstance(source, str) and source.startswith("https://pokemoncard.co.kr/cards/detail/"):
+            if not _japanese_image_text(source) and not _image_file_url(source):
+                card["image_source"] = source
+        if card["category"] is None and old.get("category") in _KOREAN_CATEGORIES:
+            card["category"] = old["category"]
+
+    decks_path = out / "decks.json"
+    if not decks_path.exists():
+        return
+    previous_decks = {
+        item["deck_no"]: item
+        for item in json.loads(decks_path.read_text(encoding="utf-8"))
+    }
+    names_by_id = {card["card_id"]: card.get("name_ko") for card in cards}
+    for deck in decks:
+        old = previous_decks.get(deck["deck_no"])
+        if not old:
+            continue
+        group = next(item for item in deck_cards if item["deck_no"] == deck["deck_no"])
+        known = {names_by_id.get(row["card_id"]) for row in group["cards"]}
+        featured = old.get("featured_pokemon") or []
+        if featured and all(name in known for name in featured):
+            deck["featured_pokemon"] = list(featured)
 
 
 def dump_json(path: Path, payload: object) -> None:
@@ -334,6 +409,8 @@ def main(argv: list[str] | None = None) -> None:
     else:
         raw = fetch_feed()
     decks, cards, deck_cards, meta = transform_feed(raw)
+    preserve_korean_fields(cards, decks, deck_cards, args.out)
+    validate_dataset(decks, cards, deck_cards)
     if args.check_html is not None:
         deck_nos = args.check_html or ["001", "019", "064", "100"]
         crosscheck_html(deck_nos, deck_cards)

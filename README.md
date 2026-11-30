@@ -27,7 +27,7 @@ PTCG101은 MEGA 스타트 덱 100 배틀컬렉션(No.001~101)의 한국판 덱 �
 
 ## 데이터
 
-No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 수집한다. 절차와 검증 범위는 [docs/jp-decks.md](docs/jp-decks.md)에 있다. 필드 의미는 [docs/schema.md](docs/schema.md)에 있다. `name_ja`는 매핑용 내부 키이고 화면에 쓰지 않는다.
+No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 수집한다. 절차와 검증 범위는 [docs/jp-decks.md](docs/jp-decks.md)에 있다. No.019 한국어 카드명 연결은 [docs/kr-mapping.md](docs/kr-mapping.md)에 있다. 필드 의미는 [docs/schema.md](docs/schema.md)에 있다. `name_ja`는 매핑용 내부 키이고 화면에 쓰지 않는다.
 
 019 시안의 덱 코드와 카테고리 장수는 검증된 값이 아니므로 데이터에 넣지 않는다. 분류가 비어 있는 카드의 장수를 시안 숫자로 채우지 않는다.
 

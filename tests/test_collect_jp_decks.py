@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -150,6 +151,76 @@ class TransformTests(unittest.TestCase):
         self.assertNotIn("example.invalid", blob)
         self.assertEqual(rows[0]["card_id"], "MC-562")
         self.assertEqual(rows[1]["quantity"], 19)
+
+
+class PreserveKoreanFieldsTests(unittest.TestCase):
+    def test_keeps_korean_name_and_drops_image_file_url(self) -> None:
+        cards = [collector.blank_card("MC-562", "ハピナスex")]
+        decks = [{"deck_no": "019", "featured_pokemon": []}]
+        deck_cards = [
+            {"deck_no": "019", "cards": [{"card_id": "MC-562", "quantity": 1}]}
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            (out / "cards.json").write_text(
+                json.dumps(
+                    [
+                        {
+                            "card_id": "MC-562",
+                            "name_ja": "ハピナスex",
+                            "name_ko": "해피너스 ex",
+                            "category": "포켓몬",
+                            "image_url": "https://pokemoncard.co.kr/cards/MC_562.webp",
+                            "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
+                            "image_permission": "pending",
+                        }
+                    ]
+                ),
+                encoding="utf-8",
+            )
+            (out / "decks.json").write_text(
+                json.dumps([{"deck_no": "019", "featured_pokemon": ["해피너스 ex"]}]),
+                encoding="utf-8",
+            )
+            collector.preserve_korean_fields(cards, decks, deck_cards, out)
+        self.assertEqual(cards[0]["name_ko"], "해피너스 ex")
+        self.assertEqual(cards[0]["category"], "포켓몬")
+        self.assertIsNone(cards[0]["image_url"])
+        self.assertEqual(
+            cards[0]["image_source"],
+            "https://pokemoncard.co.kr/cards/detail/BS2026001562",
+        )
+        self.assertEqual(decks[0]["featured_pokemon"], ["해피너스 ex"])
+
+    def test_drops_korean_name_when_mapping_key_changes(self) -> None:
+        cards = [collector.blank_card("MC-562", "다른이름")]
+        decks = [{"deck_no": "019", "featured_pokemon": []}]
+        deck_cards = [
+            {"deck_no": "019", "cards": [{"card_id": "MC-562", "quantity": 1}]}
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            (out / "cards.json").write_text(
+                json.dumps(
+                    [
+                        {
+                            "card_id": "MC-562",
+                            "name_ja": "ハピナスex",
+                            "name_ko": "해피너스 ex",
+                            "category": "포켓몬",
+                            "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
+                        }
+                    ]
+                ),
+                encoding="utf-8",
+            )
+            (out / "decks.json").write_text(
+                json.dumps([{"deck_no": "019", "featured_pokemon": ["해피너스 ex"]}]),
+                encoding="utf-8",
+            )
+            collector.preserve_korean_fields(cards, decks, deck_cards, out)
+        self.assertIsNone(cards[0]["name_ko"])
+        self.assertEqual(decks[0]["featured_pokemon"], [])
 
 
 class CommittedDatasetTests(unittest.TestCase):

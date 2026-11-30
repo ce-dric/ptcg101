@@ -164,7 +164,10 @@
   {
     "deck_no": "019",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "우렁찬꼬리 ex",
+      "해피너스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/019",
