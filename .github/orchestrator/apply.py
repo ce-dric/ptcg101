@@ -148,11 +148,11 @@ class Client:
             except urllib.error.HTTPError as error:
                 err_body = error.read().decode()
                 api_error = ApiError(error.code, err_body, method, path)
+                if allow and error.code in allow:
+                    return error.code, err_body
                 if api_error.fatal:
                     self.fatal = True
                     raise api_error
-                if allow and error.code in allow:
-                    return error.code, err_body
                 if error.code in {500, 502, 503, 504} or (
                     error.code == 403 and "rate limit" in err_body.lower()
                 ):
@@ -313,22 +313,24 @@ def close_issues(client: Client, specs: list[dict], issues: dict[int, dict]) -> 
         marker = spec["marker"]
         bodies = existing_comment_bodies(client, number)
         if marker not in (issue.get("body") or "") and not any(marker in body for body in bodies):
-            client.request(
+            code, _ = client.request(
                 "POST",
                 f"/repos/{client.repo}/issues/{number}/comments",
                 {"body": spec["comment"]},
+                allow={403},
             )
-            print(f"close comment #{number}")
+            print(f"close comment #{number}" if code != 403 else f"close comment #{number} forbidden")
             time.sleep(0.2)
         if issue.get("state") == "closed":
             print(f"skip close #{number}")
             continue
-        client.request(
+        code, _ = client.request(
             "PATCH",
             f"/repos/{client.repo}/issues/{number}",
             {"state": "closed", "state_reason": "completed"},
+            allow={403},
         )
-        print(f"closed #{number}")
+        print(f"closed #{number}" if code != 403 else f"close #{number} forbidden")
         time.sleep(0.2)
 
 
