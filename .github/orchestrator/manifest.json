@@ -148,6 +148,11 @@
       "number": 44,
       "marker": "<!-- orch:close-44 -->",
       "comment": "<!-- orch:close-44 -->\n오케스트레이터: 이 PR은 머지하지 마세요. 닫습니다.\n\n#3은 PR #23으로 이미 main에 있습니다. 이 브랜치의 `data/cards.json`에는 `collection_no_basis`가 없습니다. 충돌을 풀면서 이 파일을 고르면 PR #41이 넣은 face / id-rule / none이 빠집니다. 이미지 주소는 양쪽 모두 비어 있어 그 부분은 원칙을 지켰습니다.\n\n트레이너 11종의 다른 한국 번호는 #5 코멘트에 옮겨 두었습니다. 그 번호로 같은 자리를 채우지 마세요.\n"
+    },
+    {
+      "number": 64,
+      "marker": "<!-- orch:close-64 -->",
+      "comment": "<!-- orch:close-64 -->\n오케스트레이터: 이 PR은 머지하지 마세요. 닫습니다.\n\n#27은 PR #63으로 이미 main에 있습니다. `/cards`가 한국판 카드명으로 들어 있는 덱을 찾습니다. 이 브랜치는 같은 일을 두 번째 화면으로 넣습니다. `App.tsx`와 `DeckListPage.tsx`가 #63 이후 main과 겹칩니다. 이 브랜치의 화면을 다시 넣지 마세요.\n"
     }
   ],
   "comments": [

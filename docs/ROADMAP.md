@@ -1,6 +1,6 @@
 # PTCG101 로드맵
 
-최종 갱신: 2026-11-30. 기준 커밋은 main `02d8ad5`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
+최종 갱신: 2026-11-30. 기준 커밋은 main `2d69f63`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
 
 원칙은 [docs/principles.md](principles.md)다. 화면에 나오는 카드명과 카드 이미지는 한국판만 쓴다. 일본 공식 사이트는 덱 번호, 구성, 장수, 컬렉션 번호의 출처다. `jp_source`는 출처 링크이고 카드 이미지가 아니다. 검증 전 값은 `pending`이다. 019 시안 덱 코드와 분류 장수 22/19/19는 확정값이 아니다. 이미지 이용을 확인하기 전에는 `image_url`을 저장하지 않는다.
 
@@ -15,7 +15,7 @@
 | 5 | 한국판 이미지 확보·이용 조건 확인 | 막힘 | 미확보 목록은 [#15](https://github.com/ce-dric/ptcg101/issues/15), [PR #18](https://github.com/ce-dric/ptcg101/pull/18). 892장 모두 URL 없음. 준비 중 표시는 [PR #39](https://github.com/ce-dric/ptcg101/pull/39), [PR #45](https://github.com/ce-dric/ptcg101/pull/45). 이용 허락 문의와 이미지 확보는 사용자 결정 |
 | 6 | 한국 덱 코드 생성·조회 검증 | 막힘 | [#4](https://github.com/ce-dric/ptcg101/issues/4), [PR #21](https://github.com/ce-dric/ptcg101/pull/21). 발급은 공식 서버 수동. 시안 코드는 구성 미확인이라 데이터에 없음. 남은 수동 발급은 사용자 작업 |
 | 7 | 덱 번호·포켓몬 이름 검색 | 완료 | [#43](https://github.com/ce-dric/ptcg101/issues/43), [PR #49](https://github.com/ce-dric/ptcg101/pull/49). 타입·주요 카드는 [#33](https://github.com/ce-dric/ptcg101/issues/33), [PR #50](https://github.com/ce-dric/ptcg101/pull/50) |
-| 8 | 모바일 상세 페이지 | 완료 | [#9](https://github.com/ce-dric/ptcg101/issues/9), [PR #45](https://github.com/ce-dric/ptcg101/pull/45), 자동 검증 [PR #55](https://github.com/ce-dric/ptcg101/pull/55). 320px 상세는 넘치지 않음. 목록의 320px 가로 넘침은 [#59](https://github.com/ce-dric/ptcg101/issues/59). 접근성은 [#34](https://github.com/ce-dric/ptcg101/issues/34), [PR #53](https://github.com/ce-dric/ptcg101/pull/53) |
+| 8 | 모바일 상세 페이지 | 완료 | [#9](https://github.com/ce-dric/ptcg101/issues/9), [PR #45](https://github.com/ce-dric/ptcg101/pull/45), 자동 검증 [PR #55](https://github.com/ce-dric/ptcg101/pull/55). 320px 상세는 넘치지 않음. 목록 320px는 [#59](https://github.com/ce-dric/ptcg101/issues/59), [PR #60](https://github.com/ce-dric/ptcg101/pull/60). 접근성은 [#34](https://github.com/ce-dric/ptcg101/issues/34), [PR #53](https://github.com/ce-dric/ptcg101/pull/53) |
 | 9 | GitHub 데이터셋 공개 | 막힘 | 체크리스트는 [#35](https://github.com/ce-dric/ptcg101/issues/35), [PR #57](https://github.com/ce-dric/ptcg101/pull/57). JSON은 main에 있음. 저장소 public 전환은 사용자 결정 |
 | 10 | 웹사이트 배포 | 막힘 | CI는 [#11](https://github.com/ce-dric/ptcg101/issues/11), [PR #42](https://github.com/ce-dric/ptcg101/pull/42)로 완료. 배포 도메인은 사용자 결정이라 실제 배포는 막혀 있다 |
 
@@ -23,15 +23,15 @@
 
 ## 열린 일
 
-[#59](https://github.com/ce-dric/ptcg101/issues/59)가 320px 덱 목록의 가로 넘침을 고친다. 목록 화면만 건드린다. [PR #56](https://github.com/ce-dric/ptcg101/pull/56)은 머지되었다. [PR #44](https://github.com/ce-dric/ptcg101/pull/44)는 닫혔다.
+[PR #66](https://github.com/ce-dric/ptcg101/pull/66)이 제보 안내(#29)를 만든다. 사진 업로드는 없다. [PR #64](https://github.com/ce-dric/ptcg101/pull/64)는 #27의 중복이다. #63이 이미 `/cards`를 넣었으므로 #64는 머지하지 않는다. [PR #44](https://github.com/ce-dric/ptcg101/pull/44)도 닫혔다.
 
 ## 우선순위
 
-- `priority:high`: #59. #5, #9, #10, #35, #36, #38, #43은 머지됨.
+- `priority:high`: #5, #9, #10, #35, #36, #38, #43, #59는 머지됨.
 - `priority:normal`: #12, #13, #14, #33, #34는 머지됨.
-- `priority:low`: #25 덱 비교, #26 덱 개조, #27 카드 역검색, #28 보유 체크, #29 제보 화면, #30 입문 가이드, #31 다른 시리즈, #32 다국어 UI.
+- `priority:low`: #25 [PR #61](https://github.com/ce-dric/ptcg101/pull/61), #26 [PR #62](https://github.com/ce-dric/ptcg101/pull/62), #27 [PR #63](https://github.com/ce-dric/ptcg101/pull/63), #28 [PR #65](https://github.com/ce-dric/ptcg101/pull/65)는 머지됨. 남은 일은 #29, #30 입문 가이드, #31 다른 시리즈, #32 다국어 UI.
 
-제목에 `대기:`가 있으면 의존 이슈가 머지되기 전에 집지 않는다. 지금 열린 이슈에는 그 접두가 없다. high가 열려 있으면 low는 집지 않는다.
+제목에 `대기:`가 있으면 의존 이슈가 머지되기 전에 집지 않는다. 지금 열린 이슈에는 그 접두가 없다. high와 normal은 남아 있지 않다.
 
 ## 사용자 결정 필요
 
