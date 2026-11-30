@@ -198,7 +198,8 @@ def resolve(text: str, keys: dict[str, int]) -> str:
     def replace(match: re.Match[str]) -> str:
         key = match.group(1)
         if key not in keys:
-            raise SystemExit(f"missing created issue for {key}")
+            known = ", ".join(sorted(keys)) or "(none)"
+            raise SystemExit(f"missing created issue for {key}; known keys: {known}")
         return str(keys[key])
 
     return PLACEHOLDER_RE.sub(replace, text)
@@ -219,11 +220,19 @@ def ensure_labels(client: Client, labels: list[dict]) -> None:
         print(f"label {label['name']}: {code}")
 
 
-def create_issues(client: Client, specs: list[dict], issues: list[dict]) -> None:
+def create_issues(client: Client, specs: list[dict], issues: list[dict]) -> dict[str, int]:
+    """Create missing issues. Returns marker keys for issues created in this run.
+
+    A list call immediately after creation can still show the previous page,
+    so callers must keep these numbers instead of reloading the list.
+    """
+    made: dict[str, int] = {}
     bodies = [(issue.get("body") or "") for issue in issues if "pull_request" not in issue]
     for spec in specs:
+        match = ISSUE_KEY_RE.search(spec["body"])
+        key = match.group(1) if match else ""
         if any(spec["marker"] in body for body in bodies):
-            print(f"skip existing {spec['marker']}")
+            print(f"skip existing {spec['marker']}", flush=True)
             continue
         _, created = client.request(
             "POST",
@@ -237,9 +246,12 @@ def create_issues(client: Client, specs: list[dict], issues: list[dict]) -> None
             f"/repos/{client.repo}/issues/{number}",
             {"title": titled},
         )
-        print(f"created #{number} {titled}")
+        print(f"created #{number} {titled}", flush=True)
+        if key:
+            made[key] = number
         bodies.append(spec["body"])
         time.sleep(0.3)
+    return made
 
 
 def apply_patches(client: Client, patches: list[dict], issues: dict[int, dict], keys: dict[str, int]) -> None:
@@ -452,10 +464,10 @@ def main(argv: list[str]) -> int:
     summary: list[str] = []
     try:
         ensure_labels(client, manifest.get("labels", []))
-        issues = client.paginate(f"/repos/{repo}/issues?state=all")
-        create_issues(client, manifest.get("create_issues", []), issues)
-        issues = issue_map(client.paginate(f"/repos/{repo}/issues?state=all"))
-        keys = key_index(list(issues.values()))
+        raw_issues = client.paginate(f"/repos/{repo}/issues?state=all")
+        keys = key_index(raw_issues)
+        keys.update(create_issues(client, manifest.get("create_issues", []), raw_issues))
+        issues = issue_map(raw_issues)
         apply_patches(client, manifest.get("body_patches", []), issues, keys)
         apply_comments(client, manifest.get("comments", []), keys)
         set_priority_labels(client, manifest.get("add_labels", []))
