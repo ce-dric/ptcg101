@@ -2,9 +2,10 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
 import { decks } from "../decks";
-import { confirmedNames, filterDecks, koreanImage } from "../search";
+import { filterDeckList, listImageSrc, presentMainCards, presentTypes } from "../listFilters";
+import { confirmedNames } from "../search";
 import { homeMeta } from "../seo";
-import type { DeckKind } from "../types";
+import type { DeckKind, PublicDeck } from "../types";
 
 const KINDS: { id: DeckKind; label: string }[] = [
   { id: "all", label: "전체 덱" },
@@ -17,24 +18,63 @@ function readKind(value: string | null): DeckKind {
   return "all";
 }
 
+const chipClass = (selected: boolean) =>
+  `shrink-0 min-h-11 rounded-full border px-3 text-sm ${
+    selected ? "border-stamp bg-stamp text-white" : "border-line bg-card text-ink"
+  }`;
+
+export function DeckListItem({ deck }: { deck: PublicDeck }) {
+  const image = listImageSrc(deck);
+  const names = confirmedNames(deck);
+  const name = names.length > 0 ? names.slice(0, 2).join(", ") : "대표 포켓몬 준비 중";
+  return (
+    <Link to={`/deck/${deck.deck_no}`} className="flex gap-3 rounded-md border border-line bg-card p-3">
+      {image ? (
+        <img src={image} alt={name} className="h-24 w-16 shrink-0 rounded-sm object-cover" />
+      ) : (
+        <span className="flex h-24 w-16 shrink-0 items-center justify-center rounded-sm border border-dashed border-line text-center text-xs">
+          준비 중
+        </span>
+      )}
+      <span className="min-w-0">
+        <span className="block font-bold">No.{deck.deck_no}</span>
+        <span className="mt-1 block truncate text-sm">{name}</span>
+        <span className="mt-2 block text-xs text-ink/60">
+          {deck.verification_label} · {deck.total_cards}장
+        </span>
+      </span>
+    </Link>
+  );
+}
+
 export default function DeckListPage() {
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const kind = readKind(params.get("kind"));
-  const shown = useMemo(() => filterDecks(decks, query, kind), [query, kind]);
+  const type = params.get("type");
+  const card = params.get("card");
+  const types = presentTypes();
+  const mainCards = presentMainCards();
+  const shown = useMemo(
+    () => filterDeckList(decks, query, kind, type, card),
+    [query, kind, type, card],
+  );
 
-  function writeParams(nextQuery: string, nextKind: DeckKind) {
+  function writeParams(next: { query?: string; kind?: DeckKind; type?: string | null; card?: string | null }) {
     const following = new URLSearchParams(params);
+    const nextQuery = next.query ?? query;
+    const nextKind = next.kind ?? kind;
+    const nextType = next.type === undefined ? type : next.type;
+    const nextCard = next.card === undefined ? card : next.card;
     if (nextQuery) following.set("q", nextQuery);
     else following.delete("q");
     if (nextKind !== "all") following.set("kind", nextKind);
     else following.delete("kind");
+    if (nextType) following.set("type", nextType);
+    else following.delete("type");
+    if (nextCard) following.set("card", nextCard);
+    else following.delete("card");
     setParams(following, { replace: true });
-  }
-
-  function onQuery(value: string) {
-    setQuery(value);
-    writeParams(value, kind);
   }
 
   return (
@@ -52,7 +92,10 @@ export default function DeckListPage() {
         <input
           id="deck-query"
           value={query}
-          onChange={(event) => onQuery(event.target.value)}
+          onChange={(event) => {
+            setQuery(event.target.value);
+            writeParams({ query: event.target.value });
+          }}
           inputMode="search"
           placeholder="예: 019"
           className="mt-2 w-full rounded-md border border-line bg-card px-3 py-3 text-base"
@@ -65,7 +108,7 @@ export default function DeckListPage() {
             key={item.id}
             type="button"
             aria-pressed={kind === item.id}
-            onClick={() => writeParams(query, item.id)}
+            onClick={() => writeParams({ kind: item.id })}
             className={`shrink-0 rounded-full border px-3 py-2 text-sm ${
               kind === item.id
                 ? "border-stamp bg-stamp text-white"
@@ -76,9 +119,40 @@ export default function DeckListPage() {
           </button>
         ))}
       </div>
+      <div className="mt-3 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="포켓몬 타입">
+        <button type="button" aria-pressed={!type} onClick={() => writeParams({ type: null })} className={chipClass(!type)}>
+          모든 타입
+        </button>
+        {types.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            aria-pressed={type === item.id}
+            onClick={() => writeParams({ type: item.id })}
+            className={chipClass(type === item.id)}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+      <div className="mt-3 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="주요 카드">
+        <button type="button" aria-pressed={!card} onClick={() => writeParams({ card: null })} className={chipClass(!card)}>
+          모든 주요 카드
+        </button>
+        {mainCards.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            aria-pressed={card === item.id}
+            onClick={() => writeParams({ card: item.id })}
+            className={chipClass(card === item.id)}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
       <p className="mt-2 text-xs text-ink/60">
-        포켓몬 타입 필터는 한국판 카드 정보에 타입이 없어 아직 두지 않았습니다. ex와 메가진화는 한국판
-        이름이 있을 때만 나눕니다.
+        타입과 주요 카드는 저장된 값만 보여 줍니다. ex와 메가진화는 한국판 이름이 있을 때만 나눕니다.
       </p>
 
       <p className="mt-4 text-sm">{shown.length}개</p>
@@ -88,38 +162,11 @@ export default function DeckListPage() {
         </p>
       ) : (
         <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-          {shown.map((deck) => {
-            const image = koreanImage(deck.image_url);
-            const names = confirmedNames(deck);
-            const name = names.length > 0 ? names.slice(0, 2).join(", ") : "대표 포켓몬 준비 중";
-            return (
-              <li key={deck.deck_no}>
-                <Link
-                  to={`/deck/${deck.deck_no}`}
-                  className="flex gap-3 rounded-md border border-line bg-card p-3"
-                >
-                  {image ? (
-                    <img
-                      src={image}
-                      alt=""
-                      className="h-24 w-16 shrink-0 rounded-sm object-cover"
-                    />
-                  ) : (
-                    <span className="flex h-24 w-16 shrink-0 items-center justify-center rounded-sm border border-dashed border-line text-center text-xs">
-                      준비 중
-                    </span>
-                  )}
-                  <span className="min-w-0">
-                    <span className="block font-bold">No.{deck.deck_no}</span>
-                    <span className="mt-1 block truncate text-sm">{name}</span>
-                    <span className="mt-2 block text-xs text-ink/60">
-                      {deck.verification_label} · {deck.total_cards}장
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
+          {shown.map((deck) => (
+            <li key={deck.deck_no}>
+              <DeckListItem deck={deck} />
+            </li>
+          ))}
         </ul>
       )}
     </main>
