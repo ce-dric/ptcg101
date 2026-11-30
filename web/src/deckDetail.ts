@@ -4,8 +4,8 @@ import type { CategoryCounts, PublicCard, PublicDeck } from "./types";
 const ALLOWED_IMAGE_PERMISSIONS = new Set(["official", "granted"]);
 const COUNT_LABELS = ["포켓몬", "트레이너스", "에너지", "미분류"] as const;
 
-const DECK_MAKER_URL = "https://pokemoncard.co.kr/recipe/intro";
-const CARD_DB_URL = "https://pokemoncard.co.kr";
+export const DECK_MAKER_URL = "https://pokemoncard.co.kr/recipe/intro";
+export const CARD_DB_URL = "https://pokemoncard.co.kr";
 
 export function visibleDeckCode(
   deck: Pick<PublicDeck, "verification_status" | "kr_deck_code">,
