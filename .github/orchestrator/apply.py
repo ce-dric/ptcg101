@@ -305,8 +305,11 @@ def close_issues(client: Client, specs: list[dict], issues: dict[int, dict]) -> 
         number = spec["number"]
         issue = issues.get(number)
         if issue is None:
-            print(f"skip close, missing issue #{number}")
-            continue
+            _, fetched = client.request("GET", f"/repos/{client.repo}/issues/{number}")
+            if not isinstance(fetched, dict):
+                print(f"skip close, missing issue #{number}")
+                continue
+            issue = fetched
         marker = spec["marker"]
         bodies = existing_comment_bodies(client, number)
         if marker not in (issue.get("body") or "") and not any(marker in body for body in bodies):
