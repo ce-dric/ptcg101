@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "./notice";
 
 export default function SiteFooter() {
@@ -20,7 +21,11 @@ export default function SiteFooter() {
           <a className="text-stamp underline" href={PHOTO_REPORT_URL}>
             카드 사진 제보
           </a>
-          템플릿에 적어 주세요. 사진을 올리는 칸은 없고, 일본판 이미지는 받지 않습니다.
+          템플릿에 적어 주세요. 사진을 올리는 칸은 없고, 일본판 이미지는 받지 않습니다.{" "}
+          <Link to="/report" className="text-stamp underline">
+            제보 안내
+          </Link>
+          에서 방법을 볼 수 있습니다.
         </p>
       </div>
     </footer>
