@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
 import { clearDraft, readDraft, writeDraft, type Draft } from "../draft";
+import { readOwned, writeOwned } from "../owned";
 import {
   cardSource,
   cardTitle,
@@ -27,6 +28,9 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
   const code = visibleDeckCode(deck);
   const [notice, setNotice] = useState("");
   const [draft, setDraft] = useState<Draft>(() => initialDraft(deck.deck_no));
+  const [owned, setOwned] = useState<string[]>(() =>
+    typeof window === "undefined" ? [] : readOwned(window.localStorage, deck.deck_no),
+  );
   const recorded = recordedQuantity(deck);
   const groups = cardsByCategory(deck);
 
@@ -36,6 +40,12 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
     const next = { ...draft, [cardId]: quantity };
     setDraft(next);
     if (typeof window !== "undefined") writeDraft(window.localStorage, deck.deck_no, next);
+  }
+
+  function toggleOwned(cardId: string, checked: boolean) {
+    const next = checked ? [...owned, cardId] : owned.filter((item) => item !== cardId);
+    setOwned(next);
+    if (typeof window !== "undefined") writeOwned(window.localStorage, deck.deck_no, next);
   }
 
   function resetDraft() {
@@ -80,6 +90,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
       <h2 className="mt-6 text-sm font-bold">카드 {deck.total_cards}장</h2>
       <p className="mt-1 text-sm text-ink/70">기록된 카드 {recorded}장</p>
       <p className="mt-2 text-sm">초안 장수는 이 브라우저에만 저장됩니다. 공식 덱 코드가 아닙니다.</p>
+      <p className="mt-1 text-sm">보유 체크도 이 브라우저에만 남고, 서버로 보내지 않습니다.</p>
       <button
         type="button"
         onClick={resetDraft}
@@ -132,6 +143,15 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
                           onChange={(event) => updateDraft(card.card_id, event.target.value)}
                           className="mt-1 block min-h-11 w-24 rounded-md border border-line bg-card px-2"
                         />
+                      </label>
+                      <label className="mt-2 flex min-h-11 items-center gap-2 text-sm" htmlFor={`owned-${card.card_id}`}>
+                        <input
+                          id={`owned-${card.card_id}`}
+                          type="checkbox"
+                          checked={owned.includes(card.card_id)}
+                          onChange={(event) => toggleOwned(card.card_id, event.target.checked)}
+                        />
+                        보유
                       </label>
                       {source.kind === "link" ? (
                         <p className="mt-1 break-all text-sm">
