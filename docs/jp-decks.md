@@ -12,10 +12,10 @@
 | 컬렉션 번호 | 876종. 형식은 `001/742`처럼 세 자리 분자와 분모 742 |
 | 기본 에너지 | 16종. 컬렉션 번호 없음. `category`는 `energy` |
 | 그 외 분류 | 876종은 `category`가 비어 있다 |
-| `name_ko` | No.019에서 번호와 일러스트가 맞은 16종만 채움. 나머지는 비움. [kr-mapping.md](kr-mapping.md) |
+| `name_ko` | 같은 번호의 그림과 한국 상세가 맞은 761종. 나머지는 비움. [kr-mapping.md](kr-mapping.md) |
 | `image_url` | 전부 비움. 이용 허락이 `pending`이면 한국판 주소도 저장하지 않고 화면은 준비 중이다 |
 | `kr_deck_code` | 전부 비움 |
-| `featured_pokemon` | No.019만 한국어 이름 2개. 나머지는 빈 배열 |
+| `featured_pokemon` | 각 덱 `main_card_ids`의 한국어 이름. 없는 대표 카드는 빠진다 |
 | `verification_status` | `pending` |
 
 실패한 덱은 없다. No.101은 이 출처에 없다.

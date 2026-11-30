@@ -190,6 +190,11 @@ class DatasetTests(unittest.TestCase):
         self.assertIsNone(by_id["MC-PSY"]["image_url"])
         self.assertIsNone(by_id["MC-651"]["name_ko"])
         self.assertIsNone(by_id["MC-651"]["image_url"])
+        self.assertEqual(by_id["MC-001"]["name_ko"], "민화의 뚜벅쵸")
+        self.assertEqual(by_id["MC-FIR"]["name_ko"], "기본 불꽃 에너지")
+        self.assertIsNone(by_id["MC-FIR"]["collection_no"])
+        self.assertIsNone(by_id["MC-PSY-Alumi"]["name_ko"])
+        self.assertIsNone(by_id["MC-673"]["name_ko"])
         self.assertIsNone(by_id["MC-651"]["image_source"])
         self.assertEqual(matcher.display_name(by_id["MC-651"]), "준비 중")
         for card_id in (
@@ -211,6 +216,70 @@ class DatasetTests(unittest.TestCase):
         self.assertIsNone(deck["kr_deck_code"])
         self.assertEqual(deck["verification_status"], "pending")
         self.assertNotIn("pokemon_count", deck)
+
+
+class ConfirmedArtTests(unittest.TestCase):
+    def card(self) -> dict:
+        return {
+            "card_id": "MC-011",
+            "collection_no": "011/742",
+            "collection_no_basis": "id-rule",
+            "name_ko": None,
+            "name_ja": "ナッシー",
+            "category": None,
+            "image_url": None,
+            "image_source": None,
+            "image_permission": "pending",
+        }
+
+    def record(self, **overrides) -> dict:
+        payload = {
+            "card_id": "MC-011",
+            "detail_id": "BS2026001011",
+            "name_ko": "나시",
+            "illustrator": "Ken Sugimori",
+            "art_distance": 20,
+        }
+        payload.update(overrides)
+        return payload
+
+    def test_close_art_and_same_number_fills_korean_name_only(self) -> None:
+        updated = matcher.apply_confirmed_records([self.card()], [self.record()])[0]
+        self.assertEqual(updated["name_ko"], "나시")
+        self.assertIsNone(updated["image_url"])
+        self.assertEqual(updated["image_permission"], "pending")
+        self.assertEqual(
+            updated["image_source"],
+            "https://pokemoncard.co.kr/cards/detail/BS2026001011",
+        )
+        self.assertEqual(updated["name_ja"], "ナッシー")
+        self.assertIsNone(updated["category"])
+        self.assertEqual(updated["collection_no_basis"], "id-rule")
+        public = matcher.public_card(updated)
+        self.assertEqual(public["name"], "나시")
+        self.assertNotIn("name_ja", public)
+        self.assertNotIn("ナッシー", json.dumps(public, ensure_ascii=False))
+
+    def test_far_art_is_rejected(self) -> None:
+        matcher.apply_confirmed_records([self.card()], [self.record(art_distance=60)])
+        with self.assertRaises(ValueError):
+            matcher.apply_confirmed_records([self.card()], [self.record(art_distance=61)])
+
+    def test_detail_id_must_follow_the_collection_number(self) -> None:
+        with self.assertRaises(ValueError):
+            matcher.apply_confirmed_records(
+                [self.card()],
+                [self.record(detail_id="BS2026001999")],
+            )
+
+    def test_featured_names_skip_unmapped_main_cards(self) -> None:
+        cards = {
+            "MC-011": {"name_ko": "나시", "name_ja": "ナッシー"},
+            "MC-012": {"name_ko": None, "name_ja": "カイリュー"},
+        }
+        self.assertEqual(matcher.featured_names(["MC-012", "MC-011"], cards), ["나시"])
+        cards["MC-013"] = {"name_ko": "나시", "name_ja": "ナッシー"}
+        self.assertEqual(matcher.featured_names(["MC-011", "MC-013"], cards), ["나시"])
 
 
 if __name__ == "__main__":

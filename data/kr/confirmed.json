@@ -1,0 +1,5238 @@
+[
+  {
+    "card_id": "MC-001",
+    "detail_id": "BS2026001001",
+    "name_ko": "민화의 뚜벅쵸",
+    "illustrator": "Yoriyuki Ikegami",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-002",
+    "detail_id": "BS2026001002",
+    "name_ko": "민화의 냄새꼬",
+    "illustrator": "MARINA Chikazawa",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-003",
+    "detail_id": "BS2026001003",
+    "name_ko": "민화의 라플레시아 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-004",
+    "detail_id": "BS2026001004",
+    "name_ko": "파라스",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-005",
+    "detail_id": "BS2026001005",
+    "name_ko": "파라섹트",
+    "illustrator": "Tetsu Kayama",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-006",
+    "detail_id": "BS2026001006",
+    "name_ko": "민화의 모다피",
+    "illustrator": "sui",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-007",
+    "detail_id": "BS2026001007",
+    "name_ko": "민화의 우츠동",
+    "illustrator": "LINNE",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-008",
+    "detail_id": "BS2026001008",
+    "name_ko": "민화의 우츠보트",
+    "illustrator": "takashi shiraishi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-009-Alumi",
+    "detail_id": "BS2026001009",
+    "name_ko": "아라리",
+    "illustrator": "Tetsu Kayama",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-010",
+    "detail_id": "BS2026001010",
+    "name_ko": "아라리",
+    "illustrator": "Iori Suzuki",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-011",
+    "detail_id": "BS2026001011",
+    "name_ko": "나시",
+    "illustrator": "Dsuke",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-012",
+    "detail_id": "BS2026001012",
+    "name_ko": "덩쿠리",
+    "illustrator": "Yoriyuki Ikegami",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-013",
+    "detail_id": "BS2026001013",
+    "name_ko": "덩쿠림보",
+    "illustrator": "LINNE",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-014",
+    "detail_id": "BS2026001014",
+    "name_ko": "민화의 덩쿠리",
+    "illustrator": "GIDORA",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-015",
+    "detail_id": "BS2026001015",
+    "name_ko": "스라크",
+    "illustrator": "Dsuke",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-016",
+    "detail_id": "BS2026001016",
+    "name_ko": "치코리타",
+    "illustrator": "Kariya",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-017",
+    "detail_id": "BS2026001017",
+    "name_ko": "베이리프",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-018",
+    "detail_id": "BS2026001018",
+    "name_ko": "메가메가니움 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-018-Alumi",
+    "detail_id": "BS2026001018",
+    "name_ko": "메가메가니움 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-019",
+    "detail_id": "BS2026001019",
+    "name_ko": "레디바",
+    "illustrator": "Whisker",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-020",
+    "detail_id": "BS2026001020",
+    "name_ko": "레디안",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-021",
+    "detail_id": "BS2026001021",
+    "name_ko": "왕자리",
+    "illustrator": "svlt",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-022-Alumi",
+    "detail_id": "BS2026001022",
+    "name_ko": "메가자리 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-023",
+    "detail_id": "BS2026001023",
+    "name_ko": "단단지",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-024",
+    "detail_id": "BS2026001024",
+    "name_ko": "헤라크로스",
+    "illustrator": "Toshinao Aoki",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-025",
+    "detail_id": "BS2026001025",
+    "name_ko": "세레비",
+    "illustrator": "satoma",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-026",
+    "detail_id": "BS2026001026",
+    "name_ko": "버섯꼬",
+    "illustrator": "Yoriyuki Ikegami",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-027",
+    "detail_id": "BS2026001027",
+    "name_ko": "버섯꼬",
+    "illustrator": "IKEDA Saki",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-028",
+    "detail_id": "BS2026001028",
+    "name_ko": "버섯모",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-029",
+    "detail_id": "BS2026001029",
+    "name_ko": "버섯모",
+    "illustrator": "nisimono",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-030",
+    "detail_id": "BS2026001030",
+    "name_ko": "로젤리아",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-030-Alumi",
+    "detail_id": "BS2026001030",
+    "name_ko": "로젤리아",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-031",
+    "detail_id": "BS2026001031",
+    "name_ko": "로즈레이드",
+    "illustrator": "Gapao",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-031-Alumi",
+    "detail_id": "BS2026001031",
+    "name_ko": "로즈레이드",
+    "illustrator": "Gapao",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-032",
+    "detail_id": "BS2026001032",
+    "name_ko": "난천의 로젤리아",
+    "illustrator": "nisimono",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-033",
+    "detail_id": "BS2026001033",
+    "name_ko": "난천의 로즈레이드",
+    "illustrator": "En Morikura",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-034",
+    "detail_id": "BS2026001034",
+    "name_ko": "모부기",
+    "illustrator": "OKACHEKE",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-035",
+    "detail_id": "BS2026001035",
+    "name_ko": "수풀부기",
+    "illustrator": "Uninori",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-036",
+    "detail_id": "BS2026001036",
+    "name_ko": "토대부기 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-037",
+    "detail_id": "BS2026001037",
+    "name_ko": "리피아",
+    "illustrator": "Kuroimori",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-038-Alumi",
+    "detail_id": "BS2026001038",
+    "name_ko": "리피아 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-039",
+    "detail_id": "BS2026001039",
+    "name_ko": "쉐이미",
+    "illustrator": "Atsushi Furusawa",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-040",
+    "detail_id": "BS2026001040",
+    "name_ko": "주리비얀",
+    "illustrator": "Susumu Maeya",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-041",
+    "detail_id": "BS2026001041",
+    "name_ko": "샤비",
+    "illustrator": "Susumu Maeya",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-042-Alumi",
+    "detail_id": "BS2026001042",
+    "name_ko": "샤로다 ex",
+    "illustrator": "PLANETA Igarashi",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-043",
+    "detail_id": "BS2026001043",
+    "name_ko": "소미안",
+    "illustrator": "sui",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-044",
+    "detail_id": "BS2026001044",
+    "name_ko": "엘풍 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-045",
+    "detail_id": "BS2026001045",
+    "name_ko": "돌살이",
+    "illustrator": "Kanami Ogata",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-046",
+    "detail_id": "BS2026001046",
+    "name_ko": "암팰리스",
+    "illustrator": "Po-Suzuki",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-047",
+    "detail_id": "BS2026001047",
+    "name_ko": "딱정곤",
+    "illustrator": "Yuka Morii",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-048",
+    "detail_id": "BS2026001048",
+    "name_ko": "깜놀버슬",
+    "illustrator": "Kurata So",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-049",
+    "detail_id": "BS2026001049",
+    "name_ko": "뽀록나",
+    "illustrator": "Kurata So",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-050",
+    "detail_id": "BS2026001050",
+    "name_ko": "전툴라",
+    "illustrator": "mashu",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-051",
+    "detail_id": "BS2026001051",
+    "name_ko": "아이앤트",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-052",
+    "detail_id": "BS2026001052",
+    "name_ko": "아이앤트 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-052-Alumi",
+    "detail_id": "BS2026001052",
+    "name_ko": "아이앤트 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-053",
+    "detail_id": "BS2026001053",
+    "name_ko": "비리디온",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-054",
+    "detail_id": "BS2026001054",
+    "name_ko": "비리디온",
+    "illustrator": "Felicia Chen",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-054-Alumi",
+    "detail_id": "BS2026001054",
+    "name_ko": "비리디온",
+    "illustrator": "Felicia Chen",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-055-Alumi",
+    "detail_id": "BS2026001055",
+    "name_ko": "나목령",
+    "illustrator": "Katsunori Sato",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-056-Alumi",
+    "detail_id": "BS2026001056",
+    "name_ko": "대로트",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-057",
+    "detail_id": "BS2026001057",
+    "name_ko": "턱지충이",
+    "illustrator": "Jerky",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-058",
+    "detail_id": "BS2026001058",
+    "name_ko": "자마슈",
+    "illustrator": "Tomokazu Komiya",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-059",
+    "detail_id": "BS2026001059",
+    "name_ko": "마셰이드",
+    "illustrator": "Aya Kusube",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-060",
+    "detail_id": "BS2026001060",
+    "name_ko": "타타륜",
+    "illustrator": "Saya Tsuruta",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-061",
+    "detail_id": "BS2026001061",
+    "name_ko": "카푸브루루",
+    "illustrator": "GOSSAN",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-061-Alumi",
+    "detail_id": "BS2026001061",
+    "name_ko": "카푸브루루",
+    "illustrator": "GOSSAN",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-062",
+    "detail_id": "BS2026001062",
+    "name_ko": "과사삭벌레",
+    "illustrator": "Yoriyuki Ikegami",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-063",
+    "detail_id": "BS2026001063",
+    "name_ko": "과미르",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-064",
+    "detail_id": "BS2026001064",
+    "name_ko": "과미드라 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-065",
+    "detail_id": "BS2026001065",
+    "name_ko": "나오하",
+    "illustrator": "Mina Nakai",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-066",
+    "detail_id": "BS2026001066",
+    "name_ko": "나로테",
+    "illustrator": "Felicia Chen",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-067",
+    "detail_id": "BS2026001067",
+    "name_ko": "마스카나",
+    "illustrator": "kodama",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-068",
+    "detail_id": "BS2026001068",
+    "name_ko": "나오하 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-069",
+    "detail_id": "BS2026001069",
+    "name_ko": "미니브",
+    "illustrator": "Yuka Morii",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-069-Alumi",
+    "detail_id": "BS2026001069",
+    "name_ko": "미니브",
+    "illustrator": "Yuka Morii",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-070",
+    "detail_id": "BS2026001070",
+    "name_ko": "올리뇨",
+    "illustrator": "Felicia Chen",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-070-Alumi",
+    "detail_id": "BS2026001070",
+    "name_ko": "올리뇨",
+    "illustrator": "Felicia Chen",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-071",
+    "detail_id": "BS2026001071",
+    "name_ko": "올리르바 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 10
+  },
+  {
+    "card_id": "MC-071-Alumi",
+    "detail_id": "BS2026001071",
+    "name_ko": "올리르바 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-072",
+    "detail_id": "BS2026001072",
+    "name_ko": "그푸리",
+    "illustrator": "Tetsu Kayama",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-073",
+    "detail_id": "BS2026001073",
+    "name_ko": "공푸리",
+    "illustrator": "otumami",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-074",
+    "detail_id": "BS2026001074",
+    "name_ko": "들눈해",
+    "illustrator": "Tetsu Kayama",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-075",
+    "detail_id": "BS2026001075",
+    "name_ko": "육파리",
+    "illustrator": "DOM",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-076",
+    "detail_id": "BS2026001076",
+    "name_ko": "캡싸이",
+    "illustrator": "Julie Hang",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-077",
+    "detail_id": "BS2026001077",
+    "name_ko": "무쇠잎새 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-077-Alumi",
+    "detail_id": "BS2026001077",
+    "name_ko": "무쇠잎새 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-078",
+    "detail_id": "BS2026001078",
+    "name_ko": "차데스",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-079",
+    "detail_id": "BS2026001079",
+    "name_ko": "그우린차 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-080",
+    "detail_id": "BS2026001080",
+    "name_ko": "오거폰 벽록의 가면",
+    "illustrator": "Sanosuke Sakuma",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-080-Alumi",
+    "detail_id": "BS2026001080",
+    "name_ko": "오거폰 벽록의 가면",
+    "illustrator": "Sanosuke Sakuma",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-081",
+    "detail_id": "BS2026001081",
+    "name_ko": "오거폰 벽록의 가면",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-082",
+    "detail_id": "BS2026001082",
+    "name_ko": "오거폰 벽록의 가면 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-083",
+    "detail_id": "BS2026001083",
+    "name_ko": "파이리",
+    "illustrator": "Orca",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-083-Alumi",
+    "detail_id": "BS2026001083",
+    "name_ko": "파이리",
+    "illustrator": "Orca",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-084",
+    "detail_id": "BS2026001084",
+    "name_ko": "리자드",
+    "illustrator": "Julie Hang",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-084-Alumi",
+    "detail_id": "BS2026001084",
+    "name_ko": "리자드",
+    "illustrator": "Julie Hang",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-085",
+    "detail_id": "BS2026001085",
+    "name_ko": "메가리자몽Y ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-085-Alumi",
+    "detail_id": "BS2026001085",
+    "name_ko": "메가리자몽Y ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-086",
+    "detail_id": "BS2026001086",
+    "name_ko": "포니타",
+    "illustrator": "takashi shiraishi",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-087",
+    "detail_id": "BS2026001087",
+    "name_ko": "포니타",
+    "illustrator": "Atsushi Furusawa",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-087-Alumi",
+    "detail_id": "BS2026001087",
+    "name_ko": "포니타",
+    "illustrator": "Atsushi Furusawa",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-088",
+    "detail_id": "BS2026001088",
+    "name_ko": "날쌩마",
+    "illustrator": "Ryota Murayama",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-089",
+    "detail_id": "BS2026001089",
+    "name_ko": "날쌩마",
+    "illustrator": "danciao",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-090-Alumi",
+    "detail_id": "BS2026001090",
+    "name_ko": "날쌩마",
+    "illustrator": "SIE NANAHARA",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-091",
+    "detail_id": "BS2026001091",
+    "name_ko": "마그마",
+    "illustrator": "Naoyo Kimura",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-092",
+    "detail_id": "BS2026001092",
+    "name_ko": "마그마번",
+    "illustrator": "Tonji Matsuno",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-093",
+    "detail_id": "BS2026001093",
+    "name_ko": "팔데아 켄타로스",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-094",
+    "detail_id": "BS2026001094",
+    "name_ko": "부스터 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-094-Alumi",
+    "detail_id": "BS2026001094",
+    "name_ko": "부스터 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-095-Alumi",
+    "detail_id": "BS2026001095",
+    "name_ko": "마그마그",
+    "illustrator": "Gapao",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-096-Alumi",
+    "detail_id": "BS2026001096",
+    "name_ko": "마그카르고 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-097",
+    "detail_id": "BS2026001097",
+    "name_ko": "델빌",
+    "illustrator": "REND",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-098",
+    "detail_id": "BS2026001098",
+    "name_ko": "헬가",
+    "illustrator": "burari",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-099",
+    "detail_id": "BS2026001099",
+    "name_ko": "로켓단의 델빌",
+    "illustrator": "Krgc",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-100",
+    "detail_id": "BS2026001100",
+    "name_ko": "로켓단의 헬가",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 52
+  },
+  {
+    "card_id": "MC-101",
+    "detail_id": "BS2026001101",
+    "name_ko": "코터스",
+    "illustrator": "kodama",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-101-Alumi",
+    "detail_id": "BS2026001101",
+    "name_ko": "코터스",
+    "illustrator": "kodama",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-102",
+    "detail_id": "BS2026001102",
+    "name_ko": "캐스퐁 태양의 모습",
+    "illustrator": "osare",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-103",
+    "detail_id": "BS2026001103",
+    "name_ko": "불꽃숭이",
+    "illustrator": "Jerky",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-104",
+    "detail_id": "BS2026001104",
+    "name_ko": "파이숭이",
+    "illustrator": "Scav",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-105",
+    "detail_id": "BS2026001105",
+    "name_ko": "초염몽",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-106",
+    "detail_id": "BS2026001106",
+    "name_ko": "비크티니",
+    "illustrator": "Shibuzoh.",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-107",
+    "detail_id": "BS2026001107",
+    "name_ko": "비크티니",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-107-Alumi",
+    "detail_id": "BS2026001107",
+    "name_ko": "비크티니",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-108",
+    "detail_id": "BS2026001108",
+    "name_ko": "뚜꾸리",
+    "illustrator": "Teeziro",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-109",
+    "detail_id": "BS2026001109",
+    "name_ko": "뚜꾸리",
+    "illustrator": "Uninori",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-110",
+    "detail_id": "BS2026001110",
+    "name_ko": "차오꿀",
+    "illustrator": "Teeziro",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-111",
+    "detail_id": "BS2026001111",
+    "name_ko": "차오꿀",
+    "illustrator": "Aliya Chen",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-112",
+    "detail_id": "BS2026001112",
+    "name_ko": "염무왕",
+    "illustrator": "Teeziro",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-113",
+    "detail_id": "BS2026001113",
+    "name_ko": "메가염무왕 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-113-Alumi",
+    "detail_id": "BS2026001113",
+    "name_ko": "메가염무왕 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-114",
+    "detail_id": "BS2026001114",
+    "name_ko": "바오프",
+    "illustrator": "Wintr Wandr",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-114-Alumi",
+    "detail_id": "BS2026001114",
+    "name_ko": "바오프",
+    "illustrator": "Wintr Wandr",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-115",
+    "detail_id": "BS2026001115",
+    "name_ko": "바오키",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-115-Alumi",
+    "detail_id": "BS2026001115",
+    "name_ko": "바오키",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-116",
+    "detail_id": "BS2026001116",
+    "name_ko": "달막화",
+    "illustrator": "svlt",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-117",
+    "detail_id": "BS2026001117",
+    "name_ko": "불비달마",
+    "illustrator": "svlt",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-118",
+    "detail_id": "BS2026001118",
+    "name_ko": "N의 달막화",
+    "illustrator": "Gemi",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-119",
+    "detail_id": "BS2026001119",
+    "name_ko": "N의 불비달마",
+    "illustrator": "nagimiso",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-120",
+    "detail_id": "BS2026001120",
+    "name_ko": "앤티골",
+    "illustrator": "Minahamu",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-121",
+    "detail_id": "BS2026001121",
+    "name_ko": "활화르바",
+    "illustrator": "MARINA Chikazawa",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-122",
+    "detail_id": "BS2026001122",
+    "name_ko": "불카모스",
+    "illustrator": "matazo",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-123",
+    "detail_id": "BS2026001123",
+    "name_ko": "불카모스",
+    "illustrator": "Mitsuhiro Arita",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-124",
+    "detail_id": "BS2026001124",
+    "name_ko": "불카모스",
+    "illustrator": "mashu",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-125",
+    "detail_id": "BS2026001125",
+    "name_ko": "레시라무",
+    "illustrator": "Iwamoto05",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-126",
+    "detail_id": "BS2026001126",
+    "name_ko": "레시라무 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-126-Alumi",
+    "detail_id": "BS2026001126",
+    "name_ko": "레시라무 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-127",
+    "detail_id": "BS2026001127",
+    "name_ko": "레오꼬",
+    "illustrator": "Whisker",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-127-Alumi",
+    "detail_id": "BS2026001127",
+    "name_ko": "레오꼬",
+    "illustrator": "Whisker",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-128",
+    "detail_id": "BS2026001128",
+    "name_ko": "화염레오",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-128-Alumi",
+    "detail_id": "BS2026001128",
+    "name_ko": "화염레오",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-129",
+    "detail_id": "BS2026001129",
+    "name_ko": "볼케니온 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-129-Alumi",
+    "detail_id": "BS2026001129",
+    "name_ko": "볼케니온 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-130",
+    "detail_id": "BS2026001130",
+    "name_ko": "냐오불",
+    "illustrator": "REND",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-131",
+    "detail_id": "BS2026001131",
+    "name_ko": "냐오히트",
+    "illustrator": "Saya Tsuruta",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-132",
+    "detail_id": "BS2026001132",
+    "name_ko": "어흥염 ex",
+    "illustrator": "N-DESIGN Inc.",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-133",
+    "detail_id": "BS2026001133",
+    "name_ko": "춤추새",
+    "illustrator": "Heisuke Kitazawa",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-134",
+    "detail_id": "BS2026001134",
+    "name_ko": "야도뇽",
+    "illustrator": "Felicia Chen",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-135",
+    "detail_id": "BS2026001135",
+    "name_ko": "염뉴트",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-136",
+    "detail_id": "BS2026001136",
+    "name_ko": "폭거북스",
+    "illustrator": "Shigenori Negishi",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-137",
+    "detail_id": "BS2026001137",
+    "name_ko": "염버니",
+    "illustrator": "Cona Nitanda",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-138",
+    "detail_id": "BS2026001138",
+    "name_ko": "래비풋",
+    "illustrator": "aspara",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-139",
+    "detail_id": "BS2026001139",
+    "name_ko": "에이스번 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-140",
+    "detail_id": "BS2026001140",
+    "name_ko": "태우지네",
+    "illustrator": "Yukiko Baba",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-141",
+    "detail_id": "BS2026001141",
+    "name_ko": "다태우지네",
+    "illustrator": "Aliya Chen",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-142-Alumi",
+    "detail_id": "BS2026001142",
+    "name_ko": "뜨아거",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-143-Alumi",
+    "detail_id": "BS2026001143",
+    "name_ko": "악뜨거",
+    "illustrator": "Atsuya Uki",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-144-Alumi",
+    "detail_id": "BS2026001144",
+    "name_ko": "라우드본",
+    "illustrator": "akagi",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-145",
+    "detail_id": "BS2026001145",
+    "name_ko": "카르본",
+    "illustrator": "Krgc",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-145-Alumi",
+    "detail_id": "BS2026001145",
+    "name_ko": "카르본",
+    "illustrator": "Krgc",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-146",
+    "detail_id": "BS2026001146",
+    "name_ko": "카디나르마 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-146-Alumi",
+    "detail_id": "BS2026001146",
+    "name_ko": "카디나르마 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-147-Alumi",
+    "detail_id": "BS2026001147",
+    "name_ko": "스코빌런 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-148-Alumi",
+    "detail_id": "BS2026001148",
+    "name_ko": "오거폰 화덕의 가면",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-149",
+    "detail_id": "BS2026001149",
+    "name_ko": "오거폰 화덕의 가면 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-150",
+    "detail_id": "BS2026001150",
+    "name_ko": "꿰뚫는화염",
+    "illustrator": "Hasuno",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-151",
+    "detail_id": "BS2026001151",
+    "name_ko": "꿰뚫는화염 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-152",
+    "detail_id": "BS2026001152",
+    "name_ko": "쏘드라",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-153",
+    "detail_id": "BS2026001153",
+    "name_ko": "시드라",
+    "illustrator": "Yuya Oka",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-154",
+    "detail_id": "BS2026001154",
+    "name_ko": "킹드라 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-155",
+    "detail_id": "BS2026001155",
+    "name_ko": "이슬의 별가사리",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-156",
+    "detail_id": "BS2026001156",
+    "name_ko": "이슬의 아쿠스타",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-157",
+    "detail_id": "BS2026001157",
+    "name_ko": "이슬의 잉어킹",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-158",
+    "detail_id": "BS2026001158",
+    "name_ko": "이슬의 갸라도스",
+    "illustrator": "GOSSAN",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-159",
+    "detail_id": "BS2026001159",
+    "name_ko": "라프라스",
+    "illustrator": "rika",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-160",
+    "detail_id": "BS2026001160",
+    "name_ko": "이슬의 라프라스",
+    "illustrator": "En Morikura",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-161-Alumi",
+    "detail_id": "BS2026001161",
+    "name_ko": "샤미드 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-162",
+    "detail_id": "BS2026001162",
+    "name_ko": "글레이시아 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-162-Alumi",
+    "detail_id": "BS2026001162",
+    "name_ko": "글레이시아 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-163",
+    "detail_id": "BS2026001163",
+    "name_ko": "프리져",
+    "illustrator": "Takumi Wada",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-164",
+    "detail_id": "BS2026001164",
+    "name_ko": "리아코",
+    "illustrator": "MINAMINAMI Take",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-165",
+    "detail_id": "BS2026001165",
+    "name_ko": "리아코",
+    "illustrator": "REND",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-166",
+    "detail_id": "BS2026001166",
+    "name_ko": "엘리게이",
+    "illustrator": "Jerky",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-167",
+    "detail_id": "BS2026001167",
+    "name_ko": "엘리게이",
+    "illustrator": "Felicia Chen",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-168",
+    "detail_id": "BS2026001168",
+    "name_ko": "장크로다일",
+    "illustrator": "GOSSAN",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-169",
+    "detail_id": "BS2026001169",
+    "name_ko": "메가장크로다일 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-169-Alumi",
+    "detail_id": "BS2026001169",
+    "name_ko": "메가장크로다일 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-170",
+    "detail_id": "BS2026001170",
+    "name_ko": "포푸니",
+    "illustrator": "Krgc",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-171",
+    "detail_id": "BS2026001171",
+    "name_ko": "포푸니라",
+    "illustrator": "aspara",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-172",
+    "detail_id": "BS2026001172",
+    "name_ko": "만타인",
+    "illustrator": "satoma",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-173",
+    "detail_id": "BS2026001173",
+    "name_ko": "만타인",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-174",
+    "detail_id": "BS2026001174",
+    "name_ko": "스이쿤",
+    "illustrator": "Kuroimori",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-175",
+    "detail_id": "BS2026001175",
+    "name_ko": "연꽃몬",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-176",
+    "detail_id": "BS2026001176",
+    "name_ko": "로토스",
+    "illustrator": "Mousho",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-177",
+    "detail_id": "BS2026001177",
+    "name_ko": "로파파",
+    "illustrator": "Jerky",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-178",
+    "detail_id": "BS2026001178",
+    "name_ko": "샤프니아",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-179",
+    "detail_id": "BS2026001179",
+    "name_ko": "샤크니아",
+    "illustrator": "Shinji Kanda",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-180",
+    "detail_id": "BS2026001180",
+    "name_ko": "고래왕자",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-181",
+    "detail_id": "BS2026001181",
+    "name_ko": "고래왕",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-182",
+    "detail_id": "BS2026001182",
+    "name_ko": "가재군",
+    "illustrator": "Kouki Saitou",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-183",
+    "detail_id": "BS2026001183",
+    "name_ko": "가재장군",
+    "illustrator": "Kurata So",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-184",
+    "detail_id": "BS2026001184",
+    "name_ko": "빈티나",
+    "illustrator": "Kedamahadaitai Yawarakai",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-185-Alumi",
+    "detail_id": "BS2026001185",
+    "name_ko": "밀로틱 ex",
+    "illustrator": "hncl",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-186",
+    "detail_id": "BS2026001186",
+    "name_ko": "눈꼬마",
+    "illustrator": "Mékayu",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-187",
+    "detail_id": "BS2026001187",
+    "name_ko": "얼음귀신",
+    "illustrator": "Oku",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-188",
+    "detail_id": "BS2026001188",
+    "name_ko": "대굴레오",
+    "illustrator": "Teeziro",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-189",
+    "detail_id": "BS2026001189",
+    "name_ko": "씨레오",
+    "illustrator": "Mina Nakai",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-190",
+    "detail_id": "BS2026001190",
+    "name_ko": "씨카이저",
+    "illustrator": "Mitsuhiro Arita",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-191",
+    "detail_id": "BS2026001191",
+    "name_ko": "레지아이스",
+    "illustrator": "Takumi Wada",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-192",
+    "detail_id": "BS2026001192",
+    "name_ko": "레지아이스 ex",
+    "illustrator": "akagi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-192-Alumi",
+    "detail_id": "BS2026001192",
+    "name_ko": "레지아이스 ex",
+    "illustrator": "akagi",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-193",
+    "detail_id": "BS2026001193",
+    "name_ko": "브이젤",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-194",
+    "detail_id": "BS2026001194",
+    "name_ko": "플로젤",
+    "illustrator": "Shibuzoh.",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-195",
+    "detail_id": "BS2026001195",
+    "name_ko": "형광어",
+    "illustrator": "Yukiko Baba",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-196",
+    "detail_id": "BS2026001196",
+    "name_ko": "네오라이트",
+    "illustrator": "Shigenori Negishi",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-197",
+    "detail_id": "BS2026001197",
+    "name_ko": "꼬지보리",
+    "illustrator": "Mizue",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-198",
+    "detail_id": "BS2026001198",
+    "name_ko": "스완나",
+    "illustrator": "Mizue",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-199",
+    "detail_id": "BS2026001199",
+    "name_ko": "바닐프티",
+    "illustrator": "cochi8i",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-200",
+    "detail_id": "BS2026001200",
+    "name_ko": "바닐리치",
+    "illustrator": "cochi8i",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-201",
+    "detail_id": "BS2026001201",
+    "name_ko": "배바닐라",
+    "illustrator": "cochi8i",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-202",
+    "detail_id": "BS2026001202",
+    "name_ko": "프리지오",
+    "illustrator": "sui",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-203",
+    "detail_id": "BS2026001203",
+    "name_ko": "큐레무 ex",
+    "illustrator": "N-DESIGN Inc.",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-203-Alumi",
+    "detail_id": "BS2026001203",
+    "name_ko": "큐레무 ex",
+    "illustrator": "N-DESIGN Inc.",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-204",
+    "detail_id": "BS2026001204",
+    "name_ko": "블랙큐레무 ex",
+    "illustrator": "kawayoo",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-204-Alumi",
+    "detail_id": "BS2026001204",
+    "name_ko": "블랙큐레무 ex",
+    "illustrator": "kawayoo",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-205",
+    "detail_id": "BS2026001205",
+    "name_ko": "케르디오 ex",
+    "illustrator": "PLANETA Yamashita",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-205-Alumi",
+    "detail_id": "BS2026001205",
+    "name_ko": "케르디오 ex",
+    "illustrator": "PLANETA Yamashita",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-206",
+    "detail_id": "BS2026001206",
+    "name_ko": "개구마르",
+    "illustrator": "MINAMINAMI Take",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-207",
+    "detail_id": "BS2026001207",
+    "name_ko": "개굴반장",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-208",
+    "detail_id": "BS2026001208",
+    "name_ko": "개굴닌자 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-209",
+    "detail_id": "BS2026001209",
+    "name_ko": "모단단게",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-210",
+    "detail_id": "BS2026001210",
+    "name_ko": "윽우지",
+    "illustrator": "OKACHEKE",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-211",
+    "detail_id": "BS2026001211",
+    "name_ko": "꾸왁스",
+    "illustrator": "Saboteri",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-211-Alumi",
+    "detail_id": "BS2026001211",
+    "name_ko": "꾸왁스",
+    "illustrator": "Saboteri",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-212",
+    "detail_id": "BS2026001212",
+    "name_ko": "아꾸왁",
+    "illustrator": "OKACHEKE",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-212-Alumi",
+    "detail_id": "BS2026001212",
+    "name_ko": "아꾸왁",
+    "illustrator": "OKACHEKE",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-213",
+    "detail_id": "BS2026001213",
+    "name_ko": "웨이니발",
+    "illustrator": "nagimiso",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-213-Alumi",
+    "detail_id": "BS2026001213",
+    "name_ko": "웨이니발",
+    "illustrator": "nagimiso",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-214",
+    "detail_id": "BS2026001214",
+    "name_ko": "맨돌핀",
+    "illustrator": "Narumi Sato",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-215",
+    "detail_id": "BS2026001215",
+    "name_ko": "돌핀맨",
+    "illustrator": "Ligton",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-216-Alumi",
+    "detail_id": "BS2026001216",
+    "name_ko": "돌핀맨 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-217",
+    "detail_id": "BS2026001217",
+    "name_ko": "터벅고래",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-218",
+    "detail_id": "BS2026001218",
+    "name_ko": "우락고래",
+    "illustrator": "Uta",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-219",
+    "detail_id": "BS2026001219",
+    "name_ko": "가비루사",
+    "illustrator": "GOTO minori",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-220",
+    "detail_id": "BS2026001220",
+    "name_ko": "어써러셔 ex",
+    "illustrator": "N-DESIGN Inc.",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-221",
+    "detail_id": "BS2026001221",
+    "name_ko": "굽이치는물결",
+    "illustrator": "kawayoo",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-222",
+    "detail_id": "BS2026001222",
+    "name_ko": "굽이치는물결 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-223-Alumi",
+    "detail_id": "BS2026001223",
+    "name_ko": "오거폰 우물의 가면",
+    "illustrator": "rika",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-224",
+    "detail_id": "BS2026001224",
+    "name_ko": "오거폰 우물의 가면 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-225",
+    "detail_id": "BS2026001225",
+    "name_ko": "피카츄",
+    "illustrator": "kamonabe",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-225-Alumi",
+    "detail_id": "BS2026001225",
+    "name_ko": "피카츄",
+    "illustrator": "kamonabe",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-226",
+    "detail_id": "BS2026001226",
+    "name_ko": "라이츄",
+    "illustrator": "Iori Suzuki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-226-Alumi",
+    "detail_id": "BS2026001226",
+    "name_ko": "라이츄",
+    "illustrator": "Iori Suzuki",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-227",
+    "detail_id": "BS2026001227",
+    "name_ko": "피카츄 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-227-Alumi",
+    "detail_id": "BS2026001227",
+    "name_ko": "피카츄 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-228",
+    "detail_id": "BS2026001228",
+    "name_ko": "알로라 꼬마돌",
+    "illustrator": "svlt",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-229",
+    "detail_id": "BS2026001229",
+    "name_ko": "알로라 데구리",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-230",
+    "detail_id": "BS2026001230",
+    "name_ko": "알로라 딱구리",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-231",
+    "detail_id": "BS2026001231",
+    "name_ko": "코일",
+    "illustrator": "Hoshino KURO",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-232",
+    "detail_id": "BS2026001232",
+    "name_ko": "레어코일",
+    "illustrator": "Nisota Niso",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-233-Alumi",
+    "detail_id": "BS2026001233",
+    "name_ko": "찌리리공 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-234-Alumi",
+    "detail_id": "BS2026001234",
+    "name_ko": "모야모의 찌리리공",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-235-Alumi",
+    "detail_id": "BS2026001235",
+    "name_ko": "모야모의 붐볼",
+    "illustrator": "GOTO minori",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-236",
+    "detail_id": "BS2026001236",
+    "name_ko": "에레브",
+    "illustrator": "Amelicart",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-237",
+    "detail_id": "BS2026001237",
+    "name_ko": "에레키블 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-237-Alumi",
+    "detail_id": "BS2026001237",
+    "name_ko": "에레키블 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-238-Alumi",
+    "detail_id": "BS2026001238",
+    "name_ko": "쥬피썬더 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-239",
+    "detail_id": "BS2026001239",
+    "name_ko": "썬더",
+    "illustrator": "Nisota Niso",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-240",
+    "detail_id": "BS2026001240",
+    "name_ko": "썬더",
+    "illustrator": "GOSSAN",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-241-Alumi",
+    "detail_id": "BS2026001241",
+    "name_ko": "심향의 피츄",
+    "illustrator": "Narumi Sato",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-242",
+    "detail_id": "BS2026001242",
+    "name_ko": "썬더라이",
+    "illustrator": "Narano",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-243",
+    "detail_id": "BS2026001243",
+    "name_ko": "썬더볼트",
+    "illustrator": "Izucch",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-244",
+    "detail_id": "BS2026001244",
+    "name_ko": "꼬링크",
+    "illustrator": "Yuu Nishida",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-245",
+    "detail_id": "BS2026001245",
+    "name_ko": "럭시오",
+    "illustrator": "Takumi Wada",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-246",
+    "detail_id": "BS2026001246",
+    "name_ko": "렌트라 ex",
+    "illustrator": "PLANETA Yamashita",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-247-Alumi",
+    "detail_id": "BS2026001247",
+    "name_ko": "파치리스",
+    "illustrator": "tono",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-248",
+    "detail_id": "BS2026001248",
+    "name_ko": "로토무",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-249",
+    "detail_id": "BS2026001249",
+    "name_ko": "줄뮤마",
+    "illustrator": "kamonabe",
+    "art_distance": 10
+  },
+  {
+    "card_id": "MC-250",
+    "detail_id": "BS2026001250",
+    "name_ko": "줄뮤마",
+    "illustrator": "Mugi Hamada",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-251",
+    "detail_id": "BS2026001251",
+    "name_ko": "제브라이카",
+    "illustrator": "Sanosuke Sakuma",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-252",
+    "detail_id": "BS2026001252",
+    "name_ko": "제브라이카",
+    "illustrator": "Mugi Hamada",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-253",
+    "detail_id": "BS2026001253",
+    "name_ko": "에몽가",
+    "illustrator": "Tomowaka",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-253-Alumi",
+    "detail_id": "BS2026001253",
+    "name_ko": "에몽가",
+    "illustrator": "Tomowaka",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-254",
+    "detail_id": "BS2026001254",
+    "name_ko": "파쪼옥",
+    "illustrator": "Nisota Niso",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-255",
+    "detail_id": "BS2026001255",
+    "name_ko": "전툴라 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-256",
+    "detail_id": "BS2026001256",
+    "name_ko": "저리어",
+    "illustrator": "Jerky",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-257",
+    "detail_id": "BS2026001257",
+    "name_ko": "저리릴",
+    "illustrator": "Jerky",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-258",
+    "detail_id": "BS2026001258",
+    "name_ko": "볼트로스",
+    "illustrator": "hncl",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-259",
+    "detail_id": "BS2026001259",
+    "name_ko": "제크로무 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-260",
+    "detail_id": "BS2026001260",
+    "name_ko": "목도리키텔",
+    "illustrator": "Taiga Kayama",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-261",
+    "detail_id": "BS2026001261",
+    "name_ko": "일레도리자드",
+    "illustrator": "Atsuya Uki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-262",
+    "detail_id": "BS2026001262",
+    "name_ko": "전지충이",
+    "illustrator": "Misa Tsutsui",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-263",
+    "detail_id": "BS2026001263",
+    "name_ko": "투구뿌논",
+    "illustrator": "Shiburingaru",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-264",
+    "detail_id": "BS2026001264",
+    "name_ko": "토게데마루",
+    "illustrator": "Susumu Maeya",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-264-Alumi",
+    "detail_id": "BS2026001264",
+    "name_ko": "토게데마루",
+    "illustrator": "Susumu Maeya",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-265",
+    "detail_id": "BS2026001265",
+    "name_ko": "카푸꼬꼬꼭",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-266",
+    "detail_id": "BS2026001266",
+    "name_ko": "제라오라",
+    "illustrator": "kantaro",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-267",
+    "detail_id": "BS2026001267",
+    "name_ko": "제라오라",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-268",
+    "detail_id": "BS2026001268",
+    "name_ko": "멍파치",
+    "illustrator": "kurumitsu",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-269",
+    "detail_id": "BS2026001269",
+    "name_ko": "펄스멍",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-270",
+    "detail_id": "BS2026001270",
+    "name_ko": "모르페코",
+    "illustrator": "kodama",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-270-Alumi",
+    "detail_id": "BS2026001270",
+    "name_ko": "모르페코",
+    "illustrator": "kodama",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-271",
+    "detail_id": "BS2026001271",
+    "name_ko": "빈나두",
+    "illustrator": "nisimono",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-272",
+    "detail_id": "BS2026001272",
+    "name_ko": "찌리배리",
+    "illustrator": "Mina Nakai",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-273",
+    "detail_id": "BS2026001273",
+    "name_ko": "모야모의 빈나두",
+    "illustrator": "kurumitsu",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-273-Alumi",
+    "detail_id": "BS2026001273",
+    "name_ko": "모야모의 빈나두",
+    "illustrator": "kurumitsu",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-274",
+    "detail_id": "BS2026001274",
+    "name_ko": "모야모의 찌리배리 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-274-Alumi",
+    "detail_id": "BS2026001274",
+    "name_ko": "모야모의 찌리배리 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-275",
+    "detail_id": "BS2026001275",
+    "name_ko": "찌리비",
+    "illustrator": "Pani Kobayashi",
+    "art_distance": 8
+  },
+  {
+    "card_id": "MC-276",
+    "detail_id": "BS2026001276",
+    "name_ko": "찌리비크",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-277",
+    "detail_id": "BS2026001277",
+    "name_ko": "찌리비크",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-278",
+    "detail_id": "BS2026001278",
+    "name_ko": "모야모의 찌리비",
+    "illustrator": "Akira Komayama",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-278-Alumi",
+    "detail_id": "BS2026001278",
+    "name_ko": "모야모의 찌리비",
+    "illustrator": "Akira Komayama",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-279",
+    "detail_id": "BS2026001279",
+    "name_ko": "모야모의 찌리비크",
+    "illustrator": "chibi",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-279-Alumi",
+    "detail_id": "BS2026001279",
+    "name_ko": "모야모의 찌리비크",
+    "illustrator": "chibi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-280",
+    "detail_id": "BS2026001280",
+    "name_ko": "무쇠손",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 10
+  },
+  {
+    "card_id": "MC-281",
+    "detail_id": "BS2026001281",
+    "name_ko": "무쇠가시",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-282",
+    "detail_id": "BS2026001282",
+    "name_ko": "무쇠가시 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-283",
+    "detail_id": "BS2026001283",
+    "name_ko": "미라이돈",
+    "illustrator": "hncl",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-284",
+    "detail_id": "BS2026001284",
+    "name_ko": "미라이돈 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-284-Alumi",
+    "detail_id": "BS2026001284",
+    "name_ko": "미라이돈 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-285",
+    "detail_id": "BS2026001285",
+    "name_ko": "삐삐",
+    "illustrator": "satoma",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-286",
+    "detail_id": "BS2026001286",
+    "name_ko": "픽시",
+    "illustrator": "satoma",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-287",
+    "detail_id": "BS2026001287",
+    "name_ko": "릴리에의 삐삐 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-287-Alumi",
+    "detail_id": "BS2026001287",
+    "name_ko": "릴리에의 삐삐 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-288",
+    "detail_id": "BS2026001288",
+    "name_ko": "로켓단의 슬리프",
+    "illustrator": "matazo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-289",
+    "detail_id": "BS2026001289",
+    "name_ko": "로켓단의 슬리퍼",
+    "illustrator": "Yuya Oka",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-290",
+    "detail_id": "BS2026001290",
+    "name_ko": "로켓단의 뮤츠 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-291",
+    "detail_id": "BS2026001291",
+    "name_ko": "토게피",
+    "illustrator": "Yoko Hishida",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-292",
+    "detail_id": "BS2026001292",
+    "name_ko": "토게틱",
+    "illustrator": "Teeziro",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-293",
+    "detail_id": "BS2026001293",
+    "name_ko": "토게키스",
+    "illustrator": "Narano",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-294",
+    "detail_id": "BS2026001294",
+    "name_ko": "마릴",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-295",
+    "detail_id": "BS2026001295",
+    "name_ko": "마릴",
+    "illustrator": "Yoshimoto Yoshimon",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-296",
+    "detail_id": "BS2026001296",
+    "name_ko": "마릴리",
+    "illustrator": "Makura Tami",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-297",
+    "detail_id": "BS2026001297",
+    "name_ko": "마릴리 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-297-Alumi",
+    "detail_id": "BS2026001297",
+    "name_ko": "마릴리 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-298",
+    "detail_id": "BS2026001298",
+    "name_ko": "에브이 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-298-Alumi",
+    "detail_id": "BS2026001298",
+    "name_ko": "에브이 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-299-Alumi",
+    "detail_id": "BS2026001299",
+    "name_ko": "님피아 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-300",
+    "detail_id": "BS2026001300",
+    "name_ko": "키링키",
+    "illustrator": "matazo",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-301",
+    "detail_id": "BS2026001301",
+    "name_ko": "키링키",
+    "illustrator": "Shinji Kanda",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-302",
+    "detail_id": "BS2026001302",
+    "name_ko": "키키링",
+    "illustrator": "Dsuke",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-303",
+    "detail_id": "BS2026001303",
+    "name_ko": "블루",
+    "illustrator": "Gapao",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-304",
+    "detail_id": "BS2026001304",
+    "name_ko": "그랑블루",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-305-Alumi",
+    "detail_id": "BS2026001305",
+    "name_ko": "피그점프",
+    "illustrator": "toi8",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-306-Alumi",
+    "detail_id": "BS2026001306",
+    "name_ko": "피그킹",
+    "illustrator": "cochi8i",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-307",
+    "detail_id": "BS2026001307",
+    "name_ko": "어둠대신",
+    "illustrator": "miki kudo",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-308",
+    "detail_id": "BS2026001308",
+    "name_ko": "해골몽",
+    "illustrator": "IKEDA Saki",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-309",
+    "detail_id": "BS2026001309",
+    "name_ko": "미라몽",
+    "illustrator": "Aya Kusube",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-310",
+    "detail_id": "BS2026001310",
+    "name_ko": "야느와르몽",
+    "illustrator": "danciao",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-311",
+    "detail_id": "BS2026001311",
+    "name_ko": "라티아스",
+    "illustrator": "Takumi Wada",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-312",
+    "detail_id": "BS2026001312",
+    "name_ko": "라티아스 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-312-Alumi",
+    "detail_id": "BS2026001312",
+    "name_ko": "라티아스 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-313",
+    "detail_id": "BS2026001313",
+    "name_ko": "라티오스",
+    "illustrator": "kantaro",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-313-Alumi",
+    "detail_id": "BS2026001313",
+    "name_ko": "라티오스",
+    "illustrator": "kantaro",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-314",
+    "detail_id": "BS2026001314",
+    "name_ko": "유크시",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-315",
+    "detail_id": "BS2026001315",
+    "name_ko": "엠라이트",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-316",
+    "detail_id": "BS2026001316",
+    "name_ko": "아그놈",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-317",
+    "detail_id": "BS2026001317",
+    "name_ko": "크레세리아",
+    "illustrator": "matazo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-318",
+    "detail_id": "BS2026001318",
+    "name_ko": "심보러",
+    "illustrator": "svlt",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-319",
+    "detail_id": "BS2026001319",
+    "name_ko": "데스마스",
+    "illustrator": "IKEDA Saki",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-320",
+    "detail_id": "BS2026001320",
+    "name_ko": "데스마스",
+    "illustrator": "Bun Toujo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-321",
+    "detail_id": "BS2026001321",
+    "name_ko": "데스니칸",
+    "illustrator": "Shiburingaru",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-322",
+    "detail_id": "BS2026001322",
+    "name_ko": "데스니칸",
+    "illustrator": "Bun Toujo",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-323",
+    "detail_id": "BS2026001323",
+    "name_ko": "고디탱",
+    "illustrator": "Mousho",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-324",
+    "detail_id": "BS2026001324",
+    "name_ko": "고디보미",
+    "illustrator": "Mousho",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-325",
+    "detail_id": "BS2026001325",
+    "name_ko": "고디모아젤",
+    "illustrator": "Mousho",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-326",
+    "detail_id": "BS2026001326",
+    "name_ko": "리그레",
+    "illustrator": "Tomokazu Komiya",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-327",
+    "detail_id": "BS2026001327",
+    "name_ko": "벰크",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-328",
+    "detail_id": "BS2026001328",
+    "name_ko": "플라베베",
+    "illustrator": "Yukiko Baba",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-329",
+    "detail_id": "BS2026001329",
+    "name_ko": "플라엣테",
+    "illustrator": "mingo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-330",
+    "detail_id": "BS2026001330",
+    "name_ko": "플라제스",
+    "illustrator": "Ligton",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-331",
+    "detail_id": "BS2026001331",
+    "name_ko": "냐스퍼",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-332",
+    "detail_id": "BS2026001332",
+    "name_ko": "냐오닉스",
+    "illustrator": "Yoriyuki Ikegami",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-333",
+    "detail_id": "BS2026001333",
+    "name_ko": "나룸퍼프",
+    "illustrator": "Saya Tsuruta",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-334",
+    "detail_id": "BS2026001334",
+    "name_ko": "나루림",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-335",
+    "detail_id": "BS2026001335",
+    "name_ko": "제르네아스",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-336",
+    "detail_id": "BS2026001336",
+    "name_ko": "춤추새",
+    "illustrator": "saino misaki",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-337",
+    "detail_id": "BS2026001337",
+    "name_ko": "춤추새",
+    "illustrator": "aspara",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-338-Alumi",
+    "detail_id": "BS2026001338",
+    "name_ko": "릴리에의 에블리",
+    "illustrator": "Saya Tsuruta",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-339-Alumi",
+    "detail_id": "BS2026001339",
+    "name_ko": "릴리에의 에리본",
+    "illustrator": "tono",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-340-Alumi",
+    "detail_id": "BS2026001340",
+    "name_ko": "릴리에의 큐아링",
+    "illustrator": "Narumi Sato",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-341",
+    "detail_id": "BS2026001341",
+    "name_ko": "로켓단의 따라큐",
+    "illustrator": "DOM",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-342",
+    "detail_id": "BS2026001342",
+    "name_ko": "카푸나비나",
+    "illustrator": "Natsumi Yoshida",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-343",
+    "detail_id": "BS2026001343",
+    "name_ko": "메롱꿍",
+    "illustrator": "Haru Akasaka",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-344",
+    "detail_id": "BS2026001344",
+    "name_ko": "쏘겨모",
+    "illustrator": "Lee HyunJung",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-345",
+    "detail_id": "BS2026001345",
+    "name_ko": "오롱털",
+    "illustrator": "Nisota Niso",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-346",
+    "detail_id": "BS2026001346",
+    "name_ko": "러브로스",
+    "illustrator": "DOM",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-347",
+    "detail_id": "BS2026001347",
+    "name_ko": "쫀도기",
+    "illustrator": "Narumi Sato",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-348",
+    "detail_id": "BS2026001348",
+    "name_ko": "바우첼 ex",
+    "illustrator": "You Iribi",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-349",
+    "detail_id": "BS2026001349",
+    "name_ko": "망망이",
+    "illustrator": "Narumi Sato",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-349-Alumi",
+    "detail_id": "BS2026001349",
+    "name_ko": "망망이",
+    "illustrator": "Narumi Sato",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-350",
+    "detail_id": "BS2026001350",
+    "name_ko": "묘두기",
+    "illustrator": "matazo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-351",
+    "detail_id": "BS2026001351",
+    "name_ko": "묘두기 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-351-Alumi",
+    "detail_id": "BS2026001351",
+    "name_ko": "묘두기 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-352",
+    "detail_id": "BS2026001352",
+    "name_ko": "우렁찬꼬리",
+    "illustrator": "kawayoo",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-353",
+    "detail_id": "BS2026001353",
+    "name_ko": "우렁찬꼬리 ex",
+    "illustrator": "akagi",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-354",
+    "detail_id": "BS2026001354",
+    "name_ko": "날개치는머리",
+    "illustrator": "Ebila",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-355",
+    "detail_id": "BS2026001355",
+    "name_ko": "날개치는머리",
+    "illustrator": "kodama",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-356",
+    "detail_id": "BS2026001356",
+    "name_ko": "모으령",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-357",
+    "detail_id": "BS2026001357",
+    "name_ko": "무쇠무인",
+    "illustrator": "takuyoa",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-358",
+    "detail_id": "BS2026001358",
+    "name_ko": "이야후",
+    "illustrator": "kodama",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-359",
+    "detail_id": "BS2026001359",
+    "name_ko": "기로치",
+    "illustrator": "Kouki Saitou",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-360",
+    "detail_id": "BS2026001360",
+    "name_ko": "무쇠암석",
+    "illustrator": "GIDORA",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-361",
+    "detail_id": "BS2026001361",
+    "name_ko": "무쇠감투 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-362",
+    "detail_id": "BS2026001362",
+    "name_ko": "꾸꾸리",
+    "illustrator": "REND",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-363",
+    "detail_id": "BS2026001363",
+    "name_ko": "메꾸리",
+    "illustrator": "Aliya Chen",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-364",
+    "detail_id": "BS2026001364",
+    "name_ko": "맘모꾸리 ex",
+    "illustrator": "Nisota Niso",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-365",
+    "detail_id": "BS2026001365",
+    "name_ko": "코코리",
+    "illustrator": "ryoma uratsuka",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-366",
+    "detail_id": "BS2026001366",
+    "name_ko": "코리갑",
+    "illustrator": "GOSSAN",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-367",
+    "detail_id": "BS2026001367",
+    "name_ko": "카포에라",
+    "illustrator": "Kouki Saitou",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-368",
+    "detail_id": "BS2026001368",
+    "name_ko": "요가랑",
+    "illustrator": "Natsumi Miyanose",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-368-Alumi",
+    "detail_id": "BS2026001368",
+    "name_ko": "요가랑",
+    "illustrator": "Natsumi Miyanose",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-369",
+    "detail_id": "BS2026001369",
+    "name_ko": "요가램",
+    "illustrator": "Masako Tomii",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-369-Alumi",
+    "detail_id": "BS2026001369",
+    "name_ko": "요가램",
+    "illustrator": "Masako Tomii",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-370",
+    "detail_id": "BS2026001370",
+    "name_ko": "요가램 ex",
+    "illustrator": "PLANETA Yamashita",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-371",
+    "detail_id": "BS2026001371",
+    "name_ko": "루나톤",
+    "illustrator": "Whisker",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-372",
+    "detail_id": "BS2026001372",
+    "name_ko": "솔록",
+    "illustrator": "Whisker",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-373",
+    "detail_id": "BS2026001373",
+    "name_ko": "레지락",
+    "illustrator": "Uta",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-374",
+    "detail_id": "BS2026001374",
+    "name_ko": "레지락 ex",
+    "illustrator": "Nisota Niso",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-374-Alumi",
+    "detail_id": "BS2026001374",
+    "name_ko": "레지락 ex",
+    "illustrator": "Nisota Niso",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-375",
+    "detail_id": "BS2026001375",
+    "name_ko": "그란돈",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-376",
+    "detail_id": "BS2026001376",
+    "name_ko": "난천의 딥상어동",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-377",
+    "detail_id": "BS2026001377",
+    "name_ko": "난천의 한바이트",
+    "illustrator": "Taira Akitsu",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-378",
+    "detail_id": "BS2026001378",
+    "name_ko": "난천의 한카리아스 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-379",
+    "detail_id": "BS2026001379",
+    "name_ko": "리오르",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-380",
+    "detail_id": "BS2026001380",
+    "name_ko": "루카리오 ex",
+    "illustrator": "PLANETA Igarashi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-381",
+    "detail_id": "BS2026001381",
+    "name_ko": "삐딱구리",
+    "illustrator": "Aliya Chen",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-382",
+    "detail_id": "BS2026001382",
+    "name_ko": "삐딱구리",
+    "illustrator": "matazo",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-383",
+    "detail_id": "BS2026001383",
+    "name_ko": "독개굴",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-384",
+    "detail_id": "BS2026001384",
+    "name_ko": "독개굴",
+    "illustrator": "Hasuno",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-385",
+    "detail_id": "BS2026001385",
+    "name_ko": "두더류",
+    "illustrator": "OKACHEKE",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-386",
+    "detail_id": "BS2026001386",
+    "name_ko": "몰드류",
+    "illustrator": "Yuya Oka",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-387",
+    "detail_id": "BS2026001387",
+    "name_ko": "몰드류 ex",
+    "illustrator": "N-DESIGN Inc.",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-388",
+    "detail_id": "BS2026001388",
+    "name_ko": "으랏차",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-389",
+    "detail_id": "BS2026001389",
+    "name_ko": "토쇠골",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-390",
+    "detail_id": "BS2026001390",
+    "name_ko": "노보청",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-391",
+    "detail_id": "BS2026001391",
+    "name_ko": "타격귀",
+    "illustrator": "Dsuke",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-392",
+    "detail_id": "BS2026001392",
+    "name_ko": "아켄",
+    "illustrator": "Haru Akasaka",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-393",
+    "detail_id": "BS2026001393",
+    "name_ko": "아케오스",
+    "illustrator": "Haru Akasaka",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-394",
+    "detail_id": "BS2026001394",
+    "name_ko": "메더 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-394-Alumi",
+    "detail_id": "BS2026001394",
+    "name_ko": "메더 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-395",
+    "detail_id": "BS2026001395",
+    "name_ko": "비조푸",
+    "illustrator": "Keisin",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-396",
+    "detail_id": "BS2026001396",
+    "name_ko": "비조도",
+    "illustrator": "Keisin",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-397",
+    "detail_id": "BS2026001397",
+    "name_ko": "랜드로스",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-398-Alumi",
+    "detail_id": "BS2026001398",
+    "name_ko": "랜드로스",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-399",
+    "detail_id": "BS2026001399",
+    "name_ko": "판짱",
+    "illustrator": "Yuriko Akase",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-400",
+    "detail_id": "BS2026001400",
+    "name_ko": "멜리시",
+    "illustrator": "Eri Kamei",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-401",
+    "detail_id": "BS2026001401",
+    "name_ko": "오기지게",
+    "illustrator": "Scav",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-402",
+    "detail_id": "BS2026001402",
+    "name_ko": "암멍이",
+    "illustrator": "sui",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-403",
+    "detail_id": "BS2026001403",
+    "name_ko": "루가루암",
+    "illustrator": "Yoshioka",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-404",
+    "detail_id": "BS2026001404",
+    "name_ko": "머드나기",
+    "illustrator": "Narumi Sato",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-405",
+    "detail_id": "BS2026001405",
+    "name_ko": "만마드",
+    "illustrator": "Naoyo Kimura",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-406",
+    "detail_id": "BS2026001406",
+    "name_ko": "만마드",
+    "illustrator": "Uta",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-407",
+    "detail_id": "BS2026001407",
+    "name_ko": "내던숭이",
+    "illustrator": "Teeziro",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-408",
+    "detail_id": "BS2026001408",
+    "name_ko": "마샤도",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-409",
+    "detail_id": "BS2026001409",
+    "name_ko": "탄동",
+    "illustrator": "Aya Kusube",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-410",
+    "detail_id": "BS2026001410",
+    "name_ko": "탄차곤",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-411",
+    "detail_id": "BS2026001411",
+    "name_ko": "석탄산",
+    "illustrator": "Shiburingaru",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-412",
+    "detail_id": "BS2026001412",
+    "name_ko": "때때무노",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-413",
+    "detail_id": "BS2026001413",
+    "name_ko": "케오퍼스",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-414",
+    "detail_id": "BS2026001414",
+    "name_ko": "돌헨진",
+    "illustrator": "Hitoshi Ariga",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-415",
+    "detail_id": "BS2026001415",
+    "name_ko": "다투곰 붉은 달",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-416",
+    "detail_id": "BS2026001416",
+    "name_ko": "베베솔트",
+    "illustrator": "sowsow",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-417",
+    "detail_id": "BS2026001417",
+    "name_ko": "스태솔트",
+    "illustrator": "kodama",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-418",
+    "detail_id": "BS2026001418",
+    "name_ko": "콜로솔트",
+    "illustrator": "danciao",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-419",
+    "detail_id": "BS2026001419",
+    "name_ko": "페퍼의 들눈해",
+    "illustrator": "Fujimoto Gold",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-420",
+    "detail_id": "BS2026001420",
+    "name_ko": "페퍼의 육파리",
+    "illustrator": "Yuya Oka",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-421",
+    "detail_id": "BS2026001421",
+    "name_ko": "절벼게",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-421-Alumi",
+    "detail_id": "BS2026001421",
+    "name_ko": "절벼게",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-422",
+    "detail_id": "BS2026001422",
+    "name_ko": "위대한엄니",
+    "illustrator": "Mitsuhiro Arita",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-423",
+    "detail_id": "BS2026001423",
+    "name_ko": "땅을기는날개",
+    "illustrator": "Shinji Kanda",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-424",
+    "detail_id": "BS2026001424",
+    "name_ko": "모래털가죽",
+    "illustrator": "DOM",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-425",
+    "detail_id": "BS2026001425",
+    "name_ko": "코라이돈 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-425-Alumi",
+    "detail_id": "BS2026001425",
+    "name_ko": "코라이돈 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-426",
+    "detail_id": "BS2026001426",
+    "name_ko": "조타구",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-427",
+    "detail_id": "BS2026001427",
+    "name_ko": "오거폰 주춧돌의 가면",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-427-Alumi",
+    "detail_id": "BS2026001427",
+    "name_ko": "오거폰 주춧돌의 가면",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-428",
+    "detail_id": "BS2026001428",
+    "name_ko": "오거폰 주춧돌의 가면 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-429",
+    "detail_id": "BS2026001429",
+    "name_ko": "무쇠암석 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-429-Alumi",
+    "detail_id": "BS2026001429",
+    "name_ko": "무쇠암석 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-430",
+    "detail_id": "BS2026001430",
+    "name_ko": "아보",
+    "illustrator": "Shimaris Yukichi",
+    "art_distance": 50
+  },
+  {
+    "card_id": "MC-431",
+    "detail_id": "BS2026001431",
+    "name_ko": "아보크",
+    "illustrator": "Minato",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-432",
+    "detail_id": "BS2026001432",
+    "name_ko": "로켓단의 니드런♀",
+    "illustrator": "REND",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-433",
+    "detail_id": "BS2026001433",
+    "name_ko": "로켓단의 니드리나",
+    "illustrator": "Taiga Kasai",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-434",
+    "detail_id": "BS2026001434",
+    "name_ko": "로켓단의 니드퀸",
+    "illustrator": "hncl",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-435",
+    "detail_id": "BS2026001435",
+    "name_ko": "로켓단의 니드런♂",
+    "illustrator": "buchi",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-436",
+    "detail_id": "BS2026001436",
+    "name_ko": "로켓단의 니드리노",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-437",
+    "detail_id": "BS2026001437",
+    "name_ko": "로켓단의 니드킹 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-437-Alumi",
+    "detail_id": "BS2026001437",
+    "name_ko": "로켓단의 니드킹 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 58
+  },
+  {
+    "card_id": "MC-438",
+    "detail_id": "BS2026001438",
+    "name_ko": "로켓단의 주뱃",
+    "illustrator": "toi8",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-439",
+    "detail_id": "BS2026001439",
+    "name_ko": "로켓단의 골뱃",
+    "illustrator": "AKIRA EGAWA",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-440",
+    "detail_id": "BS2026001440",
+    "name_ko": "로켓단의 크로뱃 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-440-Alumi",
+    "detail_id": "BS2026001440",
+    "name_ko": "로켓단의 크로뱃 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 50
+  },
+  {
+    "card_id": "MC-441",
+    "detail_id": "BS2026001441",
+    "name_ko": "고오스",
+    "illustrator": "Fujimoto Gold",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-442",
+    "detail_id": "BS2026001442",
+    "name_ko": "고오스",
+    "illustrator": "Saboteri",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-443",
+    "detail_id": "BS2026001443",
+    "name_ko": "고우스트",
+    "illustrator": "MAHOU",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-444",
+    "detail_id": "BS2026001444",
+    "name_ko": "고우스트",
+    "illustrator": "Rianti Hidayat",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-445",
+    "detail_id": "BS2026001445",
+    "name_ko": "팬텀 ex",
+    "illustrator": "Nisota Niso",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-446",
+    "detail_id": "BS2026001446",
+    "name_ko": "블래키 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-446-Alumi",
+    "detail_id": "BS2026001446",
+    "name_ko": "블래키 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-447",
+    "detail_id": "BS2026001447",
+    "name_ko": "로켓단의 니로우",
+    "illustrator": "Mugi Hamada",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-448",
+    "detail_id": "BS2026001448",
+    "name_ko": "로켓단의 포푸니",
+    "illustrator": "GIDORA",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-449",
+    "detail_id": "BS2026001449",
+    "name_ko": "델빌",
+    "illustrator": "Mékayu",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-450",
+    "detail_id": "BS2026001450",
+    "name_ko": "헬가",
+    "illustrator": "kawayoo",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-451",
+    "detail_id": "BS2026001451",
+    "name_ko": "포챠나",
+    "illustrator": "Miki Tanaka",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-452",
+    "detail_id": "BS2026001452",
+    "name_ko": "그라에나",
+    "illustrator": "akagi",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-453",
+    "detail_id": "BS2026001453",
+    "name_ko": "깜까미",
+    "illustrator": "0313",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-454",
+    "detail_id": "BS2026001454",
+    "name_ko": "앱솔",
+    "illustrator": "rika",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-455",
+    "detail_id": "BS2026001455",
+    "name_ko": "화강돌",
+    "illustrator": "mingo",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-456",
+    "detail_id": "BS2026001456",
+    "name_ko": "다크라이 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-456-Alumi",
+    "detail_id": "BS2026001456",
+    "name_ko": "다크라이 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-457",
+    "detail_id": "BS2026001457",
+    "name_ko": "N의 쌔비냥",
+    "illustrator": "Keisin",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-458",
+    "detail_id": "BS2026001458",
+    "name_ko": "마리의 쌔비냥",
+    "illustrator": "REND",
+    "art_distance": 48
+  },
+  {
+    "card_id": "MC-459",
+    "detail_id": "BS2026001459",
+    "name_ko": "마리의 레파르다스",
+    "illustrator": "Hasuno",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-460-Alumi",
+    "detail_id": "BS2026001460",
+    "name_ko": "마디네",
+    "illustrator": "Tomokazu Komiya",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-461-Alumi",
+    "detail_id": "BS2026001461",
+    "name_ko": "휠구",
+    "illustrator": "Krgc",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-462-Alumi",
+    "detail_id": "BS2026001462",
+    "name_ko": "펜드라",
+    "illustrator": "Shiburingaru",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-463",
+    "detail_id": "BS2026001463",
+    "name_ko": "마리의 곤율랭",
+    "illustrator": "Teeziro",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-464",
+    "detail_id": "BS2026001464",
+    "name_ko": "마리의 곤율거니",
+    "illustrator": "Kazumasa Yasukuni",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-465",
+    "detail_id": "BS2026001465",
+    "name_ko": "깨봉이",
+    "illustrator": "OKUBO",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-466",
+    "detail_id": "BS2026001466",
+    "name_ko": "더스트나",
+    "illustrator": "OKUBO",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-467",
+    "detail_id": "BS2026001467",
+    "name_ko": "조로아",
+    "illustrator": "akagi",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-468",
+    "detail_id": "BS2026001468",
+    "name_ko": "조로아크",
+    "illustrator": "akagi",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-469",
+    "detail_id": "BS2026001469",
+    "name_ko": "N의 조로아",
+    "illustrator": "Jiro Sasumo",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-470-Alumi",
+    "detail_id": "BS2026001470",
+    "name_ko": "N의 조로아크 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-471",
+    "detail_id": "BS2026001471",
+    "name_ko": "자망칼",
+    "illustrator": "matazo",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-472",
+    "detail_id": "BS2026001472",
+    "name_ko": "절각참",
+    "illustrator": "AKIRA EGAWA",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-473",
+    "detail_id": "BS2026001473",
+    "name_ko": "대도각참",
+    "illustrator": "nagimiso",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-474",
+    "detail_id": "BS2026001474",
+    "name_ko": "벌차이",
+    "illustrator": "Nisota Niso",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-474-Alumi",
+    "detail_id": "BS2026001474",
+    "name_ko": "벌차이",
+    "illustrator": "Nisota Niso",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-475",
+    "detail_id": "BS2026001475",
+    "name_ko": "버랜지나 ex",
+    "illustrator": "Ultimateinudog",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-475-Alumi",
+    "detail_id": "BS2026001475",
+    "name_ko": "버랜지나 ex",
+    "illustrator": "Ultimateinudog",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-476",
+    "detail_id": "BS2026001476",
+    "name_ko": "모노두",
+    "illustrator": "kodama",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-477",
+    "detail_id": "BS2026001477",
+    "name_ko": "디헤드",
+    "illustrator": "kodama",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-478",
+    "detail_id": "BS2026001478",
+    "name_ko": "삼삼드래 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-479",
+    "detail_id": "BS2026001479",
+    "name_ko": "부란다",
+    "illustrator": "nagimiso",
+    "art_distance": 50
+  },
+  {
+    "card_id": "MC-480-Alumi",
+    "detail_id": "BS2026001480",
+    "name_ko": "이벨타르",
+    "illustrator": "SIE NANAHARA",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-481",
+    "detail_id": "BS2026001481",
+    "name_ko": "이벨타르",
+    "illustrator": "akagi",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-482",
+    "detail_id": "BS2026001482",
+    "name_ko": "후파",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-483",
+    "detail_id": "BS2026001483",
+    "name_ko": "페퍼의 오라티프",
+    "illustrator": "Mina Nakai",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-484",
+    "detail_id": "BS2026001484",
+    "name_ko": "페퍼의 마피티프 ex",
+    "illustrator": "akagi",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-484-Alumi",
+    "detail_id": "BS2026001484",
+    "name_ko": "페퍼의 마피티프 ex",
+    "illustrator": "akagi",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-485",
+    "detail_id": "BS2026001485",
+    "name_ko": "떨구새",
+    "illustrator": "Aya Kusube",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-486",
+    "detail_id": "BS2026001486",
+    "name_ko": "키키링 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-487",
+    "detail_id": "BS2026001487",
+    "name_ko": "사나운버섯",
+    "illustrator": "danciao",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-488",
+    "detail_id": "BS2026001488",
+    "name_ko": "조타구 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 46
+  },
+  {
+    "card_id": "MC-489",
+    "detail_id": "BS2026001489",
+    "name_ko": "기로치 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-490",
+    "detail_id": "BS2026001490",
+    "name_ko": "복숭악동",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-491",
+    "detail_id": "BS2026001491",
+    "name_ko": "복숭악동 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-492",
+    "detail_id": "BS2026001492",
+    "name_ko": "핫삼 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-492-Alumi",
+    "detail_id": "BS2026001492",
+    "name_ko": "핫삼 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-493",
+    "detail_id": "BS2026001493",
+    "name_ko": "무장조",
+    "illustrator": "kawayoo",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-494",
+    "detail_id": "BS2026001494",
+    "name_ko": "성호의 무장조",
+    "illustrator": "Nisota Niso",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-495",
+    "detail_id": "BS2026001495",
+    "name_ko": "입치트",
+    "illustrator": "CHORISO",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-496",
+    "detail_id": "BS2026001496",
+    "name_ko": "메탕",
+    "illustrator": "hatachu",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-497",
+    "detail_id": "BS2026001497",
+    "name_ko": "메탕구",
+    "illustrator": "Nobuhiro Imagawa",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-498",
+    "detail_id": "BS2026001498",
+    "name_ko": "레지스틸",
+    "illustrator": "Shiburingaru",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-499",
+    "detail_id": "BS2026001499",
+    "name_ko": "레지스틸 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-499-Alumi",
+    "detail_id": "BS2026001499",
+    "name_ko": "레지스틸 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-500",
+    "detail_id": "BS2026001500",
+    "name_ko": "동미러",
+    "illustrator": "Nabatame Kazutaka",
+    "art_distance": 10
+  },
+  {
+    "card_id": "MC-501",
+    "detail_id": "BS2026001501",
+    "name_ko": "동탁군",
+    "illustrator": "kawayoo",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-502",
+    "detail_id": "BS2026001502",
+    "name_ko": "디아루가",
+    "illustrator": "Teeziro",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-502-Alumi",
+    "detail_id": "BS2026001502",
+    "name_ko": "디아루가",
+    "illustrator": "Teeziro",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-503",
+    "detail_id": "BS2026001503",
+    "name_ko": "히드런",
+    "illustrator": "Tonji Matsuno",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-504",
+    "detail_id": "BS2026001504",
+    "name_ko": "슈바르고",
+    "illustrator": "Takumi Wada",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-505",
+    "detail_id": "BS2026001505",
+    "name_ko": "슈바르고",
+    "illustrator": "DOM",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-506",
+    "detail_id": "BS2026001506",
+    "name_ko": "기어르",
+    "illustrator": "Amelicart",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-507",
+    "detail_id": "BS2026001507",
+    "name_ko": "기기어르",
+    "illustrator": "Amelicart",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-508",
+    "detail_id": "BS2026001508",
+    "name_ko": "기기기어르",
+    "illustrator": "Amelicart",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-509",
+    "detail_id": "BS2026001509",
+    "name_ko": "가라르 메더",
+    "illustrator": "Aya Kusube",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-510",
+    "detail_id": "BS2026001510",
+    "name_ko": "자망칼",
+    "illustrator": "Oku",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-511",
+    "detail_id": "BS2026001511",
+    "name_ko": "절각참",
+    "illustrator": "Oku",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-512",
+    "detail_id": "BS2026001512",
+    "name_ko": "게노세크트 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-512-Alumi",
+    "detail_id": "BS2026001512",
+    "name_ko": "게노세크트 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-513",
+    "detail_id": "BS2026001513",
+    "name_ko": "클레피",
+    "illustrator": "mingo",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-514",
+    "detail_id": "BS2026001514",
+    "name_ko": "토게데마루 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-514-Alumi",
+    "detail_id": "BS2026001514",
+    "name_ko": "토게데마루 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-515",
+    "detail_id": "BS2026001515",
+    "name_ko": "마기아나",
+    "illustrator": "rika",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-516",
+    "detail_id": "BS2026001516",
+    "name_ko": "멜탄",
+    "illustrator": "Taiga Kayama",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-517",
+    "detail_id": "BS2026001517",
+    "name_ko": "멜탄",
+    "illustrator": "Yuka Morii",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-518",
+    "detail_id": "BS2026001518",
+    "name_ko": "멜메탈",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-519-Alumi",
+    "detail_id": "BS2026001519",
+    "name_ko": "멜메탈 ex",
+    "illustrator": "takuyoa",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-520",
+    "detail_id": "BS2026001520",
+    "name_ko": "호브의 아머까오",
+    "illustrator": "GIDORA",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-521",
+    "detail_id": "BS2026001521",
+    "name_ko": "끼리동",
+    "illustrator": "kodama",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-521-Alumi",
+    "detail_id": "BS2026001521",
+    "name_ko": "끼리동",
+    "illustrator": "kodama",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-522",
+    "detail_id": "BS2026001522",
+    "name_ko": "대왕끼리동",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-522-Alumi",
+    "detail_id": "BS2026001522",
+    "name_ko": "대왕끼리동",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-523",
+    "detail_id": "BS2026001523",
+    "name_ko": "두랄루돈",
+    "illustrator": "Tonji Matsuno",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-524",
+    "detail_id": "BS2026001524",
+    "name_ko": "두랄루돈",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-525",
+    "detail_id": "BS2026001525",
+    "name_ko": "브리두라스",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-526-Alumi",
+    "detail_id": "BS2026001526",
+    "name_ko": "브리두라스 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-527",
+    "detail_id": "BS2026001527",
+    "name_ko": "호브의 자시안 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-528",
+    "detail_id": "BS2026001528",
+    "name_ko": "어리짱",
+    "illustrator": "You Iribi",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-529",
+    "detail_id": "BS2026001529",
+    "name_ko": "벼리짱",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-530",
+    "detail_id": "BS2026001530",
+    "name_ko": "두드리짱",
+    "illustrator": "toriyufu",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-531",
+    "detail_id": "BS2026001531",
+    "name_ko": "부르롱",
+    "illustrator": "Shiburingaru",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-532",
+    "detail_id": "BS2026001532",
+    "name_ko": "부르르룸",
+    "illustrator": "GOSSAN",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-533",
+    "detail_id": "BS2026001533",
+    "name_ko": "꿈트렁 ex",
+    "illustrator": "PLANETA Yamashita",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-534",
+    "detail_id": "BS2026001534",
+    "name_ko": "타부자고",
+    "illustrator": "Dsuke",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-535",
+    "detail_id": "BS2026001535",
+    "name_ko": "타부자고",
+    "illustrator": "Yukihiro Tada",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-536",
+    "detail_id": "BS2026001536",
+    "name_ko": "무쇠감투",
+    "illustrator": "akagi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-536-Alumi",
+    "detail_id": "BS2026001536",
+    "name_ko": "무쇠감투",
+    "illustrator": "akagi",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-537-Alumi",
+    "detail_id": "BS2026001537",
+    "name_ko": "알로라 나시 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-538-Alumi",
+    "detail_id": "BS2026001538",
+    "name_ko": "아공이",
+    "illustrator": "Miki Tanaka",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-539-Alumi",
+    "detail_id": "BS2026001539",
+    "name_ko": "쉘곤",
+    "illustrator": "Julie Hang",
+    "art_distance": 42
+  },
+  {
+    "card_id": "MC-540-Alumi",
+    "detail_id": "BS2026001540",
+    "name_ko": "보만다 ex",
+    "illustrator": "toriyufu",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-541",
+    "detail_id": "BS2026001541",
+    "name_ko": "터검니",
+    "illustrator": "Orca",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-542",
+    "detail_id": "BS2026001542",
+    "name_ko": "액슨도",
+    "illustrator": "Uninori",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-543",
+    "detail_id": "BS2026001543",
+    "name_ko": "액스라이즈",
+    "illustrator": "Tsuyoshi Nagano",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-544-Alumi",
+    "detail_id": "BS2026001544",
+    "name_ko": "크리만",
+    "illustrator": "Nurikabe",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-545",
+    "detail_id": "BS2026001545",
+    "name_ko": "N의 레시라무",
+    "illustrator": "rika",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-546",
+    "detail_id": "BS2026001546",
+    "name_ko": "드라꼰",
+    "illustrator": "Scav",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-547",
+    "detail_id": "BS2026001547",
+    "name_ko": "드래런치",
+    "illustrator": "cochi8i",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-548",
+    "detail_id": "BS2026001548",
+    "name_ko": "드래펄트 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-549-Alumi",
+    "detail_id": "BS2026001549",
+    "name_ko": "싸리용",
+    "illustrator": "Jerky",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-550",
+    "detail_id": "BS2026001550",
+    "name_ko": "코라이돈",
+    "illustrator": "Teeziro",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-551",
+    "detail_id": "BS2026001551",
+    "name_ko": "코라이돈 ex",
+    "illustrator": "PLANETA Igarashi",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-551-Alumi",
+    "detail_id": "BS2026001551",
+    "name_ko": "코라이돈 ex",
+    "illustrator": "PLANETA Igarashi",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-552",
+    "detail_id": "BS2026001552",
+    "name_ko": "미라이돈",
+    "illustrator": "GOSSAN",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-553",
+    "detail_id": "BS2026001553",
+    "name_ko": "미라이돈 ex",
+    "illustrator": "PLANETA Mochizuki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-554",
+    "detail_id": "BS2026001554",
+    "name_ko": "날뛰는우레 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-555",
+    "detail_id": "BS2026001555",
+    "name_ko": "로켓단의 꼬렛",
+    "illustrator": "Dsuke",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-556",
+    "detail_id": "BS2026001556",
+    "name_ko": "로켓단의 레트라",
+    "illustrator": "Uninori",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-557",
+    "detail_id": "BS2026001557",
+    "name_ko": "깨비참",
+    "illustrator": "Scav",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-558",
+    "detail_id": "BS2026001558",
+    "name_ko": "깨비드릴조",
+    "illustrator": "Saboteri",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-559",
+    "detail_id": "BS2026001559",
+    "name_ko": "로켓단의 나옹",
+    "illustrator": "Megumi Mizutani",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-560",
+    "detail_id": "BS2026001560",
+    "name_ko": "로켓단의 페르시온 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-561",
+    "detail_id": "BS2026001561",
+    "name_ko": "럭키",
+    "illustrator": "HYOGONOSUKE",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-562",
+    "detail_id": "BS2026001562",
+    "name_ko": "해피너스 ex",
+    "illustrator": "Iwamoto05",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-563-Alumi",
+    "detail_id": "BS2026001563",
+    "name_ko": "켄타로스",
+    "illustrator": "yuu",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-564",
+    "detail_id": "BS2026001564",
+    "name_ko": "이브이",
+    "illustrator": "Mina Nakai",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-564-Alumi",
+    "detail_id": "BS2026001564",
+    "name_ko": "이브이",
+    "illustrator": "Mina Nakai",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-565",
+    "detail_id": "BS2026001565",
+    "name_ko": "이브이",
+    "illustrator": "Naoyo Kimura",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-566-Alumi",
+    "detail_id": "BS2026001566",
+    "name_ko": "이브이 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-567",
+    "detail_id": "BS2026001567",
+    "name_ko": "잠만보",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-568",
+    "detail_id": "BS2026001568",
+    "name_ko": "잠만보",
+    "illustrator": "Po-Suzuki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-568-Alumi",
+    "detail_id": "BS2026001568",
+    "name_ko": "잠만보",
+    "illustrator": "Po-Suzuki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-569",
+    "detail_id": "BS2026001569",
+    "name_ko": "호브의 잠만보",
+    "illustrator": "GOSSAN",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-570",
+    "detail_id": "BS2026001570",
+    "name_ko": "꼬리선",
+    "illustrator": "Taiga Kayama",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-571",
+    "detail_id": "BS2026001571",
+    "name_ko": "다꼬리",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-572",
+    "detail_id": "BS2026001572",
+    "name_ko": "부우부",
+    "illustrator": "Yukihiro Tada",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-573",
+    "detail_id": "BS2026001573",
+    "name_ko": "야부엉",
+    "illustrator": "matazo",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-574",
+    "detail_id": "BS2026001574",
+    "name_ko": "노고치",
+    "illustrator": "Asako Ito",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-575-Alumi",
+    "detail_id": "BS2026001575",
+    "name_ko": "노고고치 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-576",
+    "detail_id": "BS2026001576",
+    "name_ko": "청목의 노고치",
+    "illustrator": "0313",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-577",
+    "detail_id": "BS2026001577",
+    "name_ko": "청목의 노고고치 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-578",
+    "detail_id": "BS2026001578",
+    "name_ko": "밀탱크",
+    "illustrator": "Kouki Saitou",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-579",
+    "detail_id": "BS2026001579",
+    "name_ko": "테일로",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-579-Alumi",
+    "detail_id": "BS2026001579",
+    "name_ko": "테일로",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-580",
+    "detail_id": "BS2026001580",
+    "name_ko": "스왈로",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-580-Alumi",
+    "detail_id": "BS2026001580",
+    "name_ko": "스왈로",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-581",
+    "detail_id": "BS2026001581",
+    "name_ko": "게을로",
+    "illustrator": "Aya Kusube",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-582",
+    "detail_id": "BS2026001582",
+    "name_ko": "발바로",
+    "illustrator": "Kurata So",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-583",
+    "detail_id": "BS2026001583",
+    "name_ko": "게을킹 ex",
+    "illustrator": "PLANETA Igarashi",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-584",
+    "detail_id": "BS2026001584",
+    "name_ko": "에나비",
+    "illustrator": "Atsuko Nishida",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-585",
+    "detail_id": "BS2026001585",
+    "name_ko": "에나비",
+    "illustrator": "Yoko Hishida",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-586",
+    "detail_id": "BS2026001586",
+    "name_ko": "델케티",
+    "illustrator": "buchi",
+    "art_distance": 60
+  },
+  {
+    "card_id": "MC-587",
+    "detail_id": "BS2026001587",
+    "name_ko": "쟝고",
+    "illustrator": "Ligton",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-587-Alumi",
+    "detail_id": "BS2026001587",
+    "name_ko": "쟝고",
+    "illustrator": "Ligton",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-588",
+    "detail_id": "BS2026001588",
+    "name_ko": "쟝고 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-588-Alumi",
+    "detail_id": "BS2026001588",
+    "name_ko": "쟝고 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-589",
+    "detail_id": "BS2026001589",
+    "name_ko": "트로피우스",
+    "illustrator": "Atsuya Uki",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-590",
+    "detail_id": "BS2026001590",
+    "name_ko": "청목의 찌르꼬",
+    "illustrator": "Natsumi Miyanose",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-591",
+    "detail_id": "BS2026001591",
+    "name_ko": "청목의 찌르버드",
+    "illustrator": "Fujimoto Gold",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-592",
+    "detail_id": "BS2026001592",
+    "name_ko": "청목의 찌르호크",
+    "illustrator": "Po-Suzuki",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-593",
+    "detail_id": "BS2026001593",
+    "name_ko": "이어롤",
+    "illustrator": "ryoma uratsuka",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-593-Alumi",
+    "detail_id": "BS2026001593",
+    "name_ko": "이어롤",
+    "illustrator": "ryoma uratsuka",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-594",
+    "detail_id": "BS2026001594",
+    "name_ko": "이어롭",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-594-Alumi",
+    "detail_id": "BS2026001594",
+    "name_ko": "이어롭",
+    "illustrator": "Oswaldo KATO",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-595",
+    "detail_id": "BS2026001595",
+    "name_ko": "나옹마",
+    "illustrator": "Yuriko Akase",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-595-Alumi",
+    "detail_id": "BS2026001595",
+    "name_ko": "나옹마",
+    "illustrator": "Yuriko Akase",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-596",
+    "detail_id": "BS2026001596",
+    "name_ko": "몬냥이",
+    "illustrator": "Saboteri",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-596-Alumi",
+    "detail_id": "BS2026001596",
+    "name_ko": "몬냥이",
+    "illustrator": "Saboteri",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-597",
+    "detail_id": "BS2026001597",
+    "name_ko": "페라페",
+    "illustrator": "GOTO minori",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-597-Alumi",
+    "detail_id": "BS2026001597",
+    "name_ko": "페라페",
+    "illustrator": "GOTO minori",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-598",
+    "detail_id": "BS2026001598",
+    "name_ko": "콩둘기",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-599",
+    "detail_id": "BS2026001599",
+    "name_ko": "유토브",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-600",
+    "detail_id": "BS2026001600",
+    "name_ko": "켄호로우",
+    "illustrator": "Tomomi Ozaki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-601",
+    "detail_id": "BS2026001601",
+    "name_ko": "다부니",
+    "illustrator": "Saya Tsuruta",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-602-Alumi",
+    "detail_id": "BS2026001602",
+    "name_ko": "메가다부니 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-603",
+    "detail_id": "BS2026001603",
+    "name_ko": "치라미",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-604",
+    "detail_id": "BS2026001604",
+    "name_ko": "치라치노",
+    "illustrator": "Ayako Ozaki",
+    "art_distance": 18
+  },
+  {
+    "card_id": "MC-605",
+    "detail_id": "BS2026001605",
+    "name_ko": "버프론 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-605-Alumi",
+    "detail_id": "BS2026001605",
+    "name_ko": "버프론 ex",
+    "illustrator": "PLANETA Tsuji",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-606-Alumi",
+    "detail_id": "BS2026001606",
+    "name_ko": "수리둥보",
+    "illustrator": "Kedamahadaitai Yawarakai",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-607-Alumi",
+    "detail_id": "BS2026001607",
+    "name_ko": "워글",
+    "illustrator": "Kedamahadaitai Yawarakai",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-608",
+    "detail_id": "BS2026001608",
+    "name_ko": "청목의 수리둥보",
+    "illustrator": "cochi8i",
+    "art_distance": 16
+  },
+  {
+    "card_id": "MC-609",
+    "detail_id": "BS2026001609",
+    "name_ko": "청목의 워글",
+    "illustrator": "Ryuta Fuse",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-610-Alumi",
+    "detail_id": "BS2026001610",
+    "name_ko": "토네로스",
+    "illustrator": "Nisota Niso",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-611",
+    "detail_id": "BS2026001611",
+    "name_ko": "트리미앙",
+    "illustrator": "Shinya Komatsu",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-612",
+    "detail_id": "BS2026001612",
+    "name_ko": "트리미앙",
+    "illustrator": "Keisin",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-613",
+    "detail_id": "BS2026001613",
+    "name_ko": "루차불",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-614",
+    "detail_id": "BS2026001614",
+    "name_ko": "음뱃",
+    "illustrator": "Tomokazu Komiya",
+    "art_distance": 10
+  },
+  {
+    "card_id": "MC-615",
+    "detail_id": "BS2026001615",
+    "name_ko": "음번",
+    "illustrator": "Anesaki Dynamic",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-616",
+    "detail_id": "BS2026001616",
+    "name_ko": "포곰곰",
+    "illustrator": "ryoma uratsuka",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-617",
+    "detail_id": "BS2026001617",
+    "name_ko": "이븐곰",
+    "illustrator": "Takeshi Nakamura",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-618-Alumi",
+    "detail_id": "BS2026001618",
+    "name_ko": "하랑우탄",
+    "illustrator": "Saboteri",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-619",
+    "detail_id": "BS2026001619",
+    "name_ko": "청목의 자말라",
+    "illustrator": "ryoma uratsuka",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-620",
+    "detail_id": "BS2026001620",
+    "name_ko": "할비롱",
+    "illustrator": "Tetsu Kayama",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-621",
+    "detail_id": "BS2026001621",
+    "name_ko": "할비롱",
+    "illustrator": "Scav",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-621-Alumi",
+    "detail_id": "BS2026001621",
+    "name_ko": "할비롱",
+    "illustrator": "Scav",
+    "art_distance": 36
+  },
+  {
+    "card_id": "MC-622",
+    "detail_id": "BS2026001622",
+    "name_ko": "호브의 파라꼬",
+    "illustrator": "Shinya Mizuno",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-623",
+    "detail_id": "BS2026001623",
+    "name_ko": "호브의 파크로우",
+    "illustrator": "Souichirou Gunjima",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-624",
+    "detail_id": "BS2026001624",
+    "name_ko": "호브의 윽우지",
+    "illustrator": "Saboteri",
+    "art_distance": 44
+  },
+  {
+    "card_id": "MC-625",
+    "detail_id": "BS2026001625",
+    "name_ko": "다투곰 붉은 달 ex",
+    "illustrator": "aky CG Works",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-626",
+    "detail_id": "BS2026001626",
+    "name_ko": "시비꼬",
+    "illustrator": "sowsow",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-626-Alumi",
+    "detail_id": "BS2026001626",
+    "name_ko": "시비꼬",
+    "illustrator": "sowsow",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-627",
+    "detail_id": "BS2026001627",
+    "name_ko": "모토마",
+    "illustrator": "Nurikabe",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-627-Alumi",
+    "detail_id": "BS2026001627",
+    "name_ko": "모토마",
+    "illustrator": "Nurikabe",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-628",
+    "detail_id": "BS2026001628",
+    "name_ko": "무쇠머리",
+    "illustrator": "KEIICHIRO ITO",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-629",
+    "detail_id": "BS2026001629",
+    "name_ko": "테라파고스",
+    "illustrator": "GIDORA",
+    "art_distance": 14
+  },
+  {
+    "card_id": "MC-630",
+    "detail_id": "BS2026001630",
+    "name_ko": "테라파고스 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-646",
+    "detail_id": "BS2026001646",
+    "name_ko": "스크램블 스위치",
+    "illustrator": "Ayaka Yoshida",
+    "art_distance": 34
+  },
+  {
+    "card_id": "MC-676-Alumi",
+    "detail_id": "BS2026001676",
+    "name_ko": "꼬시개열매",
+    "illustrator": "Studio Bora Inc.",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-715",
+    "detail_id": "BS2026001715",
+    "name_ko": "시유",
+    "illustrator": "kantaro",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-725",
+    "detail_id": "BS2026001725",
+    "name_ko": "주리",
+    "illustrator": "Yuu Nishida",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-743-YWG135N",
+    "detail_id": "BS2026001743",
+    "name_ko": "민화의 덩쿠리",
+    "illustrator": "buchi",
+    "art_distance": 26
+  },
+  {
+    "card_id": "MC-744-YWG135N",
+    "detail_id": "BS2026001744",
+    "name_ko": "염뉴트",
+    "illustrator": "Dsuke",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-745-YWG135N",
+    "detail_id": "BS2026001745",
+    "name_ko": "염버니",
+    "illustrator": "Yuu Nishida",
+    "art_distance": 12
+  },
+  {
+    "card_id": "MC-746-YWG135N",
+    "detail_id": "BS2026001746",
+    "name_ko": "포푸니라",
+    "illustrator": "Uninori",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-747-YWG135N",
+    "detail_id": "BS2026001747",
+    "name_ko": "투구뿌논",
+    "illustrator": "Tonji Matsuno",
+    "art_distance": 32
+  },
+  {
+    "card_id": "MC-748-YWG135N",
+    "detail_id": "BS2026001748",
+    "name_ko": "마릴",
+    "illustrator": "Rond",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-749-YWG135N",
+    "detail_id": "BS2026001749",
+    "name_ko": "다크펫",
+    "illustrator": "YASHIRO Nanaco",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-750-YWG135N",
+    "detail_id": "BS2026001750",
+    "name_ko": "나루림",
+    "illustrator": "Yoshimoto Yoshimon",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-751-YWG135N",
+    "detail_id": "BS2026001751",
+    "name_ko": "카포에라",
+    "illustrator": "osare",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-752-YWG135N",
+    "detail_id": "BS2026001752",
+    "name_ko": "멜리시",
+    "illustrator": "sui",
+    "art_distance": 30
+  },
+  {
+    "card_id": "MC-753-YWG135N",
+    "detail_id": "BS2026001753",
+    "name_ko": "그라에나",
+    "illustrator": "Yano Keiji",
+    "art_distance": 38
+  },
+  {
+    "card_id": "MC-754-YWG135N",
+    "detail_id": "BS2026001754",
+    "name_ko": "입치트",
+    "illustrator": "sowsow",
+    "art_distance": 24
+  },
+  {
+    "card_id": "MC-755-YWG135N",
+    "detail_id": "BS2026001755",
+    "name_ko": "이브이",
+    "illustrator": "Makura Tami",
+    "art_distance": 20
+  },
+  {
+    "card_id": "MC-756-YWG135N",
+    "detail_id": "BS2026001756",
+    "name_ko": "청목의 찌르호크",
+    "illustrator": "kantaro",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-757-YWG135N",
+    "detail_id": "BS2026001757",
+    "name_ko": "나오하 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-758-YWG135N",
+    "detail_id": "BS2026001758",
+    "name_ko": "메더 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 40
+  },
+  {
+    "card_id": "MC-759-K254",
+    "detail_id": "BS2026001759",
+    "name_ko": "메가다부니 ex",
+    "illustrator": "5ban Graphics",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-760-YWG135N",
+    "detail_id": "BS2026001760",
+    "name_ko": "보스의 지령",
+    "illustrator": "akagi",
+    "art_distance": 28
+  },
+  {
+    "card_id": "MC-764-K254",
+    "detail_id": "BS2026001764",
+    "name_ko": "피카츄 ex",
+    "illustrator": "booota",
+    "art_distance": 22
+  },
+  {
+    "card_id": "MC-765-K254",
+    "detail_id": "BS2026001765",
+    "name_ko": "릴리에의 삐삐 ex",
+    "illustrator": "Naoki Saito",
+    "art_distance": 26
+  }
+]

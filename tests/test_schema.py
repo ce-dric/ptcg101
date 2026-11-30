@@ -24,10 +24,25 @@ def test_committed_dataset_loads() -> None:
     assert all(deck.verification_status.value == "pending" for deck in dataset.decks)
     assert all(deck.kr_deck_code is None for deck in dataset.decks)
     named = [card for card in dataset.cards if card.name_ko is not None]
-    featured = [deck for deck in dataset.decks if deck.featured_pokemon]
-    assert [deck.deck_no for deck in featured] == ["019"]
-    assert featured[0].featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
-    assert len(named) == 16
+    cards_by_id = {card.card_id: card for card in dataset.cards}
+    lines = {group.deck_no: group.cards for group in dataset.deck_cards}
+    deck_019 = next(deck for deck in dataset.decks if deck.deck_no == "019")
+    assert deck_019.featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
+    assert len(named) == 761
+    for item in dataset.decks:
+        korean_names = {
+            cards_by_id[line.card_id].name_ko
+            for line in lines[item.deck_no]
+            if cards_by_id[line.card_id].name_ko
+        }
+        assert item.featured_pokemon
+        assert set(item.featured_pokemon) <= korean_names
+    for stored in dataset.cards:
+        if stored.name_ko is None:
+            assert stored.image_source is None
+        else:
+            assert stored.image_source is not None
+            assert stored.image_source.startswith("https://pokemoncard.co.kr/cards/detail/")
     assert all(card.image_url is None for card in dataset.cards)
     assert all(card.image_permission.value == "pending" for card in dataset.cards)
     assert any(
