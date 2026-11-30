@@ -44,9 +44,7 @@ export function matchesQuery(deck: PublicDeck, query: string): boolean {
   const text = query.trim().toLowerCase();
   if (!text) return true;
   if (/^\d+$/.test(text)) {
-    const number = String(Number(text));
-    const code = deck.deck_no;
-    return code.startsWith(text.padStart(Math.min(text.length, 3), "0")) || number === String(Number(code));
+    return deck.deck_no === text.padStart(3, "0");
   }
   return koreanNames(deck).some((name) => name.toLowerCase().includes(text));
 }

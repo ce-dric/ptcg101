@@ -22,6 +22,8 @@ function deck(partial: Partial<PublicDeck> & Pick<PublicDeck, "deck_no">): Publi
 
 const decks = [
   deck({ deck_no: "001" }),
+  deck({ deck_no: "010" }),
+  deck({ deck_no: "100" }),
   deck({
     deck_no: "019",
     featured_pokemon: ["해피너스 ex"],
@@ -54,9 +56,15 @@ const decks = [
 
 describe("matchesQuery", () => {
   it("finds a deck by the printed number", () => {
-    expect(filterDecks(decks, "019", "all").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "1", "all").map((item) => item.deck_no)).toEqual(["001"]);
+    expect(filterDecks(decks, "01", "all").map((item) => item.deck_no)).toEqual(["001"]);
+    expect(filterDecks(decks, "001", "all").map((item) => item.deck_no)).toEqual(["001"]);
     expect(filterDecks(decks, "19", "all").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "019", "all").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "100", "all").map((item) => item.deck_no)).toEqual(["100"]);
     expect(filterDecks(decks, "101", "all").map((item) => item.deck_no)).toEqual(["101"]);
+    expect(filterDecks(decks, "000", "all")).toEqual([]);
+    expect(filterDecks(decks, "102", "all")).toEqual([]);
   });
 
   it("finds a deck by a Korean name and ignores an unmapped name", () => {
