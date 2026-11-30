@@ -1,0 +1,833 @@
+{
+  "deck_no": "101",
+  "series": "MC",
+  "exception": "hidden_deck",
+  "display_status": "미확인",
+  "verification_status": "unverified",
+  "featured_pokemon": [],
+  "total_cards": null,
+  "kr_deck_code": null,
+  "image_url": null,
+  "image_display": "준비 중",
+  "image_permission": "unavailable",
+  "checked_at": "2026-11-30",
+  "jp_deck_code": {
+    "code": "xx8DcJ-nD0gTO-88Y8ac",
+    "lookup_url": "https://www.pokemon-card.com/deck/print.html/deckID/xx8DcJ-nD0gTO-88Y8ac/",
+    "lookup_verification_status": "verified",
+    "attribution_to_deck_101": "unverified",
+    "attribution_source": "pokecahack",
+    "is_korean_deck_code": false,
+    "note_ko": "포케카핵이 No.101의 일본 덱 코드로 올린 값을 공식 덱 시트 인쇄 페이지에서 조회했다. 인쇄 결과는 60장이다. 공식 페이지는 이 코드를 No.101이라고 부르지 않으므로, 실물 덱과의 연결은 확인되지 않았다. 한국 공식 덱 코드가 아니다."
+  },
+  "official_facts": [
+    {
+      "id": "deck_exists",
+      "verification_status": "verified",
+      "source_id": "jp_official_notice",
+      "statement_ko": "일본 공식은 2025-12-20 안내를 2026-01-23에 고치면서, 이 상품에 덱 번호 No.101이 있다고 밝혔다."
+    },
+    {
+      "id": "guy_holo_four",
+      "verification_status": "verified",
+      "source_id": "jp_official_notice",
+      "statement_ko": "같은 안내는 No.101의 정상 구성에 키라 사양 카드 4장이 들어 있고, 잘못된 제품은 키라 1장과 일반 3장이라고 적었다. 안내가 부른 일본어 카드명의 한국판 이름은 확인하지 못했다."
+    },
+    {
+      "id": "packaging_error_same_cards",
+      "verification_status": "verified",
+      "source_id": "jp_official_notice",
+      "statement_ko": "교환 대상은 카드 종류가 바뀐 경우가 아니라, 같은 카드의 가공이 다른 경우다. 별도 덱 목록으로 두지 않는다."
+    },
+    {
+      "id": "list_page_missing",
+      "verification_status": "verified",
+      "source_id": "jp_official_list_page",
+      "http_status": 200,
+      "http_body": "404",
+      "statement_ko": "https://www.pokemon-card.com/ex/mc/list/101 은 HTTP 200이지만 본문은 404 Not Found, 지정한 페이지를 찾을 수 없다는 안내에 해당한다."
+    },
+    {
+      "id": "list_json_omits_101",
+      "verification_status": "verified",
+      "source_id": "jp_official_list_json",
+      "deck_count": 100,
+      "statement_ko": "공식 덱 목록 데이터는 deckNum 1부터 100까지 100개이고 101은 없다."
+    },
+    {
+      "id": "product_marketed_as_100",
+      "verification_status": "verified",
+      "source_id": "jp_official_product",
+      "statement_ko": "일본 공식 상품 페이지는 60장 구축 덱 1개라고 하고, 덱 목록 제목은 100종류다. No.101은 그 목록에 없다."
+    }
+  ],
+  "kr_product": {
+    "url": "https://new.pokemonkorea.co.kr/card/864",
+    "mentions_deck_101": null,
+    "verification_status": "unverified",
+    "direct_fetch": "timeout",
+    "note_ko": "2026-11-30 공개 페이지 본문에는 발매일 2026-02-13, 가격 9,000원, 60장 덱이 100종 중 랜덤 1종이라고 되어 있고 No.101은 보이지 않았다. 이 작업 환경에서 new.pokemonkorea.co.kr 직접 접속은 TLS 시간 초과여서 같은 날 원문을 다시 열지는 못했다. 한글판 제품에 No.101이 들어 있는지는 확인되지 않았다."
+  },
+  "lines": [
+    {
+      "line_id": "chikorita",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "チコリータ",
+        "collection_no": "016/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "チコリータ",
+        "collection_no": "016/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "bayleef",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ベイリーフ",
+        "collection_no": "017/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ベイリーフ",
+        "collection_no": "017/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "tepig",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ポカブ",
+        "collection_no": "109/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ポカブ",
+        "collection_no": "109/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "pignite",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "チャオブー",
+        "collection_no": "111/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "チャオブー",
+        "collection_no": "111/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "totodile",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ワニノコ",
+        "collection_no": "165/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ワニノコ",
+        "collection_no": "165/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "croconaw",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "アリゲイツ",
+        "collection_no": "167/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "アリゲイツ",
+        "collection_no": "167/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "chatot",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ペラップ",
+        "collection_no": "597/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ペラップ",
+        "collection_no": "597/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "drampa",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ジジーロン",
+        "collection_no": "621/742",
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ジジーロン",
+        "collection_no": "621/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ]
+      }
+    },
+    {
+      "line_id": "meganium-ex",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "メガメガニウムex",
+        "collection_no": "018/742",
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "メガメガニウムex",
+        "collection_no": "761/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ]
+      }
+    },
+    {
+      "line_id": "emboar-ex",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "メガエンブオーex",
+        "collection_no": "113/742",
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "メガエンブオーex",
+        "collection_no": "762/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ]
+      }
+    },
+    {
+      "line_id": "feraligatr-ex",
+      "category": "pokemon",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "メガオーダイルex",
+        "collection_no": "169/742",
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "メガオーダイルex",
+        "collection_no": "763/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ]
+      }
+    },
+    {
+      "line_id": "ultra-ball",
+      "category": "goods",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ハイパーボール",
+        "collection_no": null,
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ハイパーボール",
+        "collection_no": "651/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "rare-candy",
+      "category": "goods",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ふしぎなアメ",
+        "collection_no": null,
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ふしぎなアメ",
+        "collection_no": "655/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "poke-pad",
+      "category": "goods",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ポケパッド",
+        "collection_no": null,
+        "quantity": 4,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ポケパッド",
+        "collection_no": "662/742",
+        "quantity": 4,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "switch",
+      "category": "goods",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ポケモンいれかえ",
+        "collection_no": null,
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ポケモンいれかえ",
+        "collection_no": "663/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "iris",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "アイリスの闘志",
+        "collection_no": null,
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "アイリスの闘志",
+        "collection_no": "694/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "waitress",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ウエートレス",
+        "collection_no": null,
+        "quantity": 2,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ウエートレス",
+        "collection_no": "700/742",
+        "quantity": 2,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "guy",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ガイ",
+        "collection_no": null,
+        "quantity": 4,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ガイ",
+        "collection_no": "702/742",
+        "quantity": 4,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "judge",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ジャッジマン",
+        "collection_no": null,
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ジャッジマン",
+        "collection_no": "711/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "boss-orders",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "ボスの指令",
+        "collection_no": null,
+        "quantity": 1,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "ボスの指令 カラスバ",
+        "collection_no": "724/742",
+        "quantity": 1,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      },
+      "seesa_name_ja": "ボスの指令"
+    },
+    {
+      "line_id": "lillie",
+      "category": "supporter",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "リーリエの決心",
+        "collection_no": null,
+        "quantity": 4,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "リーリエの決心",
+        "collection_no": "729/742",
+        "quantity": 4,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "collection_no_sources": [
+          "bulbapedia",
+          "pokemonwiki"
+        ]
+      }
+    },
+    {
+      "line_id": "grass",
+      "category": "energy",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "基本草エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "基本草エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "energy_code": "GRA"
+      }
+    },
+    {
+      "line_id": "fire",
+      "category": "energy",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "基本炎エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "基本炎エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "energy_code": "FIR"
+      }
+    },
+    {
+      "line_id": "water",
+      "category": "energy",
+      "name_ko": null,
+      "image_url": null,
+      "image_display": "준비 중",
+      "code_contents": {
+        "name_ja": "基本水エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "verified_as_code_contents"
+      },
+      "secondary": {
+        "name_ja": "基本水エネルギー",
+        "collection_no": null,
+        "quantity": 6,
+        "verification_status": "unverified",
+        "quantity_sources": [
+          "bulbapedia",
+          "pokemonwiki",
+          "seesaawiki"
+        ],
+        "energy_code": "WAT"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "jp_official_notice",
+      "title_ko": "일본 공식 봉입 오류 사과와 교환 안내",
+      "url": "https://www.pokemon-card.com/info/005344.html",
+      "retrieved_at": "2026-11-30",
+      "used_for": "No.101의 존재, 키라 사양 4장, 가공 오류"
+    },
+    {
+      "id": "jp_official_list_page",
+      "title_ko": "일본 공식 번호별 페이지",
+      "url": "https://www.pokemon-card.com/ex/mc/list/101",
+      "retrieved_at": "2026-11-30",
+      "used_for": "페이지가 없음을 확인"
+    },
+    {
+      "id": "jp_official_list_index",
+      "title_ko": "일본 공식 덱 목록 화면",
+      "url": "https://www.pokemon-card.com/ex/mc/list/",
+      "retrieved_at": "2026-11-30",
+      "used_for": "목록 제목이 100종류임"
+    },
+    {
+      "id": "jp_official_list_json",
+      "title_ko": "일본 공식 덱 목록 데이터",
+      "url": "https://assets.pokemon-card.com/cdn/mcms/www/exmc/decks/list.json",
+      "retrieved_at": "2026-11-30",
+      "used_for": "deckNum 1~100, 101 없음. 카드 이미지는 저장하지 않음"
+    },
+    {
+      "id": "jp_official_product",
+      "title_ko": "일본 공식 상품 페이지",
+      "url": "https://www.pokemon-card.com/ex/mc/",
+      "retrieved_at": "2026-11-30",
+      "used_for": "상품은 60장 덱"
+    },
+    {
+      "id": "jp_deck_code_print",
+      "title_ko": "일본 공식 덱 시트 인쇄",
+      "url": "https://www.pokemon-card.com/deck/print.html/deckID/xx8DcJ-nD0gTO-88Y8ac/",
+      "retrieved_at": "2026-11-30",
+      "used_for": "해당 코드의 60장 구성. No.101 귀속은 아님"
+    },
+    {
+      "id": "pokecahack",
+      "title_ko": "포케카핵 No.101",
+      "url": "https://pokecahack.com/mc/#no101",
+      "retrieved_at": "2026-11-30",
+      "used_for": "일본 덱 코드의 출처. 카드 이미지는 저장하지 않음"
+    },
+    {
+      "id": "bulbapedia",
+      "title_ko": "벌배피디아 Deck No.101",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Start_Deck_100_Battle_Collection_(TCG)/Deck_No._076-Deck_No._101",
+      "retrieved_at": "2026-11-30",
+      "used_for": "2차 60장 목록. 실물 확인은 아님"
+    },
+    {
+      "id": "pokemonwiki",
+      "title_ko": "포케몬위키 101/100",
+      "url": "https://wiki.pokemonwiki.com/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0_MEGA_%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%87%E3%83%83%E3%82%AD100_%E3%83%90%E3%83%88%E3%83%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+      "retrieved_at": "2026-11-30",
+      "used_for": "2차 60장 목록. 벌배피디아와 장수·번호가 같음"
+    },
+    {
+      "id": "seesaawiki",
+      "title_ko": "시사위키 봉입 순 목록",
+      "url": "https://seesaawiki.jp/w/jester_the_pcg/d/%a5%b9%a5%bf%a1%bc%a5%c8%a5%c7%a5%c3%a5%ad100%a5%d0%a5%c8%a5%eb%a5%b3%a5%ec%a5%af%a5%b7%a5%e7%a5%f3%a1%b2101",
+      "retrieved_at": "2026-11-30",
+      "used_for": "봉입 순이라고 적은 60장. 메가진화 ex는 761·762·763"
+    },
+    {
+      "id": "kr_official_product",
+      "title_ko": "한국 공식 제품 페이지",
+      "url": "https://new.pokemonkorea.co.kr/card/864",
+      "retrieved_at": "2026-11-30",
+      "used_for": "한글판 100종 안내. 직접 재조회는 실패"
+    },
+    {
+      "id": "namu",
+      "title_ko": "나무위키 개요",
+      "url": "https://namu.moe/w/MEGA%20%E3%80%8C%EC%8A%A4%ED%83%80%ED%8A%B8%20%EB%8D%B1%20100%20%EB%B0%B0%ED%8B%80%EC%BB%AC%EB%A0%89%EC%85%98%E3%80%8D",
+      "retrieved_at": "2026-11-30",
+      "used_for": "101번이 있다는 문장만 있음. 60장 목록은 없음"
+    }
+  ],
+  "not_used_as_card_list": [
+    {
+      "url": "https://premium.gamepedia.jp/pokeca/archives/17432",
+      "reason_ko": "카드명이 이미지라 본문만으로는 장수 합이 60이 되지 않아 목록 대조에서 빼었다."
+    }
+  ]
+}
