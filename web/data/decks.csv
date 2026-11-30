@@ -18,7 +18,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 001,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 001,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 001,MC-729-Alumi,729/742,,준비 중,미분류,3,,준비 중,,pending
-001,MC-FIR-Alumi,,,준비 중,에너지,19,,준비 중,,pending
+001,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,19,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
 002,MC-047,047/742,딱정곤,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001047,pending
 002,MC-155,155/742,이슬의 별가사리,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001155,pending
 002,MC-156,156/742,이슬의 아쿠스타,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001156,pending
@@ -64,7 +64,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 003,MC-731,731/742,,준비 중,미분류,1,,준비 중,,pending
 003,MC-732,732/742,,준비 중,미분류,1,,준비 중,,pending
 003,MC-733,733/742,,준비 중,미분류,1,,준비 중,,pending
-003,MC-734,734/742,팔자크,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001734,pending
+003,MC-734,734/742,,준비 중,미분류,1,,준비 중,,pending
 003,MC-735,735/742,,준비 중,미분류,1,,준비 중,,pending
 003,MC-742,742/742,,준비 중,미분류,1,,준비 중,,pending
 003,MC-DAR,,기본 악 에너지,,에너지,19,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001773,pending
@@ -154,7 +154,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 007,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 007,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 007,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-007,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+007,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 007,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 007,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 007,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -223,7 +223,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 010,MC-588,588/742,쟝고 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001588,pending
 010,MC-620,620/742,할비롱,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001620,pending
 010,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
-010,MC-661,661/742,파워프로틴,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001661,pending
+010,MC-661,661/742,,준비 중,미분류,1,,준비 중,,pending
 010,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 010,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 010,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
@@ -269,7 +269,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 012,MC-545,545/742,N의 레시라무,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001545,pending
 012,MC-635,635/742,,준비 중,미분류,4,,준비 중,,pending
 012,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
-012,MC-659,659/742,추리세트,,트레이너스,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001659,pending
+012,MC-659,659/742,,준비 중,미분류,4,,준비 중,,pending
 012,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 012,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 012,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
@@ -291,7 +291,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 013,MC-494,494/742,성호의 무장조,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001494,pending
 013,MC-505,505/742,슈바르고,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001505,pending
 013,MC-644,644/742,,준비 중,미분류,4,,준비 중,,pending
-013,MC-650,650/742,에너지 동전,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001650,pending
+013,MC-650,650/742,,준비 중,미분류,1,,준비 중,,pending
 013,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 013,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 013,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
@@ -340,7 +340,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 015,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 015,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 015,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-015,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+015,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 015,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 015,MC-700,700/742,,준비 중,미분류,2,,준비 중,,pending
 015,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -462,7 +462,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 020,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-020,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+020,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 020,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -514,7 +514,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 022,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 022,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 022,MC-663,663/742,,준비 중,미분류,3,,준비 중,,pending
-022,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+022,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 022,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 022,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 022,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
@@ -539,7 +539,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 023,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 023,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 023,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-023,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+023,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 023,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 023,MC-696,696/742,,준비 중,미분류,1,,준비 중,,pending
 023,MC-701,701/742,,준비 중,미분류,1,,준비 중,,pending
@@ -570,7 +570,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 024,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 024,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 024,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
-024,MC-710,710/742,브라이어,,트레이너스,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001710,pending
+024,MC-710,710/742,,준비 중,미분류,3,,준비 중,,pending
 024,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 024,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 024,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
@@ -594,7 +594,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 025,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 025,MC-729-Alumi,729/742,,준비 중,미분류,4,,준비 중,,pending
 025,MC-764-K254,764/742,피카츄 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001764,pending
-025,MC-LIG-Alumi,,,준비 중,에너지,19,,준비 중,,pending
+025,MC-LIG-Alumi,,기본 번개 에너지,,에너지,19,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001770,pending
 026,MC-430,430/742,아보,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001430,pending
 026,MC-431,431/742,아보크,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001431,pending
 026,MC-435,435/742,로켓단의 니드런♂,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001435,pending
@@ -610,7 +610,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 026,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 026,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 026,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-026,MC-664,664/742,포켓기어3.0,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001664,pending
+026,MC-664,664/742,,준비 중,미분류,1,,준비 중,,pending
 026,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 026,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 026,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -635,7 +635,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 027,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 027,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 027,MC-663,663/742,,준비 중,미분류,3,,준비 중,,pending
-027,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+027,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 027,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 027,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 027,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
@@ -655,7 +655,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 028,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 028,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 028,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-028,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+028,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 028,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 028,MC-700,700/742,,준비 중,미분류,4,,준비 중,,pending
 028,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -699,13 +699,13 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 030,MC-521-Alumi,521/742,끼리동,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001521,pending
 030,MC-522-Alumi,522/742,대왕끼리동,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001522,pending
 030,MC-536-Alumi,536/742,무쇠감투,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001536,pending
-030,MC-632-Alumi,632/742,각성의 드럼,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001632,pending
+030,MC-632-Alumi,632/742,,준비 중,미분류,2,,준비 중,,pending
 030,MC-645-Alumi,645/742,,준비 중,미분류,1,,준비 중,,pending
 030,MC-651-Alumi,651/742,,준비 중,미분류,2,,준비 중,,pending
 030,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 030,MC-663-Alumi,663/742,,준비 중,미분류,2,,준비 중,,pending
 030,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
-030,MC-698-Alumi,698/742,도희의 비기,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001698,pending
+030,MC-698-Alumi,698/742,,준비 중,미분류,1,,준비 중,,pending
 030,MC-702-Alumi,702/742,,준비 중,미분류,4,,준비 중,,pending
 030,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 030,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
@@ -747,7 +747,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 032,MC-651-Alumi,651/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-663-Alumi,663/742,,준비 중,미분류,2,,준비 중,,pending
-032,MC-665-Alumi,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+032,MC-665-Alumi,665/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-692-Alumi,692/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-702-Alumi,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -755,7 +755,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 032,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 032,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
 032,MC-765-K254,765/742,릴리에의 삐삐 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001765,pending
-032,MC-LIG-Alumi,,,준비 중,에너지,12,,준비 중,,pending
+032,MC-LIG-Alumi,,기본 번개 에너지,,에너지,12,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001770,pending
 032,MC-PSY-Alumi,,,준비 중,에너지,6,,준비 중,,pending
 033,MC-087,087/742,포니타,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001087,pending
 033,MC-089,089/742,날쌩마,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001089,pending
@@ -888,7 +888,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 038,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 038,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 038,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-038,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+038,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 038,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 038,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 038,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1037,13 +1037,13 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 044,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-044,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+044,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 044,MC-701,701/742,,준비 중,미분류,1,,준비 중,,pending
 044,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 044,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
-044,MC-718,718/742,아이리스의 투지,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001718,pending
+044,MC-718,718/742,,준비 중,미분류,1,,준비 중,,pending
 044,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 044,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-FIR,,기본 불꽃 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
@@ -1063,15 +1063,15 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 045,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 045,MC-663-Alumi,663/742,,준비 중,미분류,2,,준비 중,,pending
 045,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
-045,MC-698-Alumi,698/742,도희의 비기,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001698,pending
+045,MC-698-Alumi,698/742,,준비 중,미분류,2,,준비 중,,pending
 045,MC-700-Alumi,700/742,,준비 중,미분류,1,,준비 중,,pending
 045,MC-702-Alumi,702/742,,준비 중,미분류,4,,준비 중,,pending
 045,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 045,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 045,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
 045,MC-758-YWG135N,758/742,메더 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001758,pending
-045,MC-FIR-Alumi,,,준비 중,에너지,11,,준비 중,,pending
-045,MC-FIG-Alumi,,,준비 중,에너지,7,,준비 중,,pending
+045,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,11,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
+045,MC-FIG-Alumi,,기본 격투 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001772,pending
 046,MC-371,371/742,루나톤,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001371,pending
 046,MC-372,372/742,솔록,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001372,pending
 046,MC-379,379/742,리오르,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001379,pending
@@ -1085,7 +1085,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 046,MC-404,404/742,머드나기,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001404,pending
 046,MC-405,405/742,만마드,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001405,pending
 046,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
-046,MC-652,652/742,에너지 전송,,트레이너스,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001652,pending
+046,MC-652,652/742,,준비 중,미분류,4,,준비 중,,pending
 046,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 046,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 046,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1112,7 +1112,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 047,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 047,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 047,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-047,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+047,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 047,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 047,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 047,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1137,7 +1137,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 048,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 048,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 048,MC-663,663/742,,준비 중,미분류,3,,준비 중,,pending
-048,MC-665,665/742,포켓몬 교체,,트레이너스,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+048,MC-665,665/742,,준비 중,미분류,4,,준비 중,,pending
 048,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 048,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 048,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1187,19 +1187,19 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 050,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 050,MC-663-Alumi,663/742,,준비 중,미분류,2,,준비 중,,pending
 050,MC-676-Alumi,676/742,꼬시개열매,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001676,pending
-050,MC-677-Alumi,677/742,난천의 파워웨이트,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001677,pending
+050,MC-677-Alumi,677/742,,준비 중,미분류,1,,준비 중,,pending
 050,MC-678-Alumi,678/742,,준비 중,미분류,1,,준비 중,,pending
 050,MC-685-Alumi,685/742,,준비 중,미분류,1,,준비 중,,pending
-050,MC-686-Alumi,686/742,야파열매,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001686,pending
-050,MC-693-Alumi,693/742,힘의 모래시계,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001693,pending
+050,MC-686-Alumi,686/742,,준비 중,미분류,1,,준비 중,,pending
+050,MC-693-Alumi,693/742,,준비 중,미분류,1,,준비 중,,pending
 050,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
 050,MC-702-Alumi,702/742,,준비 중,미분류,4,,준비 중,,pending
 050,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 050,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 050,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
-050,MC-GRA-Alumi,,,준비 중,에너지,9,,준비 중,,pending
-050,MC-WAT-Alumi,,,준비 중,에너지,6,,준비 중,,pending
-050,MC-FIG-Alumi,,,준비 중,에너지,3,,준비 중,,pending
+050,MC-GRA-Alumi,,기본 풀 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001767,pending
+050,MC-WAT-Alumi,,기본 물 에너지,,에너지,6,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
+050,MC-FIG-Alumi,,기본 격투 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001772,pending
 051,MC-065,065/742,나오하,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001065,pending
 051,MC-066,066/742,나로테,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001066,pending
 051,MC-067,067/742,마스카나,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001067,pending
@@ -1261,7 +1261,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 053,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-053,MC-665,665/742,포켓몬 교체,,트레이너스,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+053,MC-665,665/742,,준비 중,미분류,3,,준비 중,,pending
 053,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 053,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1403,13 +1403,13 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 059,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 059,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 059,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-059,MC-670,670/742,프라임 캐처,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001670,pending
+059,MC-670,670/742,,준비 중,미분류,1,,준비 중,,pending
 059,MC-697,697/742,,준비 중,미분류,1,,준비 중,,pending
 059,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 059,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 059,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 059,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
-059,MC-727,727/742,카지,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001727,pending
+059,MC-727,727/742,,준비 중,미분류,2,,준비 중,,pending
 059,MC-729,729/742,,준비 중,미분류,4,,준비 중,,pending
 059,MC-749-YWG135N,749/742,다크펫,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001749,pending
 059,MC-PSY,,기본 초 에너지,,에너지,11,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
@@ -1492,7 +1492,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 063,MC-394-Alumi,394/742,메더 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001394,pending
 063,MC-414,414/742,돌헨진,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001414,pending
 063,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
-063,MC-657,657/742,절친 포핀,,트레이너스,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001657,pending
+063,MC-657,657/742,,준비 중,미분류,3,,준비 중,,pending
 063,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 063,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 063,MC-684,684/742,,준비 중,미분류,1,,준비 중,,pending
@@ -1525,12 +1525,12 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 064,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 064,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
 064,MC-759-K254,759/742,메가다부니 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001759,pending
-064,MC-GRA-Alumi,,,준비 중,에너지,3,,준비 중,,pending
-064,MC-FIR-Alumi,,,준비 중,에너지,3,,준비 중,,pending
-064,MC-WAT-Alumi,,,준비 중,에너지,3,,준비 중,,pending
-064,MC-LIG-Alumi,,,준비 중,에너지,3,,준비 중,,pending
+064,MC-GRA-Alumi,,기본 풀 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001767,pending
+064,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
+064,MC-WAT-Alumi,,기본 물 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
+064,MC-LIG-Alumi,,기본 번개 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001770,pending
 064,MC-PSY-Alumi,,,준비 중,에너지,2,,준비 중,,pending
-064,MC-FIG-Alumi,,,준비 중,에너지,2,,준비 중,,pending
+064,MC-FIG-Alumi,,기본 격투 에너지,,에너지,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001772,pending
 064,MC-DAR-Alumi,,,준비 중,에너지,2,,준비 중,,pending
 064,MC-MET-Alumi,,,준비 중,에너지,2,,준비 중,,pending
 065,MC-148-Alumi,148/742,오거폰 화덕의 가면,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001148,pending
@@ -1558,8 +1558,8 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 065,MC-721-Alumi,721/742,,준비 중,미분류,1,,준비 중,,pending
 065,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 065,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
-065,MC-FIR-Alumi,,,준비 중,에너지,9,,준비 중,,pending
-065,MC-WAT-Alumi,,,준비 중,에너지,9,,준비 중,,pending
+065,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
+065,MC-WAT-Alumi,,기본 물 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
 066,MC-032,032/742,난천의 로젤리아,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001032,pending
 066,MC-033,033/742,난천의 로즈레이드,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001033,pending
 066,MC-376,376/742,난천의 딥상어동,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001376,pending
@@ -1577,7 +1577,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 066,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 066,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 066,MC-666,666/742,,준비 중,미분류,1,,준비 중,,pending
-066,MC-682,682/742,바리비열매,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001682,pending
+066,MC-682,682/742,,준비 중,미분류,1,,준비 중,,pending
 066,MC-690,690/742,,준비 중,미분류,1,,준비 중,,pending
 066,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 066,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1604,16 +1604,16 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 067,MC-651-Alumi,651/742,,준비 중,미분류,2,,준비 중,,pending
 067,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 067,MC-663-Alumi,663/742,,준비 중,미분류,2,,준비 중,,pending
-067,MC-669-Alumi,669/742,포켓패드,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001669,pending
+067,MC-669-Alumi,669/742,,준비 중,미분류,2,,준비 중,,pending
 067,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
 067,MC-702-Alumi,702/742,,준비 중,미분류,4,,준비 중,,pending
 067,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 067,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 067,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
-067,MC-GRA-Alumi,,,준비 중,에너지,3,,준비 중,,pending
-067,MC-FIR-Alumi,,,준비 중,에너지,4,,준비 중,,pending
-067,MC-WAT-Alumi,,,준비 중,에너지,4,,준비 중,,pending
-067,MC-LIG-Alumi,,,준비 중,에너지,4,,준비 중,,pending
+067,MC-GRA-Alumi,,기본 풀 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001767,pending
+067,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
+067,MC-WAT-Alumi,,기본 물 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
+067,MC-LIG-Alumi,,기본 번개 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001770,pending
 067,MC-PSY-Alumi,,,준비 중,에너지,3,,준비 중,,pending
 067,MC-DAR-Alumi,,,준비 중,에너지,3,,준비 중,,pending
 068,MC-493,493/742,무장조,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001493,pending
@@ -1627,12 +1627,12 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 068,MC-516,516/742,멜탄,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001516,pending
 068,MC-518,518/742,멜메탈,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001518,pending
 068,MC-533,533/742,꿈트렁 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001533,pending
-068,MC-640,640/742,로켓단의 슈퍼볼,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001640,pending
+068,MC-640,640/742,,준비 중,미분류,1,,준비 중,,pending
 068,MC-643,643/742,,준비 중,미분류,2,,준비 중,,pending
 068,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 068,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 068,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-068,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+068,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 068,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 068,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 068,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
@@ -1820,7 +1820,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 076,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 076,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 076,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-076,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+076,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 076,MC-679,679/742,,준비 중,미분류,1,,준비 중,,pending
 076,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 076,MC-699,699/742,,준비 중,미분류,1,,준비 중,,pending
@@ -1868,11 +1868,11 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 078,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 078,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 078,MC-663,663/742,,준비 중,미분류,3,,준비 중,,pending
-078,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
-078,MC-671,671/742,프레셔스캐리,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001671,pending
+078,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
+078,MC-671,671/742,,준비 중,미분류,1,,준비 중,,pending
 078,MC-688,688/742,,준비 중,미분류,1,,준비 중,,pending
 078,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
-078,MC-698,698/742,도희의 비기,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001698,pending
+078,MC-698,698/742,,준비 중,미분류,1,,준비 중,,pending
 078,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 078,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 078,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
@@ -1926,9 +1926,9 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 080,MC-724-Alumi,724/742,,준비 중,미분류,1,,준비 중,,pending
 080,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
 080,MC-757-YWG135N,757/742,나오하 ex,,포켓몬,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001757,pending
-080,MC-GRA-Alumi,,,준비 중,에너지,5,,준비 중,,pending
-080,MC-FIR-Alumi,,,준비 중,에너지,8,,준비 중,,pending
-080,MC-WAT-Alumi,,,준비 중,에너지,5,,준비 중,,pending
+080,MC-GRA-Alumi,,기본 풀 에너지,,에너지,5,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001767,pending
+080,MC-FIR-Alumi,,기본 불꽃 에너지,,에너지,8,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001768,pending
+080,MC-WAT-Alumi,,기본 물 에너지,,에너지,5,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
 081,MC-249,249/742,줄뮤마,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001249,pending
 081,MC-252,252/742,제브라이카,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001252,pending
 081,MC-300,300/742,키링키,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001300,pending
@@ -1944,7 +1944,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 081,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-668,668/742,,준비 중,미분류,2,,준비 중,,pending
-081,MC-669,669/742,포켓패드,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001669,pending
+081,MC-669,669/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 081,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -1987,7 +1987,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 083,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 083,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 083,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-083,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+083,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 083,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 083,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 083,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -2034,7 +2034,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 085,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 085,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 085,MC-663,663/742,,준비 중,미분류,4,,준비 중,,pending
-085,MC-669,669/742,포켓패드,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001669,pending
+085,MC-669,669/742,,준비 중,미분류,2,,준비 중,,pending
 085,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 085,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
 085,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
@@ -2057,7 +2057,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 086,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 086,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 086,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
-086,MC-665,665/742,포켓몬 교체,,트레이너스,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+086,MC-665,665/742,,준비 중,미분류,2,,준비 중,,pending
 086,MC-694,694/742,,준비 중,미분류,2,,준비 중,,pending
 086,MC-700,700/742,,준비 중,미분류,1,,준비 중,,pending
 086,MC-702,702/742,,준비 중,미분류,4,,준비 중,,pending
@@ -2283,7 +2283,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 095,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 095,MC-729-Alumi,729/742,,준비 중,미분류,2,,준비 중,,pending
 095,MC-760-YWG135N,760/742,보스의 지령,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001760,pending
-095,MC-GRA-Alumi,,,준비 중,에너지,9,,준비 중,,pending
+095,MC-GRA-Alumi,,기본 풀 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001767,pending
 095,MC-DAR-Alumi,,,준비 중,에너지,9,,준비 중,,pending
 096,MC-108,108/742,뚜꾸리,,포켓몬,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001108,pending
 096,MC-110,110/742,차오꿀,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001110,pending
@@ -2321,7 +2321,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 097,MC-627,627/742,모토마,,포켓몬,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001627,pending
 097,MC-639,639/742,,준비 중,미분류,1,,준비 중,,pending
 097,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
-097,MC-659,659/742,추리세트,,트레이너스,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001659,pending
+097,MC-659,659/742,,준비 중,미분류,1,,준비 중,,pending
 097,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 097,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
 097,MC-680,680/742,,준비 중,미분류,1,,준비 중,,pending
@@ -2393,7 +2393,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 100,MC-651-Alumi,651/742,,준비 중,미분류,2,,준비 중,,pending
 100,MC-662-Alumi,662/742,,준비 중,미분류,2,,준비 중,,pending
 100,MC-663-Alumi,663/742,,준비 중,미분류,3,,준비 중,,pending
-100,MC-665-Alumi,665/742,포켓몬 교체,,트레이너스,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001665,pending
+100,MC-665-Alumi,665/742,,준비 중,미분류,3,,준비 중,,pending
 100,MC-687-Alumi,687/742,,준비 중,미분류,1,,준비 중,,pending
 100,MC-694-Alumi,694/742,,준비 중,미분류,2,,준비 중,,pending
 100,MC-700-Alumi,700/742,,준비 중,미분류,1,,준비 중,,pending
@@ -2401,5 +2401,5 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 100,MC-711-Alumi,711/742,,준비 중,미분류,1,,준비 중,,pending
 100,MC-724-Alumi,724/742,,준비 중,미분류,2,,준비 중,,pending
 100,MC-729-Alumi,729/742,,준비 중,미분류,3,,준비 중,,pending
-100,MC-WAT-Alumi,,,준비 중,에너지,7,,준비 중,,pending
-100,MC-FIG-Alumi,,,준비 중,에너지,11,,준비 중,,pending
+100,MC-WAT-Alumi,,기본 물 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001769,pending
+100,MC-FIG-Alumi,,기본 격투 에너지,,에너지,11,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001772,pending

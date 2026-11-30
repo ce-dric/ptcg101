@@ -250,13 +250,13 @@
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 19,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         }
       ]
@@ -572,9 +572,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 1,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 20
+        "미분류": 21
       },
       "cards": [
         {
@@ -844,13 +844,13 @@
         {
           "card_id": "MC-734",
           "collection_no": "734/742",
-          "name_ko": "팔자크",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001734",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -1808,9 +1808,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 19,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 17,
-        "미분류": 22
+        "미분류": 24
       },
       "cards": [
         {
@@ -2008,13 +2008,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -2759,9 +2759,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 21,
-        "트레이너스": 4,
+        "트레이너스": 3,
         "에너지": 18,
-        "미분류": 17
+        "미분류": 18
       },
       "cards": [
         {
@@ -2899,13 +2899,13 @@
         {
           "card_id": "MC-661",
           "collection_no": "661/742",
-          "name_ko": "파워프로틴",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001661",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -3341,9 +3341,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 17,
-        "트레이너스": 4,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 21
+        "미분류": 25
       },
       "cards": [
         {
@@ -3493,13 +3493,13 @@
         {
           "card_id": "MC-659",
           "collection_no": "659/742",
-          "name_ko": "추리세트",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001659",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -3638,9 +3638,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 1,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 21
+        "미분류": 22
       },
       "cards": [
         {
@@ -3778,13 +3778,13 @@
         {
           "card_id": "MC-650",
           "collection_no": "650/742",
-          "name_ko": "에너지 동전",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001650",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -4232,9 +4232,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -4408,13 +4408,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -5801,9 +5801,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -5977,13 +5977,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -6443,9 +6443,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -6643,13 +6643,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -6788,9 +6788,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 16,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 16,
-        "미분류": 26
+        "미분류": 28
       },
       "cards": [
         {
@@ -6964,13 +6964,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -7145,9 +7145,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 22,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 16
+        "미분류": 19
       },
       "cards": [
         {
@@ -7357,13 +7357,13 @@
         {
           "card_id": "MC-710",
           "collection_no": "710/742",
-          "name_ko": "브라이어",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001710",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -7665,13 +7665,13 @@
         {
           "card_id": "MC-LIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 번개 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 19,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001770",
           "image_permission": "pending"
         }
       ]
@@ -7690,9 +7690,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 1,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 21
+        "미분류": 22
       },
       "cards": [
         {
@@ -7878,13 +7878,13 @@
         {
           "card_id": "MC-664",
           "collection_no": "664/742",
-          "name_ko": "포켓기어3.0",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001664",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -7999,9 +7999,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 22,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 17
+        "미분류": 19
       },
       "cards": [
         {
@@ -8199,13 +8199,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -8296,9 +8296,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -8460,13 +8460,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -8902,9 +8902,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 22,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 17
+        "미분류": 20
       },
       "cards": [
         {
@@ -9030,13 +9030,13 @@
         {
           "card_id": "MC-632-Alumi",
           "collection_no": "632/742",
-          "name_ko": "각성의 드럼",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001632",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -9102,13 +9102,13 @@
         {
           "card_id": "MC-698-Alumi",
           "collection_no": "698/742",
-          "name_ko": "도희의 비기",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001698",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -9484,9 +9484,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 21,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 19
+        "미분류": 21
       },
       "cards": [
         {
@@ -9648,13 +9648,13 @@
         {
           "card_id": "MC-665-Alumi",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -9744,13 +9744,13 @@
         {
           "card_id": "MC-LIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 번개 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 12,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001770",
           "image_permission": "pending"
         },
         {
@@ -11290,9 +11290,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -11466,13 +11466,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -13203,9 +13203,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 19
+        "미분류": 22
       },
       "cards": [
         {
@@ -13379,13 +13379,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -13451,13 +13451,13 @@
         {
           "card_id": "MC-718",
           "collection_no": "718/742",
-          "name_ko": "아이리스의 투지",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001718",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -13524,9 +13524,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -13712,13 +13712,13 @@
         {
           "card_id": "MC-698-Alumi",
           "collection_no": "698/742",
-          "name_ko": "도희의 비기",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001698",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -13796,25 +13796,25 @@
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 11,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 격투 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001772",
           "image_permission": "pending"
         }
       ]
@@ -13833,9 +13833,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 4,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 17
+        "미분류": 21
       },
       "cards": [
         {
@@ -13997,13 +13997,13 @@
         {
           "card_id": "MC-652",
           "collection_no": "652/742",
-          "name_ko": "에너지 전송",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001652",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -14130,9 +14130,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -14342,13 +14342,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -14487,9 +14487,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 16,
-        "트레이너스": 8,
+        "트레이너스": 4,
         "에너지": 18,
-        "미분류": 18
+        "미분류": 22
       },
       "cards": [
         {
@@ -14663,13 +14663,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -15117,9 +15117,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 19,
-        "트레이너스": 4,
+        "트레이너스": 1,
         "에너지": 18,
-        "미분류": 19
+        "미분류": 22
       },
       "cards": [
         {
@@ -15305,13 +15305,13 @@
         {
           "card_id": "MC-677-Alumi",
           "collection_no": "677/742",
-          "name_ko": "난천의 파워웨이트",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001677",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -15341,25 +15341,25 @@
         {
           "card_id": "MC-686-Alumi",
           "collection_no": "686/742",
-          "name_ko": "야파열매",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001686",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
           "card_id": "MC-693-Alumi",
           "collection_no": "693/742",
-          "name_ko": "힘의 모래시계",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001693",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -15425,37 +15425,37 @@
         {
           "card_id": "MC-GRA-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 풀 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001767",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 6,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 격투 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001772",
           "image_permission": "pending"
         }
       ]
@@ -16068,9 +16068,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 16,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 23
+        "미분류": 26
       },
       "cards": [
         {
@@ -16256,13 +16256,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -17886,9 +17886,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 21,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 18
+        "미분류": 21
       },
       "cards": [
         {
@@ -18086,13 +18086,13 @@
         {
           "card_id": "MC-670",
           "collection_no": "670/742",
-          "name_ko": "프라임 캐처",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001670",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -18158,13 +18158,13 @@
         {
           "card_id": "MC-727",
           "collection_no": "727/742",
-          "name_ko": "카지",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001727",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -19110,9 +19110,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 16,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 23
+        "미분류": 26
       },
       "cards": [
         {
@@ -19238,13 +19238,13 @@
         {
           "card_id": "MC-657",
           "collection_no": "657/742",
-          "name_ko": "절친 포핀",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001657",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -19655,49 +19655,49 @@
         {
           "card_id": "MC-GRA-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 풀 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001767",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-LIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 번개 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001770",
           "image_permission": "pending"
         },
         {
@@ -19715,13 +19715,13 @@
         {
           "card_id": "MC-FIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 격투 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001772",
           "image_permission": "pending"
         },
         {
@@ -20072,25 +20072,25 @@
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         }
       ]
@@ -20109,9 +20109,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 1,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 21
+        "미분류": 22
       },
       "cards": [
         {
@@ -20321,13 +20321,13 @@
         {
           "card_id": "MC-682",
           "collection_no": "682/742",
-          "name_ko": "바리비열매",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001682",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -20454,9 +20454,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 19,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 21,
-        "미분류": 18
+        "미분류": 20
       },
       "cards": [
         {
@@ -20666,13 +20666,13 @@
         {
           "card_id": "MC-669-Alumi",
           "collection_no": "669/742",
-          "name_ko": "포켓패드",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001669",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -20738,49 +20738,49 @@
         {
           "card_id": "MC-GRA-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 풀 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001767",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-LIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 번개 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001770",
           "image_permission": "pending"
         },
         {
@@ -20823,9 +20823,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 18
+        "미분류": 21
       },
       "cards": [
         {
@@ -20963,13 +20963,13 @@
         {
           "card_id": "MC-640",
           "collection_no": "640/742",
-          "name_ko": "로켓단의 슈퍼볼",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001640",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -21023,13 +21023,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -23271,9 +23271,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 21,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 18
+        "미분류": 20
       },
       "cards": [
         {
@@ -23447,13 +23447,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -23889,9 +23889,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 15,
-        "트레이너스": 4,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 23
+        "미분류": 27
       },
       "cards": [
         {
@@ -24065,25 +24065,25 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
           "card_id": "MC-671",
           "collection_no": "671/742",
-          "name_ko": "프레셔스캐리",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001671",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -24113,13 +24113,13 @@
         {
           "card_id": "MC-698",
           "collection_no": "698/742",
-          "name_ko": "도희의 비기",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001698",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -24803,37 +24803,37 @@
         {
           "card_id": "MC-GRA-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 풀 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 5,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001767",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIR-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 불꽃 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 8,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001768",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 5,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         }
       ]
@@ -24852,9 +24852,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -25040,13 +25040,13 @@
         {
           "card_id": "MC-669",
           "collection_no": "669/742",
-          "name_ko": "포켓패드",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001669",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -25457,9 +25457,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 19,
-        "미분류": 19
+        "미분류": 21
       },
       "cards": [
         {
@@ -25597,13 +25597,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -26015,9 +26015,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 21,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 19
+        "미분류": 21
       },
       "cards": [
         {
@@ -26203,13 +26203,13 @@
         {
           "card_id": "MC-669",
           "collection_no": "669/742",
-          "name_ko": "포켓패드",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001669",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -26312,9 +26312,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 2,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 20
+        "미분류": 22
       },
       "cards": [
         {
@@ -26500,13 +26500,13 @@
         {
           "card_id": "MC-665",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -29401,13 +29401,13 @@
         {
           "card_id": "MC-GRA-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 풀 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001767",
           "image_permission": "pending"
         },
         {
@@ -29735,9 +29735,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 20,
-        "트레이너스": 1,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 21
+        "미분류": 22
       },
       "cards": [
         {
@@ -29899,13 +29899,13 @@
         {
           "card_id": "MC-659",
           "collection_no": "659/742",
-          "name_ko": "추리세트",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001659",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -30685,9 +30685,9 @@
       "verification_label": "검증 전",
       "category_counts": {
         "포켓몬": 14,
-        "트레이너스": 3,
+        "트레이너스": 0,
         "에너지": 18,
-        "미분류": 25
+        "미분류": 28
       },
       "cards": [
         {
@@ -30825,13 +30825,13 @@
         {
           "card_id": "MC-665-Alumi",
           "collection_no": "665/742",
-          "name_ko": "포켓몬 교체",
-          "name_status": null,
-          "category": "트레이너스",
+          "name_ko": null,
+          "name_status": "준비 중",
+          "category": "미분류",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001665",
+          "image_source": null,
           "image_permission": "pending"
         },
         {
@@ -30921,25 +30921,25 @@
         {
           "card_id": "MC-WAT-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 물 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001769",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-FIG-Alumi",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 격투 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 11,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001772",
           "image_permission": "pending"
         }
       ]
