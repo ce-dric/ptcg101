@@ -113,7 +113,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 005,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 005,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 005,MC-GRA,,,준비 중,에너지,4,,준비 중,,pending
-005,MC-PSY,,,준비 중,에너지,4,,준비 중,,pending
+005,MC-PSY,,기본 초 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 005,MC-DAR,,,준비 중,에너지,10,,준비 중,,pending
 006,MC-016,016/742,,준비 중,미분류,3,,준비 중,,pending
 006,MC-017,017/742,,준비 중,미분류,2,,준비 중,,pending
@@ -421,20 +421,20 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 018,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 018,MC-WAT,,,준비 중,에너지,9,,준비 중,,pending
 018,MC-MET,,,준비 중,에너지,9,,준비 중,,pending
-019,MC-285,285/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-286,286/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-303,303/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-304,304/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-317,317/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-333,333/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-334,334/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-336,336/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-342,342/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-353,353/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-561,561/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-562,562/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-584,584/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-601,601/742,,준비 중,미분류,2,,준비 중,,pending
+019,MC-285,285/742,삐삐,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001285,pending
+019,MC-286,286/742,픽시,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001286,pending
+019,MC-303,303/742,블루,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001303,pending
+019,MC-304,304/742,그랑블루,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001304,pending
+019,MC-317,317/742,크레세리아,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001317,pending
+019,MC-333,333/742,나룸퍼프,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001333,pending
+019,MC-334,334/742,나루림,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001334,pending
+019,MC-336,336/742,춤추새,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001336,pending
+019,MC-342,342/742,카푸나비나,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001342,pending
+019,MC-353,353/742,우렁찬꼬리 ex,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001353,pending
+019,MC-561,561/742,럭키,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001561,pending
+019,MC-562,562/742,해피너스 ex,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001562,pending
+019,MC-584,584/742,에나비,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001584,pending
+019,MC-601,601/742,다부니,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001601,pending
 019,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 019,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
 019,MC-663,663/742,,준비 중,미분류,2,,준비 중,,pending
@@ -446,8 +446,8 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 019,MC-716,716/742,,준비 중,미분류,1,,준비 중,,pending
 019,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 019,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
-019,MC-750-YWG135N,750/742,,준비 중,미분류,1,,준비 중,,pending
-019,MC-PSY,,,준비 중,에너지,19,,준비 중,,pending
+019,MC-750-YWG135N,750/742,나루림,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001750,pending
+019,MC-PSY,,기본 초 에너지,,에너지,19,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 020,MC-026,026/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-028,028/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-054,054/742,,준비 중,미분류,2,,준비 중,,pending
@@ -470,7 +470,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 020,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 020,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 020,MC-GRA,,,준비 중,에너지,7,,준비 중,,pending
-020,MC-PSY,,,준비 중,에너지,7,,준비 중,,pending
+020,MC-PSY,,기본 초 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 020,MC-DAR,,,준비 중,에너지,4,,준비 중,,pending
 021,MC-099,099/742,,준비 중,미분류,3,,준비 중,,pending
 021,MC-100,100/742,,준비 중,미분류,2,,준비 중,,pending
@@ -497,7 +497,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 021,MC-733,733/742,,준비 중,미분류,1,,준비 중,,pending
 021,MC-735,735/742,,준비 중,미분류,1,,준비 중,,pending
 021,MC-FIR,,,준비 중,에너지,6,,준비 중,,pending
-021,MC-PSY,,,준비 중,에너지,12,,준비 중,,pending
+021,MC-PSY,,기본 초 에너지,,에너지,12,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 022,MC-027,027/742,,준비 중,미분류,3,,준비 중,,pending
 022,MC-029,029/742,,준비 중,미분류,2,,준비 중,,pending
 022,MC-082,082/742,,준비 중,미분류,1,,준비 중,,pending
@@ -552,7 +552,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 023,MC-FIR,,,준비 중,에너지,3,,준비 중,,pending
 023,MC-WAT,,,준비 중,에너지,3,,준비 중,,pending
 023,MC-LIG,,,준비 중,에너지,3,,준비 중,,pending
-023,MC-PSY,,,준비 중,에너지,4,,준비 중,,pending
+023,MC-PSY,,기본 초 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 024,MC-228,228/742,,준비 중,미분류,3,,준비 중,,pending
 024,MC-229,229/742,,준비 중,미분류,2,,준비 중,,pending
 024,MC-230,230/742,,준비 중,미분류,2,,준비 중,,pending
@@ -802,7 +802,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 034,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 034,MC-729,729/742,,준비 중,미분류,4,,준비 중,,pending
 034,MC-753-YWG135N,753/742,,준비 중,미분류,1,,준비 중,,pending
-034,MC-PSY,,,준비 중,에너지,9,,준비 중,,pending
+034,MC-PSY,,기본 초 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 034,MC-DAR,,,준비 중,에너지,9,,준비 중,,pending
 035,MC-287,287/742,,준비 중,미분류,1,,준비 중,,pending
 035,MC-295,295/742,,준비 중,미분류,2,,준비 중,,pending
@@ -824,7 +824,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 035,MC-711,711/742,,준비 중,미분류,4,,준비 중,,pending
 035,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 035,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
-035,MC-PSY,,,준비 중,에너지,19,,준비 중,,pending
+035,MC-PSY,,기본 초 에너지,,에너지,19,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 036,MC-087,087/742,,준비 중,미분류,2,,준비 중,,pending
 036,MC-089,089/742,,준비 중,미분류,2,,준비 중,,pending
 036,MC-093,093/742,,준비 중,미분류,2,,준비 중,,pending
@@ -929,7 +929,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 040,MC-467,467/742,,준비 중,미분류,3,,준비 중,,pending
 040,MC-468,468/742,,준비 중,미분류,2,,준비 중,,pending
 040,MC-565,565/742,,준비 중,미분류,1,,준비 중,,pending
-040,MC-601,601/742,,준비 중,미분류,2,,준비 중,,pending
+040,MC-601,601/742,다부니,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001601,pending
 040,MC-613,613/742,,준비 중,미분류,1,,준비 중,,pending
 040,MC-639,639/742,,준비 중,미분류,1,,준비 중,,pending
 040,MC-648,648/742,,준비 중,미분류,1,,준비 중,,pending
@@ -973,14 +973,14 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 041,MC-FIR,,,준비 중,에너지,2,,준비 중,,pending
 041,MC-WAT,,,준비 중,에너지,2,,준비 중,,pending
 041,MC-LIG,,,준비 중,에너지,2,,준비 중,,pending
-041,MC-PSY,,,준비 중,에너지,2,,준비 중,,pending
+041,MC-PSY,,기본 초 에너지,,에너지,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 041,MC-FIG,,,준비 중,에너지,2,,준비 중,,pending
 041,MC-DAR,,,준비 중,에너지,2,,준비 중,,pending
 041,MC-MET,,,준비 중,에너지,2,,준비 중,,pending
 042,MC-295,295/742,,준비 중,미분류,2,,준비 중,,pending
 042,MC-297,297/742,,준비 중,미분류,1,,준비 중,,pending
-042,MC-333,333/742,,준비 중,미분류,2,,준비 중,,pending
-042,MC-334,334/742,,준비 중,미분류,2,,준비 중,,pending
+042,MC-333,333/742,나룸퍼프,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001333,pending
+042,MC-334,334/742,나루림,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001334,pending
 042,MC-357,357/742,,준비 중,미분류,2,,준비 중,,pending
 042,MC-494,494/742,,준비 중,미분류,1,,준비 중,,pending
 042,MC-506,506/742,,준비 중,미분류,3,,준비 중,,pending
@@ -998,7 +998,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 042,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 042,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 042,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
-042,MC-PSY,,,준비 중,에너지,9,,준비 중,,pending
+042,MC-PSY,,기본 초 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 042,MC-MET,,,준비 중,에너지,9,,준비 중,,pending
 043,MC-152,152/742,,준비 중,미분류,3,,준비 중,,pending
 043,MC-153,153/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1032,7 +1032,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 044,MC-252,252/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-258,258/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-259,259/742,,준비 중,미분류,1,,준비 중,,pending
-044,MC-601,601/742,,준비 중,미분류,2,,준비 중,,pending
+044,MC-601,601/742,다부니,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001601,pending
 044,MC-639,639/742,,준비 중,미분류,1,,준비 중,,pending
 044,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 044,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1155,8 +1155,8 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 049,MC-359,359/742,,준비 중,미분류,2,,준비 중,,pending
 049,MC-367,367/742,,준비 중,미분류,2,,준비 중,,pending
 049,MC-426,426/742,,준비 중,미분류,2,,준비 중,,pending
-049,MC-561,561/742,,준비 중,미분류,2,,준비 중,,pending
-049,MC-562,562/742,,준비 중,미분류,1,,준비 중,,pending
+049,MC-561,561/742,럭키,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001561,pending
+049,MC-562,562/742,해피너스 ex,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001562,pending
 049,MC-636,636/742,,준비 중,미분류,1,,준비 중,,pending
 049,MC-637,637/742,,준비 중,미분류,2,,준비 중,,pending
 049,MC-639,639/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1169,7 +1169,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 049,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 049,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 049,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
-049,MC-PSY,,,준비 중,에너지,7,,준비 중,,pending
+049,MC-PSY,,기본 초 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 049,MC-FIG,,,준비 중,에너지,7,,준비 중,,pending
 049,MC-DAR,,,준비 중,에너지,4,,준비 중,,pending
 050,MC-009-Alumi,009/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1223,7 +1223,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 051,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 051,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 051,MC-GRA,,,준비 중,에너지,9,,준비 중,,pending
-051,MC-PSY,,,준비 중,에너지,9,,준비 중,,pending
+051,MC-PSY,,기본 초 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 052,MC-047,047/742,,준비 중,미분류,2,,준비 중,,pending
 052,MC-495,495/742,,준비 중,미분류,2,,준비 중,,pending
 052,MC-500,500/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1248,7 +1248,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 052,MC-MET,,,준비 중,에너지,19,,준비 중,,pending
 053,MC-150,150/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-352,352/742,,준비 중,미분류,1,,준비 중,,pending
-053,MC-353,353/742,,준비 중,미분류,1,,준비 중,,pending
+053,MC-353,353/742,우렁찬꼬리 ex,,미분류,1,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001353,pending
 053,MC-354,354/742,,준비 중,미분류,1,,준비 중,,pending
 053,MC-355,355/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-422,422/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1271,7 +1271,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 053,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 053,MC-739,739/742,,준비 중,미분류,1,,준비 중,,pending
 053,MC-FIR,,,준비 중,에너지,6,,준비 중,,pending
-053,MC-PSY,,,준비 중,에너지,3,,준비 중,,pending
+053,MC-PSY,,기본 초 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 053,MC-FIG,,,준비 중,에너지,9,,준비 중,,pending
 054,MC-227,227/742,,준비 중,미분류,1,,준비 중,,pending
 054,MC-242,242/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1283,7 +1283,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 054,MC-463,463/742,,준비 중,미분류,2,,준비 중,,pending
 054,MC-464,464/742,,준비 중,미분류,2,,준비 중,,pending
 054,MC-487,487/742,,준비 중,미분류,1,,준비 중,,pending
-054,MC-601,601/742,,준비 중,미분류,2,,준비 중,,pending
+054,MC-601,601/742,다부니,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001601,pending
 054,MC-644,644/742,,준비 중,미분류,4,,준비 중,,pending
 054,MC-651,651/742,,준비 중,미분류,2,,준비 중,,pending
 054,MC-662,662/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1412,7 +1412,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 059,MC-727,727/742,,준비 중,미분류,2,,준비 중,,pending
 059,MC-729,729/742,,준비 중,미분류,4,,준비 중,,pending
 059,MC-749-YWG135N,749/742,,준비 중,미분류,1,,준비 중,,pending
-059,MC-PSY,,,준비 중,에너지,11,,준비 중,,pending
+059,MC-PSY,,기본 초 에너지,,에너지,11,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 059,MC-DAR,,,준비 중,에너지,7,,준비 중,,pending
 060,MC-026,026/742,,준비 중,미분류,2,,준비 중,,pending
 060,MC-028,028/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1459,7 +1459,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 061,MC-711,711/742,,준비 중,미분류,1,,준비 중,,pending
 061,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 061,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
-061,MC-PSY,,,준비 중,에너지,6,,준비 중,,pending
+061,MC-PSY,,기본 초 에너지,,에너지,6,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 061,MC-FIG,,,준비 중,에너지,12,,준비 중,,pending
 062,MC-367,367/742,,준비 중,미분류,2,,준비 중,,pending
 062,MC-373,373/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1730,7 +1730,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 072,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 072,MC-729,729/742,,준비 중,미분류,4,,준비 중,,pending
 072,MC-LIG,,,준비 중,에너지,7,,준비 중,,pending
-072,MC-PSY,,,준비 중,에너지,4,,준비 중,,pending
+072,MC-PSY,,기본 초 에너지,,에너지,4,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 072,MC-DAR,,,준비 중,에너지,7,,준비 중,,pending
 073,MC-121,121/742,,준비 중,미분류,3,,준비 중,,pending
 073,MC-123,123/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1879,7 +1879,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 078,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 078,MC-739,739/742,,준비 중,미분류,1,,준비 중,,pending
 078,MC-LIG,,,준비 중,에너지,9,,준비 중,,pending
-078,MC-PSY,,,준비 중,에너지,6,,준비 중,,pending
+078,MC-PSY,,기본 초 에너지,,에너지,6,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 078,MC-MET,,,준비 중,에너지,3,,준비 중,,pending
 079,MC-030,030/742,,준비 중,미분류,2,,준비 중,,pending
 079,MC-031,031/742,,준비 중,미분류,1,,준비 중,,pending
@@ -1933,8 +1933,8 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 081,MC-252,252/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-300,300/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-313,313/742,,준비 중,미분류,2,,준비 중,,pending
-081,MC-333,333/742,,준비 중,미분류,3,,준비 중,,pending
-081,MC-334,334/742,,준비 중,미분류,2,,준비 중,,pending
+081,MC-333,333/742,나룸퍼프,,미분류,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001333,pending
+081,MC-334,334/742,나루림,,미분류,2,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001334,pending
 081,MC-486,486/742,,준비 중,미분류,1,,준비 중,,pending
 081,MC-553,553/742,,준비 중,미분류,1,,준비 중,,pending
 081,MC-593,593/742,,준비 중,미분류,2,,준비 중,,pending
@@ -1952,7 +1952,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 081,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 081,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 081,MC-LIG,,,준비 중,에너지,9,,준비 중,,pending
-081,MC-PSY,,,준비 중,에너지,9,,준비 중,,pending
+081,MC-PSY,,기본 초 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 082,MC-083,083/742,,준비 중,미분류,3,,준비 중,,pending
 082,MC-084,084/742,,준비 중,미분류,2,,준비 중,,pending
 082,MC-085,085/742,,준비 중,미분류,1,,준비 중,,pending
@@ -2065,7 +2065,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 086,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 086,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 086,MC-LIG,,,준비 중,에너지,9,,준비 중,,pending
-086,MC-PSY,,,준비 중,에너지,9,,준비 중,,pending
+086,MC-PSY,,기본 초 에너지,,에너지,9,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 087,MC-367,367/742,,준비 중,미분류,2,,준비 중,,pending
 087,MC-368,368/742,,준비 중,미분류,2,,준비 중,,pending
 087,MC-369,369/742,,준비 중,미분류,2,,준비 중,,pending
@@ -2138,7 +2138,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 089,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 089,MC-748-YWG135N,748/742,,준비 중,미분류,1,,준비 중,,pending
 089,MC-LIG,,,준비 중,에너지,11,,준비 중,,pending
-089,MC-PSY,,,준비 중,에너지,7,,준비 중,,pending
+089,MC-PSY,,기본 초 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 090,MC-109,109/742,,준비 중,미분류,3,,준비 중,,pending
 090,MC-111,111/742,,준비 중,미분류,2,,준비 중,,pending
 090,MC-113-Alumi,113/742,,준비 중,미분류,1,,준비 중,,pending
@@ -2161,7 +2161,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 090,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 090,MC-729,729/742,,준비 중,미분류,4,,준비 중,,pending
 090,MC-FIR,,,준비 중,에너지,11,,준비 중,,pending
-090,MC-PSY,,,준비 중,에너지,7,,준비 중,,pending
+090,MC-PSY,,기본 초 에너지,,에너지,7,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 091,MC-155,155/742,,준비 중,미분류,2,,준비 중,,pending
 091,MC-156,156/742,,준비 중,미분류,1,,준비 중,,pending
 091,MC-206,206/742,,준비 중,미분류,2,,준비 중,,pending
@@ -2357,7 +2357,7 @@ deck_no,card_id,collection_no,name_ko,name_status,category,quantity,image_url,im
 098,MC-724,724/742,,준비 중,미분류,1,,준비 중,,pending
 098,MC-729,729/742,,준비 중,미분류,2,,준비 중,,pending
 098,MC-GRA,,,준비 중,에너지,6,,준비 중,,pending
-098,MC-PSY,,,준비 중,에너지,3,,준비 중,,pending
+098,MC-PSY,,기본 초 에너지,,에너지,3,,준비 중,https://pokemoncard.co.kr/cards/detail/BS2026001771,pending
 098,MC-FIG,,,준비 중,에너지,9,,준비 중,,pending
 099,MC-101,101/742,,준비 중,미분류,2,,준비 중,,pending
 099,MC-103,103/742,,준비 중,미분류,3,,준비 중,,pending

@@ -61,7 +61,7 @@ python scripts/collect_jp_decks.py --input path/to/list.json --check-html
 
 번호가 있는 카드는 이 규칙으로 `collection_no`를 채운다. 카드면 전체를 한 장씩 읽지는 않았다. 표본이 001부터 765까지, 일반 가공과 Alumi, 번호가 742를 넘는 카드까지 같은 분모였다.
 
-기본 에너지 카드면에는 컬렉션 번호가 없고 타입 코드만 있다. `collection_no`는 비운다.
+`collection_no_basis`로 근거를 구분한다. 위 표에서 분수 번호가 있는 11종은 `face`다. 대응 `card_id`는 `MC-001`, `MC-085`, `MC-085-Alumi`, `MC-562`, `MC-643`, `MC-643-Alumi`, `MC-651`, `MC-742`, `MC-743-YWG135N`, `MC-750-YWG135N`, `MC-765-K254`다. 나머지 번호 있는 카드는 `id-rule`이다. ID 숫자와 분모 742로 추정한 값이라 그 카드의 검증 상태를 올리지 않는다. 기본 에너지 카드면에는 컬렉션 번호가 없고 타입 코드만 있다. `collection_no`는 비우고 `collection_no_basis`는 `none`이다. FIR과 PSY도 카드면에서 번호가 없음을 확인했으므로 `face`가 아니라 `none`이다.
 
 761, 762, 763은 100개 덱 어디에도 없어 데이터에 없다.
 

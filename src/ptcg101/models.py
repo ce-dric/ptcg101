@@ -68,6 +68,42 @@ class CardCategory(StrEnum):
     ENERGY_CODE = "energy"
 
 
+class CollectionNoBasis(StrEnum):
+    """컬렉션 번호를 정한 근거. id-rule 은 카드면 확인이 아니다."""
+
+    FACE = "face"
+    ID_RULE = "id-rule"
+    NONE = "none"
+
+
+# docs/jp-decks.md 에서 카드면의 분수 번호를 읽은 표본.
+# 기본 에너지 FIR·PSY 는 번호가 없어 여기 넣지 않는다. 그 근거는 none 이다.
+FACE_COLLECTION_CARD_IDS = frozenset(
+    {
+        "MC-001",
+        "MC-085",
+        "MC-085-Alumi",
+        "MC-562",
+        "MC-643",
+        "MC-643-Alumi",
+        "MC-651",
+        "MC-742",
+        "MC-743-YWG135N",
+        "MC-750-YWG135N",
+        "MC-765-K254",
+    }
+)
+
+
+def collection_no_basis_for(card_id: str, collection_no: str | None) -> CollectionNoBasis:
+    """번호가 없으면 none, 카드면 표본이면 face, 그 외 번호는 id-rule."""
+    if collection_no is None:
+        return CollectionNoBasis.NONE
+    if card_id in FACE_COLLECTION_CARD_IDS:
+        return CollectionNoBasis.FACE
+    return CollectionNoBasis.ID_RULE
+
+
 def hostname_matches(hostname: str, domain: str) -> bool:
     host = hostname.lower().rstrip(".")
     return host == domain or host.endswith("." + domain)
@@ -199,6 +235,12 @@ class Card(BaseModel):
         default=None,
         description="컬렉션 번호. 예: 562/742. 기본 에너지는 null.",
     )
+    collection_no_basis: CollectionNoBasis = Field(
+        description=(
+            "번호의 근거. face는 카드면에서 읽은 번호, "
+            "id-rule은 카드 ID 숫자와 분모 742 규칙, none은 번호가 없는 카드."
+        ),
+    )
     name_ko: str | None = Field(default=None, description="화면에 쓰는 한국어 카드명.")
     name_ja: str | None = Field(
         default=None,
@@ -270,6 +312,16 @@ class Card(BaseModel):
         elif self.image_permission in allowed:
             raise ValueError(
                 "이용이 허용된 이미지는 image_url이 있어야 합니다. 없으면 pending으로 둡니다."
+            )
+        return self
+
+    @model_validator(mode="after")
+    def check_collection_basis(self) -> Self:
+        expected = collection_no_basis_for(self.card_id, self.collection_no)
+        if self.collection_no_basis is not expected:
+            raise ValueError(
+                f"{self.card_id} 컬렉션 번호 근거는 {expected.value}입니다. "
+                "id-rule은 카드면 확인이 아니므로 그 값만으로 검증 완료로 두지 않습니다."
             )
         return self
 
