@@ -85,6 +85,10 @@ def check_manifest(manifest: dict) -> None:
         if comment["marker"] not in comment["body"]:
             raise SystemExit(f"comment missing {comment['marker']}")
         markers.append(comment["marker"])
+    for item in manifest.get("close_issues", []):
+        if item["marker"] not in item["comment"]:
+            raise SystemExit(f"close comment missing {item['marker']}")
+        markers.append(item["marker"])
     if len(markers) != len(set(markers)):
         raise SystemExit("duplicate orch markers")
     referenced = {
@@ -296,6 +300,35 @@ def apply_comments(client: Client, comments: list[dict], keys: dict[str, int]) -
         time.sleep(0.2)
 
 
+def close_issues(client: Client, specs: list[dict], issues: dict[int, dict]) -> None:
+    for spec in specs:
+        number = spec["number"]
+        issue = issues.get(number)
+        if issue is None:
+            print(f"skip close, missing issue #{number}")
+            continue
+        marker = spec["marker"]
+        bodies = existing_comment_bodies(client, number)
+        if marker not in (issue.get("body") or "") and not any(marker in body for body in bodies):
+            client.request(
+                "POST",
+                f"/repos/{client.repo}/issues/{number}/comments",
+                {"body": spec["comment"]},
+            )
+            print(f"close comment #{number}")
+            time.sleep(0.2)
+        if issue.get("state") == "closed":
+            print(f"skip close #{number}")
+            continue
+        client.request(
+            "PATCH",
+            f"/repos/{client.repo}/issues/{number}",
+            {"state": "closed", "state_reason": "completed"},
+        )
+        print(f"closed #{number}")
+        time.sleep(0.2)
+
+
 def add_labels(client: Client, number: int, labels: list[str]) -> None:
     if not labels:
         return
@@ -470,6 +503,7 @@ def main(argv: list[str]) -> int:
         issues = issue_map(raw_issues)
         apply_patches(client, manifest.get("body_patches", []), issues, keys)
         apply_comments(client, manifest.get("comments", []), keys)
+        close_issues(client, manifest.get("close_issues", []), issues)
         set_priority_labels(client, manifest.get("add_labels", []))
         health = manifest.get("health_check") or {}
         if health.get("enabled", True):
