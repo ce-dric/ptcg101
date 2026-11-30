@@ -280,20 +280,27 @@ def _image_for(card_num: str, collection_no: str) -> str:
     )
 
 
+# 그림 거리 60 이하인 Alumi만 같은 기본 에너지 이름을 쓴다.
+# PSY 62, DAR 66, MET 66은 다음 후보와 간격이 있어도 60을 넘어 넣지 않는다.
 CONFIRMED_BASIC_ENERGIES = (
     ("MC-GRA", "GRA", "기본 풀 에너지", "BS2026001767", "MC_767.webp"),
+    ("MC-GRA-Alumi", "GRA", "기본 풀 에너지", "BS2026001767", "MC_767.webp"),
     ("MC-FIR", "FIR", "기본 불꽃 에너지", "BS2026001768", "MC_768.webp"),
+    ("MC-FIR-Alumi", "FIR", "기본 불꽃 에너지", "BS2026001768", "MC_768.webp"),
     ("MC-WAT", "WAT", "기본 물 에너지", "BS2026001769", "MC_769.webp"),
+    ("MC-WAT-Alumi", "WAT", "기본 물 에너지", "BS2026001769", "MC_769.webp"),
     ("MC-LIG", "LIG", "기본 번개 에너지", "BS2026001770", "MC_770.webp"),
+    ("MC-LIG-Alumi", "LIG", "기본 번개 에너지", "BS2026001770", "MC_770.webp"),
     ("MC-PSY", "PSY", "기본 초 에너지", "BS2026001771", "MC_771.webp"),
     ("MC-FIG", "FIG", "기본 격투 에너지", "BS2026001772", "MC_772.webp"),
+    ("MC-FIG-Alumi", "FIG", "기본 격투 에너지", "BS2026001772", "MC_772.webp"),
     ("MC-DAR", "DAR", "기본 악 에너지", "BS2026001773", "MC_773.webp"),
     ("MC-MET", "MET", "기본 강철 에너지", "BS2026001774", "MC_774.webp"),
 )
 
 
 def apply_basic_energies(cards: list[dict]) -> list[dict]:
-    """카드면 기호가 맞은 기본 에너지만 채운다. Alumi 가공은 비워 둔다."""
+    """카드면 기호가 맞고 그림 거리가 60 이하인 기본 에너지만 채운다."""
     by_id = {row[0]: row for row in CONFIRMED_BASIC_ENERGIES}
     updated: list[dict] = []
     for card in cards:

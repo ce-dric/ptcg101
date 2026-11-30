@@ -27,7 +27,7 @@ def test_committed_dataset_loads() -> None:
     assert all(deck.kr_deck_code is None for deck in dataset.decks)
     named = [card for card in dataset.cards if card.name_ko is not None]
     deck_019 = next(deck for deck in dataset.decks if deck.deck_no == "019")
-    assert len(named) == 780
+    assert len(named) == 761
     assert all(deck.featured_pokemon for deck in dataset.decks)
     assert deck_019.featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
     assert all(card.image_url is None for card in dataset.cards)
@@ -38,6 +38,44 @@ def test_committed_dataset_loads() -> None:
         for card in named
     )
     by_id = {card.card_id: card for card in dataset.cards}
+    weak_names = (
+        "MC-632-Alumi",
+        "MC-640",
+        "MC-650",
+        "MC-652",
+        "MC-657",
+        "MC-659",
+        "MC-661",
+        "MC-664",
+        "MC-665",
+        "MC-665-Alumi",
+        "MC-669",
+        "MC-669-Alumi",
+        "MC-670",
+        "MC-671",
+        "MC-677-Alumi",
+        "MC-682",
+        "MC-686-Alumi",
+        "MC-693-Alumi",
+        "MC-698",
+        "MC-698-Alumi",
+        "MC-710",
+        "MC-718",
+        "MC-727",
+        "MC-734",
+    )
+    for card_id in weak_names:
+        assert by_id[card_id].name_ko is None
+        assert by_id[card_id].image_source is None
+        assert by_id[card_id].category is None
+    assert by_id["MC-GRA-Alumi"].name_ko == "기본 풀 에너지"
+    assert by_id["MC-FIR-Alumi"].name_ko == "기본 불꽃 에너지"
+    assert by_id["MC-WAT-Alumi"].name_ko == "기본 물 에너지"
+    assert by_id["MC-LIG-Alumi"].name_ko == "기본 번개 에너지"
+    assert by_id["MC-FIG-Alumi"].name_ko == "기본 격투 에너지"
+    assert by_id["MC-PSY-Alumi"].name_ko is None
+    assert by_id["MC-DAR-Alumi"].name_ko is None
+    assert by_id["MC-MET-Alumi"].name_ko is None
     energy = [card for card in dataset.cards if card.category and card.category.value == "energy"]
     assert len(energy) == 16
     assert all(card.collection_no is None for card in energy)
@@ -48,10 +86,10 @@ def test_committed_dataset_loads() -> None:
         card for card in dataset.cards if card.category and card.category.value == "트레이너스"
     ]
     assert len(pokemon) == 743
-    assert len(trainers) == 29
+    assert len(trainers) == 5
     assert all(card.name_ko for card in pokemon + trainers)
     unclassified = [card for card in dataset.cards if card.category is None]
-    assert len(unclassified) == 104
+    assert len(unclassified) == 128
     assert all(card.name_ko is None for card in unclassified)
     assert by_id["MC-562"].category is not None and by_id["MC-562"].category.value == "포켓몬"
     assert by_id["MC-639"].category is None and by_id["MC-639"].name_ko is None

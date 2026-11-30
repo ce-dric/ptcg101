@@ -266,7 +266,7 @@ class NumberedObservationTests(unittest.TestCase):
         self.assertIsNone(updated[0]["category"])
         self.assertIsNone(updated[0]["image_source"])
 
-    def test_basic_energy_uses_face_mark_and_skips_alumi(self) -> None:
+    def test_basic_energy_uses_face_mark_and_close_alumi_art(self) -> None:
         blank = {
             "collection_no": None,
             "name_ko": None,
@@ -286,9 +286,13 @@ class NumberedObservationTests(unittest.TestCase):
         self.assertIsNone(updated[0]["collection_no"])
         self.assertIsNone(updated[0]["image_url"])
         self.assertIn("BS2026001767", updated[0]["image_source"])
-        self.assertIsNone(updated[1]["name_ko"])
+        self.assertEqual(updated[1]["name_ko"], "기본 풀 에너지")
         self.assertEqual(updated[1]["category"], "energy")
-        self.assertIsNone(updated[1]["image_source"])
+        self.assertIn("BS2026001767", updated[1]["image_source"])
+        far = {"card_id": "MC-PSY-Alumi", **blank}
+        skipped = matcher.apply_basic_energies([far])
+        self.assertIsNone(skipped[0]["name_ko"])
+        self.assertIsNone(skipped[0]["image_source"])
 
     def test_featured_names_wait_until_every_main_card_is_named(self) -> None:
         cards = {
@@ -331,7 +335,8 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(by_id["MC-562"]["category"], "포켓몬")
         self.assertEqual(by_id["MC-PSY"]["category"], "energy")
         self.assertEqual(by_id["MC-GRA-Alumi"]["category"], "energy")
-        self.assertIsNone(by_id["MC-GRA-Alumi"]["name_ko"])
+        self.assertEqual(by_id["MC-GRA-Alumi"]["name_ko"], "기본 풀 에너지")
+        self.assertIsNone(by_id["MC-PSY-Alumi"]["name_ko"])
         for number in range(736, 743):
             special = by_id[f"MC-{number}"]
             self.assertIsNone(special["name_ko"], special["card_id"])
