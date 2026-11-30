@@ -55,3 +55,5 @@ python3 -m venv .venv
 .venv/bin/ruff check src tests scripts
 .venv/bin/python scripts/validate_dataset.py
 ```
+
+PR과 `main` 푸시의 검사는 `.github/workflows/ci.yml`이다. 비공개 저장소의 배포 가능 여부는 [docs/deploy.md](docs/deploy.md)에 있다. 도메인은 정하지 않았다.

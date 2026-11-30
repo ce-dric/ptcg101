@@ -9,9 +9,11 @@ import "./index.css";
 const root = document.getElementById("root");
 if (!root) throw new Error("root가 없습니다.");
 
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
 createRoot(root).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={base || undefined}>
       <App />
     </BrowserRouter>
   </StrictMode>,
