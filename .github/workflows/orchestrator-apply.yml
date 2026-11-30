@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - main
-      - cursor/orch-roadmap-fba7
+      - "cursor/orch-*"
     paths:
       - ".github/orchestrator/**"
       - ".github/workflows/orchestrator-apply.yml"
