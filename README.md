@@ -33,6 +33,8 @@ No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 �
 
 한국판 이미지가 없는 카드는 `python scripts/missing_images.py`로 [docs/missing-images.md](docs/missing-images.md)에 정리한다. 일본판 이미지 주소는 적지 않고, 일본판 이미지는 제보로 받지 않는다. 카드 사진과 오류는 `.github/ISSUE_TEMPLATE/`의 제보 템플릿으로 받는다.
 
+덱 운영 초안 10개는 [data/guides/README.md](data/guides/README.md)에 있다. 일본 공식 문장을 옮기지 않았고, 한국판 카드명이 없으면 미매핑으로 적는다.
+
 ## 스크립트
 
 - `scripts/collect_jp_decks.py`
