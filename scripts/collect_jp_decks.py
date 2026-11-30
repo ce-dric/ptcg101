@@ -36,6 +36,8 @@ FORBIDDEN_TEXT = (
     MOCK_DECK_CODE,
 )
 
+_KANA = re.compile(r"[\u3040-\u30ff]")
+_HANGUL = re.compile(r"[\uac00-\ud7a3]")
 _NUMBERED = re.compile(r"^MC_(\d+)_([A-Za-z0-9]+)$")
 _ENERGY = re.compile(r"^MC_([A-Z]+)_([A-Za-z0-9]+)$")
 _CARD_NUMBERED = re.compile(r"^MC-(\d{3})(?:-([A-Za-z0-9]+))?$")
@@ -187,12 +189,35 @@ def transform_feed(raw: list[dict]) -> tuple[list[dict], list[dict], list[dict],
     return decks, cards, deck_cards, meta
 
 
+def _validate_korean_fields(card: dict) -> None:
+    """한국어 이름은 확인된 카드만 둔다. pending 이미지는 주소를 저장하지 않는다."""
+    name = card["name_ko"]
+    image = card["image_url"]
+    source = card["image_source"]
+    if name is not None and (_KANA.search(name) or not _HANGUL.search(name)):
+        raise ValueError(f"{card['card_id']} name_ko는 한국어 카드명이어야 한다.")
+    if image is not None:
+        raise ValueError(
+            f"{card['card_id']} 이용 허락이 pending이면 이미지 주소를 넣지 않는다. "
+            "화면은 준비 중이다."
+        )
+    if name is None:
+        if source is not None:
+            raise ValueError(f"{card['card_id']} 한국어 이름이 없으면 이미지 출처도 비운다.")
+        return
+    if not source or not str(source).startswith("https://pokemoncard.co.kr/cards/detail/"):
+        raise ValueError(f"{card['card_id']} image_source는 한국 카드 상세 주소여야 한다.")
+    if "pokemon-card.com" in str(source).lower():
+        raise ValueError(f"{card['card_id']} 일본 카드 이미지 주소를 넣으면 안 된다.")
+
+
 def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict]) -> None:
     """화면으로 새면 안 되는 값과 장수 조건을 검사한다."""
     card_ids = [card["card_id"] for card in cards]
     if len(card_ids) != len(set(card_ids)):
         raise ValueError("card_id가 중복이다.")
     known = set(card_ids)
+    cards_by_id = {card["card_id"]: card for card in cards}
     deck_nos = [deck["deck_no"] for deck in decks]
     if deck_nos != [f"{number:03d}" for number in range(1, 101)]:
         raise ValueError("decks.json 덱 번호가 001~100 순서가 아니다.")
@@ -203,11 +228,6 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
     for deck in decks:
         if deck["series"] != SERIES:
             raise ValueError(f"{deck['deck_no']} series가 MC가 아니다.")
-        if deck["featured_pokemon"] != []:
-            raise ValueError(
-                f"{deck['deck_no']} featured_pokemon은 한국어 이름이 확정되기 전에는 "
-                "빈 배열이어야 한다."
-            )
         if deck["kr_deck_code"] is not None:
             raise ValueError(f"{deck['deck_no']} 덱 코드는 아직 검증 전이라 비워야 한다.")
         if deck["verification_status"] != "pending":
@@ -222,14 +242,25 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
                 raise ValueError(f"{deck['deck_no']}에 없는 카드 {row['card_id']}")
             if row["quantity"] <= 0:
                 raise ValueError(f"{deck['deck_no']} {row['card_id']} 장수가 잘못되었다.")
+        featured = deck["featured_pokemon"]
+        if not isinstance(featured, list):
+            raise ValueError(f"{deck['deck_no']} featured_pokemon은 배열이어야 한다.")
+        deck_ids = {row["card_id"] for row in rows}
+        korean_names = {
+            cards_by_id[card_id]["name_ko"]
+            for card_id in deck_ids
+            if cards_by_id[card_id]["name_ko"]
+        }
+        for name in featured:
+            if name not in korean_names:
+                raise ValueError(
+                    f"{deck['deck_no']} featured_pokemon은 그 덱의 한국어 카드명만 담는다: {name}"
+                )
 
     for card in cards:
-        if card["name_ko"] is not None:
-            raise ValueError(f"{card['card_id']} name_ko는 한국 카드 DB 매핑 전이라 비워야 한다.")
+        _validate_korean_fields(card)
         if not card["name_ja"]:
             raise ValueError(f"{card['card_id']} name_ja가 없다.")
-        if card["image_url"] is not None or card["image_source"] is not None:
-            raise ValueError(f"{card['card_id']} 일본 카드 이미지 주소를 넣으면 안 된다.")
         if card["image_permission"] != "pending":
             raise ValueError(f"{card['card_id']} image_permission은 pending이어야 한다.")
         if card["collection_no"] != collection_no_for(card["card_id"]):
