@@ -10,3 +10,4 @@ React, TypeScript, Vite, Tailwind 앱은 이슈 #8에서 만든다.
 - 일본 공식 링크는 출처 연결만 한다. 일본판 카드 이미지를 보여 주지 않는다.
 - `name_ja`를 화면에 쓰지 않는다. 카드 데이터는 `ptcg101.public.to_public_dataset` 결과만 렌더한다.
 - 데이터가 없어도 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
+- 화면이 읽을 파일은 `web/data/decks.json`과 `web/data/decks.csv`다. `python scripts/validate_dataset.py`가 만든다. 일본어 카드명은 없다.
