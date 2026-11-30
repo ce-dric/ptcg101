@@ -1,0 +1,5 @@
+# 수집 원본은 커밋하지 않는다. 카드 이미지 파일, HTML, 공식 JSON 원문.
+data/jp/cache/
+*.html
+__pycache__/
+*.pyc

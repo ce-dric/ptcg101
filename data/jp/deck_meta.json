@@ -1,0 +1,1076 @@
+{
+  "jp_feed_url": "https://assets.pokemon-card.com/cdn/mcms/www/exmc/decks/list.json",
+  "collection_denominator": 742,
+  "decks": [
+    {
+      "deck_no": "001",
+      "main_card_ids": [
+        "MC-085-Alumi",
+        "MC-126-Alumi"
+      ],
+      "deck_type_ids": [
+        "fire"
+      ]
+    },
+    {
+      "deck_no": "002",
+      "main_card_ids": [
+        "MC-204",
+        "MC-499"
+      ],
+      "deck_type_ids": [
+        "water",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "003",
+      "main_card_ids": [
+        "MC-437",
+        "MC-440"
+      ],
+      "deck_type_ids": [
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "004",
+      "main_card_ids": [
+        "MC-146-Alumi",
+        "MC-492-Alumi"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "005",
+      "main_card_ids": [
+        "MC-068",
+        "MC-560"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "006",
+      "main_card_ids": [
+        "MC-018-Alumi",
+        "MC-519-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "007",
+      "main_card_ids": [
+        "MC-151",
+        "MC-222"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "008",
+      "main_card_ids": [
+        "MC-094",
+        "MC-205"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "009",
+      "main_card_ids": [
+        "MC-602-Alumi",
+        "MC-185-Alumi"
+      ],
+      "deck_type_ids": [
+        "colorless",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "010",
+      "main_card_ids": [
+        "MC-204",
+        "MC-588"
+      ],
+      "deck_type_ids": [
+        "water",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "011",
+      "main_card_ids": [
+        "MC-003",
+        "MC-577"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "012",
+      "main_card_ids": [
+        "MC-470-Alumi",
+        "MC-484-Alumi"
+      ],
+      "deck_type_ids": [
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "013",
+      "main_card_ids": [
+        "MC-380",
+        "MC-492"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "014",
+      "main_card_ids": [
+        "MC-374-Alumi",
+        "MC-526-Alumi"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "015",
+      "main_card_ids": [
+        "MC-169-Alumi",
+        "MC-440-Alumi"
+      ],
+      "deck_type_ids": [
+        "water",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "016",
+      "main_card_ids": [
+        "MC-220",
+        "MC-192"
+      ],
+      "deck_type_ids": [
+        "water"
+      ]
+    },
+    {
+      "deck_no": "017",
+      "main_card_ids": [
+        "MC-220",
+        "MC-475"
+      ],
+      "deck_type_ids": [
+        "water",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "018",
+      "main_card_ids": [
+        "MC-208",
+        "MC-514"
+      ],
+      "deck_type_ids": [
+        "water",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "019",
+      "main_card_ids": [
+        "MC-353",
+        "MC-562"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "020",
+      "main_card_ids": [
+        "MC-298",
+        "MC-068"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "021",
+      "main_card_ids": [
+        "MC-548",
+        "MC-290"
+      ],
+      "deck_type_ids": [
+        "dragon",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "022",
+      "main_card_ids": [
+        "MC-082",
+        "MC-224"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "023",
+      "main_card_ids": [
+        "MC-205-Alumi",
+        "MC-312-Alumi"
+      ],
+      "deck_type_ids": [
+        "water",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "024",
+      "main_card_ids": [
+        "MC-284",
+        "MC-259"
+      ],
+      "deck_type_ids": [
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "025",
+      "main_card_ids": [
+        "MC-227-Alumi",
+        "MC-764-K254"
+      ],
+      "deck_type_ids": [
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "026",
+      "main_card_ids": [
+        "MC-437-Alumi",
+        "MC-499-Alumi"
+      ],
+      "deck_type_ids": [
+        "darkness",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "027",
+      "main_card_ids": [
+        "MC-259",
+        "MC-227"
+      ],
+      "deck_type_ids": [
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "028",
+      "main_card_ids": [
+        "MC-284",
+        "MC-527"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "029",
+      "main_card_ids": [
+        "MC-370",
+        "MC-475"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "030",
+      "main_card_ids": [
+        "MC-351-Alumi",
+        "MC-514-Alumi"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "031",
+      "main_card_ids": [
+        "MC-042-Alumi",
+        "MC-575-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "032",
+      "main_card_ids": [
+        "MC-274-Alumi",
+        "MC-765-K254"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "033",
+      "main_card_ids": [
+        "MC-113",
+        "MC-146"
+      ],
+      "deck_type_ids": [
+        "fire"
+      ]
+    },
+    {
+      "deck_no": "034",
+      "main_card_ids": [
+        "MC-348",
+        "MC-484"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "035",
+      "main_card_ids": [
+        "MC-287",
+        "MC-297"
+      ],
+      "deck_type_ids": [
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "036",
+      "main_card_ids": [
+        "MC-129",
+        "MC-499"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "037",
+      "main_card_ids": [
+        "MC-255",
+        "MC-052"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "038",
+      "main_card_ids": [
+        "MC-425",
+        "MC-068"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "039",
+      "main_card_ids": [
+        "MC-147-Alumi",
+        "MC-551-Alumi"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "dragon"
+      ]
+    },
+    {
+      "deck_no": "040",
+      "main_card_ids": [
+        "MC-162",
+        "MC-456"
+      ],
+      "deck_type_ids": [
+        "water",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "041",
+      "main_card_ids": [
+        "MC-577"
+      ],
+      "deck_type_ids": [
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "042",
+      "main_card_ids": [
+        "MC-297",
+        "MC-512"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "043",
+      "main_card_ids": [
+        "MC-154",
+        "MC-205"
+      ],
+      "deck_type_ids": [
+        "water"
+      ]
+    },
+    {
+      "deck_no": "044",
+      "main_card_ids": [
+        "MC-126",
+        "MC-259"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "045",
+      "main_card_ids": [
+        "MC-096-Alumi",
+        "MC-758-YWG135N"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "046",
+      "main_card_ids": [
+        "MC-387",
+        "MC-380"
+      ],
+      "deck_type_ids": [
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "047",
+      "main_card_ids": [
+        "MC-082",
+        "MC-630"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "048",
+      "main_card_ids": [
+        "MC-425-Alumi",
+        "MC-456-Alumi"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "049",
+      "main_card_ids": [
+        "MC-312",
+        "MC-562"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "050",
+      "main_card_ids": [
+        "MC-537-Alumi",
+        "MC-071-Alumi"
+      ],
+      "deck_type_ids": [
+        "dragon",
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "051",
+      "main_card_ids": [
+        "MC-077-Alumi",
+        "MC-297-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "052",
+      "main_card_ids": [
+        "MC-512-Alumi",
+        "MC-519-Alumi"
+      ],
+      "deck_type_ids": [
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "053",
+      "main_card_ids": [
+        "MC-353",
+        "MC-551"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "dragon"
+      ]
+    },
+    {
+      "deck_no": "054",
+      "main_card_ids": [
+        "MC-227",
+        "MC-445"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "055",
+      "main_card_ids": [
+        "MC-151",
+        "MC-456"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "056",
+      "main_card_ids": [
+        "MC-169",
+        "MC-203"
+      ],
+      "deck_type_ids": [
+        "water"
+      ]
+    },
+    {
+      "deck_no": "057",
+      "main_card_ids": [
+        "MC-429-Alumi",
+        "MC-588-Alumi"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "058",
+      "main_card_ids": [
+        "MC-077-Alumi",
+        "MC-129-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "fire"
+      ]
+    },
+    {
+      "deck_no": "059",
+      "main_card_ids": [
+        "MC-351",
+        "MC-445"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "060",
+      "main_card_ids": [
+        "MC-036",
+        "MC-071"
+      ],
+      "deck_type_ids": [
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "061",
+      "main_card_ids": [
+        "MC-364",
+        "MC-588"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "062",
+      "main_card_ids": [
+        "MC-428",
+        "MC-394"
+      ],
+      "deck_type_ids": [
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "063",
+      "main_card_ids": [
+        "MC-237-Alumi",
+        "MC-394-Alumi"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "064",
+      "main_card_ids": [
+        "MC-759-K254",
+        "MC-605-Alumi"
+      ],
+      "deck_type_ids": [
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "065",
+      "main_card_ids": [
+        "MC-192-Alumi",
+        "MC-540-Alumi"
+      ],
+      "deck_type_ids": [
+        "water",
+        "dragon"
+      ]
+    },
+    {
+      "deck_no": "066",
+      "main_card_ids": [
+        "MC-378",
+        "MC-527"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "067",
+      "main_card_ids": [
+        "MC-299-Alumi",
+        "MC-566-Alumi"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "068",
+      "main_card_ids": [
+        "MC-533",
+        "MC-514"
+      ],
+      "deck_type_ids": [
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "069",
+      "main_card_ids": [
+        "MC-082",
+        "MC-491"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "070",
+      "main_card_ids": [
+        "MC-499",
+        "MC-514"
+      ],
+      "deck_type_ids": [
+        "metal"
+      ]
+    },
+    {
+      "deck_no": "071",
+      "main_card_ids": [
+        "MC-064",
+        "MC-079"
+      ],
+      "deck_type_ids": [
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "072",
+      "main_card_ids": [
+        "MC-446",
+        "MC-227"
+      ],
+      "deck_type_ids": [
+        "darkness",
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "073",
+      "main_card_ids": [
+        "MC-132",
+        "MC-208"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "074",
+      "main_card_ids": [
+        "MC-374",
+        "MC-475"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "075",
+      "main_card_ids": [
+        "MC-192",
+        "MC-246"
+      ],
+      "deck_type_ids": [
+        "water",
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "076",
+      "main_card_ids": [
+        "MC-478",
+        "MC-488"
+      ],
+      "deck_type_ids": [
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "077",
+      "main_card_ids": [
+        "MC-394",
+        "MC-625"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "078",
+      "main_card_ids": [
+        "MC-282",
+        "MC-553"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "dragon"
+      ]
+    },
+    {
+      "deck_no": "079",
+      "main_card_ids": [
+        "MC-222",
+        "MC-588"
+      ],
+      "deck_type_ids": [
+        "water",
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "080",
+      "main_card_ids": [
+        "MC-757-YWG135N",
+        "MC-146-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "fire"
+      ]
+    },
+    {
+      "deck_no": "081",
+      "main_card_ids": [
+        "MC-486",
+        "MC-553"
+      ],
+      "deck_type_ids": [
+        "darkness",
+        "dragon"
+      ]
+    },
+    {
+      "deck_no": "082",
+      "main_card_ids": [
+        "MC-085",
+        "MC-227"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "083",
+      "main_card_ids": [
+        "MC-003"
+      ],
+      "deck_type_ids": [
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "084",
+      "main_card_ids": [
+        "MC-203-Alumi",
+        "MC-204-Alumi"
+      ],
+      "deck_type_ids": [
+        "water"
+      ]
+    },
+    {
+      "deck_no": "085",
+      "main_card_ids": [
+        "MC-044",
+        "MC-237"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "lightning"
+      ]
+    },
+    {
+      "deck_no": "086",
+      "main_card_ids": [
+        "MC-284-Alumi",
+        "MC-287-Alumi"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "087",
+      "main_card_ids": [
+        "MC-425",
+        "MC-380"
+      ],
+      "deck_type_ids": [
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "088",
+      "main_card_ids": [
+        "MC-583",
+        "MC-605"
+      ],
+      "deck_type_ids": [
+        "colorless"
+      ]
+    },
+    {
+      "deck_no": "089",
+      "main_card_ids": [
+        "MC-274",
+        "MC-297"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "090",
+      "main_card_ids": [
+        "MC-113-Alumi",
+        "MC-312-Alumi"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "psychic"
+      ]
+    },
+    {
+      "deck_no": "091",
+      "main_card_ids": [
+        "MC-284",
+        "MC-208"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "092",
+      "main_card_ids": [
+        "MC-022-Alumi",
+        "MC-216-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "093",
+      "main_card_ids": [
+        "MC-139",
+        "MC-489"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "094",
+      "main_card_ids": [
+        "MC-018",
+        "MC-044"
+      ],
+      "deck_type_ids": [
+        "grass"
+      ]
+    },
+    {
+      "deck_no": "095",
+      "main_card_ids": [
+        "MC-052-Alumi",
+        "MC-475-Alumi"
+      ],
+      "deck_type_ids": [
+        "grass",
+        "darkness"
+      ]
+    },
+    {
+      "deck_no": "096",
+      "main_card_ids": [
+        "MC-149",
+        "MC-192"
+      ],
+      "deck_type_ids": [
+        "fire",
+        "water"
+      ]
+    },
+    {
+      "deck_no": "097",
+      "main_card_ids": [
+        "MC-284",
+        "MC-425"
+      ],
+      "deck_type_ids": [
+        "lightning",
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "098",
+      "main_card_ids": [
+        "MC-361",
+        "MC-429"
+      ],
+      "deck_type_ids": [
+        "psychic",
+        "fighting"
+      ]
+    },
+    {
+      "deck_no": "099",
+      "main_card_ids": [
+        "MC-425",
+        "MC-126"
+      ],
+      "deck_type_ids": [
+        "fighting",
+        "fire"
+      ]
+    },
+    {
+      "deck_no": "100",
+      "main_card_ids": [
+        "MC-233-Alumi"
+      ],
+      "deck_type_ids": [
+        "lightning"
+      ]
+    }
+  ]
+}
