@@ -21,8 +21,9 @@ def test_qa_checklist_matches_the_dataset() -> None:
     assert str(named) in text
     assert str(missing) in text
     assert "docs/qa.md" in (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "저장소를 공개로 바꾸지 않았고" in text
-    assert "배포 도메인은 정하지 않았다" in text
+    assert "저장소는 공개되어 있고" in text
+    assert "https://ce-dric.github.io/ptcg101/" in text
+    assert "사용자 도메인은 붙이지 않았다" in text
     assert "i5gN-4zgN-7UdU-lpVO" not in text
     assert "22/19/19" not in text
     assert KANA.search(text) is None

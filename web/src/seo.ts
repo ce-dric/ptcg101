@@ -1,7 +1,15 @@
 const KANA = /[\u3040-\u30ff\uff66-\uff9d]/;
 const CJK = /[\u4e00-\u9fff]/;
 const HANGUL = /[가-힣]/;
-const TEXT_OG = "/og/text.png";
+export const PAGES_ORIGIN = "https://ce-dric.github.io";
+export const SITE_BASE = "/ptcg101";
+
+export function sitePath(path: string): string {
+  const suffix = path.startsWith("/") ? path : `/${path}`;
+  return suffix === "/" ? `${SITE_BASE}/` : `${SITE_BASE}${suffix}`;
+}
+
+export const SHARE_IMAGE_URL = `${PAGES_ORIGIN}${sitePath("/og/text.png")}`;
 const TEXT_ALT = "한국판 카드 이미지는 준비 중입니다";
 const KOREAN_IMAGE_HOSTS = ["pokemoncard.co.kr", "pokemonkorea.co.kr"];
 const JAPANESE_IMAGE_HOSTS = ["pokemon-card.com", "pokecahack.com"];
@@ -68,7 +76,7 @@ function matchesHost(host: string, domains: string[]): boolean {
 }
 
 export function shareImage(deck: SeoDeck): { url: string; alt: string } {
-  const fallback = { url: TEXT_OG, alt: TEXT_ALT };
+  const fallback = { url: SHARE_IMAGE_URL, alt: TEXT_ALT };
   if (!deck.image_url || deck.image_status === "준비 중") return fallback;
   const host = hostOf(deck.image_url);
   if (!host || matchesHost(host, JAPANESE_IMAGE_HOSTS)) return fallback;
@@ -82,7 +90,7 @@ export function homeMeta(): PageMeta {
   return {
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    image: TEXT_OG,
+    image: SHARE_IMAGE_URL,
     imageAlt: TEXT_ALT,
     jsonLd: {
       "@context": "https://schema.org",
@@ -129,7 +137,7 @@ export function missingDeckMeta(): PageMeta {
   return {
     title: "없는 덱 | 스타트덱100",
     description: "요청한 덱 번호는 이 사이트에 없습니다.",
-    image: TEXT_OG,
+    image: SHARE_IMAGE_URL,
     imageAlt: TEXT_ALT,
     robots: "noindex",
     jsonLd: {
@@ -195,7 +203,7 @@ export function sitemapXml(deckNos: string[], origin: string | null): string {
     lines.push("  <!-- 배포 도메인이 정해지지 않아 주소는 비워 둡니다. -->");
   } else {
     for (const path of ["/", ...deckNos.map((deckNo) => `/deck/${deckNo}`)]) {
-      lines.push(`  <url><loc>${base}${path}</loc></url>`);
+      lines.push(`  <url><loc>${base}${sitePath(path)}</loc></url>`);
     }
   }
   lines.push("</urlset>");
@@ -205,7 +213,7 @@ export function sitemapXml(deckNos: string[], origin: string | null): string {
 export function robotsTxt(origin: string | null): string {
   const base = normalizeOrigin(origin);
   const lines = ["User-agent: *", "Allow: /", ""];
-  if (base) lines.push(`Sitemap: ${base}/sitemap.xml`, "");
+  if (base) lines.push(`Sitemap: ${base}${sitePath("/sitemap.xml")}`, "");
   else lines.push("# 배포 도메인이 정해지면 Sitemap 절대 주소를 넣습니다.", "");
   return `${lines.join("\n")}`;
 }

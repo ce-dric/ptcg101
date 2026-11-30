@@ -7,6 +7,7 @@ import {
   homeMeta,
   missingDeckMeta,
   robotsTxt,
+  SHARE_IMAGE_URL,
   shareImage,
   sitemapXml,
   type SeoDeck,
@@ -28,7 +29,7 @@ describe("공유 문구", () => {
     const meta = homeMeta();
     expect(meta.title).toBe("스타트덱100 | 포켓몬 카드 게임의 시작");
     expect(meta.description).toContain("나의 첫 번째 덱을 찾아보세요");
-    expect(meta.image).toBe("/og/text.png");
+    expect(meta.image).toBe("https://ce-dric.github.io/ptcg101/og/text.png");
     expect(headTags(meta)).not.toContain("canonical");
     expect(JSON.stringify(meta.jsonLd)).not.toContain("url");
   });
@@ -43,7 +44,7 @@ describe("공유 문구", () => {
     expect(meta.title).toContain("스타트덱100 019");
     expect(meta.title).toContain("해피너스 ex 덱");
     expect(meta.description).toContain("우렁찬꼬리 ex");
-    expect(meta.image).toBe("/og/text.png");
+    expect(meta.image).toBe("https://ce-dric.github.io/ptcg101/og/text.png");
     const html = headTags(meta);
     expect(html).not.toContain("canonical");
     expect(html).not.toContain("pokemon-card.com");
@@ -78,14 +79,14 @@ describe("공유 문구", () => {
         image_url: "https://www.pokemon-card.com/assets/card.png",
         image_status: null,
       }).url,
-    ).toBe("/og/text.png");
+    ).toBe(SHARE_IMAGE_URL);
     expect(
       shareImage({
         ...base,
         image_url: "https://example.com/card.png",
         image_status: null,
       }).url,
-    ).toBe("/og/text.png");
+    ).toBe(SHARE_IMAGE_URL);
     expect(
       shareImage({
         ...base,
@@ -110,11 +111,12 @@ describe("도메인 없는 사이트맵", () => {
     expect(xml).not.toContain("https://");
     expect(robotsTxt(null)).not.toContain("Sitemap:");
     expect(robotsTxt("https://cards.example")).toContain(
-      "Sitemap: https://cards.example/sitemap.xml",
+      "Sitemap: https://cards.example/ptcg101/sitemap.xml",
     );
     const filled = sitemapXml(["019"], "https://cards.example/");
-    expect(filled).toContain("https://cards.example/");
-    expect(filled).toContain("https://cards.example/deck/019");
+    expect(filled).toContain("https://cards.example/ptcg101/");
+    expect(filled).toContain("https://cards.example/ptcg101/deck/019");
+    expect(filled).not.toContain("https://cards.example/deck/019");
     expect(sitemapXml(["019"], "http://cards.example")).not.toContain("<loc>");
   });
 
@@ -126,7 +128,10 @@ describe("도메인 없는 사이트맵", () => {
     expect(sitemap).toBe(sitemapXml([], null));
     expect(html).toContain(homeMeta().title);
     expect(html).not.toContain("canonical");
-    expect(html).toContain("/og/text.png");
+    expect(html).toContain(SHARE_IMAGE_URL);
+    expect(html).toContain('href="%BASE_URL%favicon.svg"');
+    const favicon = readFileSync(new URL("../public/favicon.svg", import.meta.url), "utf8");
+    expect(favicon).toContain("<svg");
     const png = readFileSync(new URL("../public/og/text.png", import.meta.url));
     expect(png.subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
   });

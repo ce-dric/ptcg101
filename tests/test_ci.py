@@ -18,10 +18,25 @@ def test_workflow_runs_tests_validation_and_web_build() -> None:
     assert "pokemoncard.co.kr" not in text
 
 
-def test_deploy_doc_records_private_repo_limits() -> None:
+def test_pages_workflow_builds_project_site() -> None:
+    text = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+    assert "branches: [main]" in text
+    assert "workflow_dispatch" in text
+    assert "VITE_BASE: /ptcg101/" in text
+    assert "actions/upload-pages-artifact@v3" in text
+    assert "actions/deploy-pages@v4" in text
+    assert "pages: write" in text
+    assert "id-token: write" in text
+    assert "generate_deck_codes" not in text
+    assert "save_dec_recipe" not in text
+
+
+def test_deploy_doc_records_pages_site() -> None:
     text = DOC.read_text(encoding="utf-8")
-    assert "private" in text
-    assert "GitHub Free" in text
+    assert "https://ce-dric.github.io/ptcg101/" in text
+    assert "gh-pages" in text
+    assert "사용자 도메인은 붙이지 않는다" in text
+    assert "build_type" in text
+    assert "workflow" in text
     assert "Cloudflare Pages" in text
-    assert "도메인은 정하지 않았다" in text
-    assert "공개로 바꾸지 않았고" in text
+    assert "pages.yml" in text
