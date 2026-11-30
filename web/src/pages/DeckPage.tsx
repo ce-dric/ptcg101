@@ -39,7 +39,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
       <Link to="/" className="inline-flex min-h-11 items-center text-sm text-stamp">
         목록으로
       </Link>
-      <p className="mt-4 text-sm text-ink/60">{deck.series}</p>
+      <p className="mt-4 text-sm text-ink/70">{deck.series}</p>
       <h1 className="break-words text-3xl font-bold">DECK No.{deck.deck_no}</h1>
       <p className="mt-2 text-sm">{deck.verification_label}</p>
       <h2 className="mt-5 text-sm font-bold">대표 포켓몬</h2>
@@ -51,7 +51,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
       <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
         {countEntries(deck.category_counts).map((item) => (
           <li key={item.label} className="min-w-0 rounded-md border border-line bg-card px-3 py-2">
-            <span className="block text-xs text-ink/60">{item.label}</span>
+            <span className="block text-xs text-ink/70">{item.label}</span>
             <span className="font-bold">{item.count}장</span>
           </li>
         ))}

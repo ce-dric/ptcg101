@@ -16,6 +16,7 @@ React, TypeScript, Vite, Tailwind 목록 앱이다.
 - 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
 - 공유 미리보기의 글자 이미지는 `public/og/text.png`다. 카드 사진이 아니다. 한국판 카드 이미지가 없거나 일본판 주소면 이 글자 이미지를 쓴다.
 - `public/robots.txt`와 `public/sitemap.xml`은 배포 도메인이 없어서 절대 주소를 비워 둔다. canonical도 두지 않는다. 도메인이 정해지면 빌드에 `VITE_SITE_ORIGIN=https://호스트`를 준다.
+- 검색 라벨, 이미지 대체 텍스트, 복사 버튼 이름, 키보드 이동, 포커스, 글자 대비는 `docs/a11y.md`에 적는다.
 
 ```bash
 cd web

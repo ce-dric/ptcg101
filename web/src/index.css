@@ -16,6 +16,16 @@ body {
   font-family: var(--font-sans);
 }
 
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+::placeholder {
+  color: color-mix(in oklab, var(--color-ink) 70%, transparent);
+  opacity: 1;
+}
+
 #root {
   min-height: 100vh;
 }
