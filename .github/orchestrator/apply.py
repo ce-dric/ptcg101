@@ -334,6 +334,22 @@ def close_issues(client: Client, specs: list[dict], issues: dict[int, dict]) -> 
         time.sleep(0.2)
 
 
+def retitle_issues(client: Client, specs: list[dict], issues: dict[int, dict]) -> None:
+    for spec in specs:
+        number = spec["number"]
+        issue = issues.get(number)
+        if issue is None or issue.get("state") == "closed":
+            print(f"skip retitle #{number}")
+            continue
+        title = spec["title"]
+        if issue.get("title") == title:
+            print(f"skip retitle #{number}")
+            continue
+        client.request("PATCH", f"/repos/{client.repo}/issues/{number}", {"title": title})
+        print(f"retitled #{number}")
+        time.sleep(0.2)
+
+
 def add_labels(client: Client, number: int, labels: list[str]) -> None:
     if not labels:
         return
@@ -509,6 +525,7 @@ def main(argv: list[str]) -> int:
         apply_patches(client, manifest.get("body_patches", []), issues, keys)
         apply_comments(client, manifest.get("comments", []), keys)
         close_issues(client, manifest.get("close_issues", []), issues)
+        retitle_issues(client, manifest.get("retitles", []), issues)
         set_priority_labels(client, manifest.get("add_labels", []))
         health = manifest.get("health_check") or {}
         if health.get("enabled", True):
