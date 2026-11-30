@@ -112,6 +112,28 @@
     "enabled": true,
     "stale_in_progress_minutes": 60
   },
+  "retitles": [
+    {
+      "number": 33,
+      "title": "[33] 덱 목록의 타입 필터와 주요 카드"
+    },
+    {
+      "number": 34,
+      "title": "[34] 웹 접근성 최소 기준"
+    },
+    {
+      "number": 35,
+      "title": "[35] 데이터셋 공개 체크리스트 (저장소 공개 전환 없음)"
+    },
+    {
+      "number": 36,
+      "title": "[36] 모바일 상세 페이지 검증"
+    },
+    {
+      "number": 43,
+      "title": "[43] 덱 번호 1·01·001은 그 덱만 찾는다"
+    }
+  ],
   "close_issues": [
     {
       "number": 40,
@@ -241,6 +263,21 @@
       "number": 13,
       "marker": "<!-- orch:body-13-main -->",
       "prepend": "<!-- orch:body-13-main -->\n**지금 착수 가능.** PR #42도 main에 반영되었다. 현재 main에서 시작하세요. 도메인은 정하지 마세요.\n\n"
+    },
+    {
+      "number": 12,
+      "marker": "<!-- orch:body-12-open -->",
+      "prepend": "<!-- orch:body-12-open -->\n**지금 착수 가능.** #6, #9, #10, #11은 머지되었다. #9는 PR #45, #10은 PR #46, #11은 PR #42다.\n\n남은 MVP는 전체 한국 카드명(#5), 번호 검색 보정(#43), 데이터셋 공개 체크리스트(#35)다. 이미지 허락, 배포 도메인, 저장소 공개, 상표, No.101 실물, 덱 코드 수동 발급은 이슈로 만들지 마세요.\n\n"
+    },
+    {
+      "number": 34,
+      "marker": "<!-- orch:body-34-open -->",
+      "prepend": "<!-- orch:body-34-open -->\n**지금 착수 가능.** #8은 PR #39, #9는 PR #45로 머지되었다.\n\n`web/src/search.ts`는 #43만 수정한다. 목록 필터는 #33이다. 그 파일과 겹치면 먼저 열린 PR이 머지된 뒤 rebase하세요. 시각 디자인을 새로 만들지 마세요.\n\n"
+    },
+    {
+      "number": 36,
+      "marker": "<!-- orch:body-36-open -->",
+      "prepend": "<!-- orch:body-36-open -->\n**지금 착수 가능.** #9는 PR #45로 머지되었다. 320px에서 상세가 가로로 스크롤되지 않는지 테스트로 고정하세요.\n\n`web/src/search.ts`는 #43만 수정한다. 덱 코드 예시와 22/19/19는 넣지 마세요. 이미지가 없으면 준비 중입니다.\n\n"
     },
     {
       "number": 33,
