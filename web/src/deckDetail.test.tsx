@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import {
+  cardSource,
   cardTitle,
   displayCardImage,
   featuredLabel,
@@ -155,6 +156,10 @@ describe("덱 상세", () => {
     expect(markup).toContain("285/742");
     expect(markup).toContain("해피너스 ex ×1");
     expect(markup).toContain("562/742");
+    expect(markup).toContain("출처");
+    expect(markup).toContain("https://pokemoncard.co.kr/cards/detail/BS2026001285");
+    expect(markup).toContain("오류 제보");
+    expect(markup).not.toContain("type=\"file\"");
     expect(markup).toContain(`포켓몬`);
     expect(markup).toContain(`${item.category_counts.포켓몬}장`);
     expect(markup).toContain(`${item.category_counts.에너지}장`);
@@ -164,5 +169,38 @@ describe("덱 상세", () => {
     expect(markup).not.toContain("i5gN");
     expect(markup).not.toContain("<img");
     expect(markup).not.toMatch(/[\u3040-\u30ff]/);
+  });
+
+  it("카드 출처는 저장된 페이지만 연결하고 일본판 이미지는 주소도 남기지 않는다", () => {
+    expect(cardSource(null)).toEqual({ kind: "text", text: "출처 준비 중" });
+    expect(cardSource("https://pokemoncard.co.kr/cards/detail/BS2026001562")).toEqual({
+      kind: "link",
+      href: "https://pokemoncard.co.kr/cards/detail/BS2026001562",
+      label: "한국 공식 카드 정보",
+    });
+    const japanesePage = cardSource("https://www.pokemon-card.com/ex/mc/list/019");
+    expect(japanesePage).toEqual({
+      kind: "link",
+      href: "https://www.pokemon-card.com/ex/mc/list/019",
+      label: "일본 공식 페이지",
+    });
+    const japaneseImage = "https://www.pokemon-card.com/assets/images/card_images/large/MC/x.png";
+    expect(cardSource(japaneseImage)).toEqual({ kind: "text", text: "일본판 이미지는 쓰지 않습니다" });
+    const markup = html(
+      deck({
+        deck_no: "019",
+        cards: [
+          card({
+            card_id: "MC-1",
+            image_source: japaneseImage,
+            image_url: japaneseImage,
+            image_permission: "official",
+          }),
+        ],
+      }),
+    );
+    expect(markup).toContain("일본판 이미지는 쓰지 않습니다");
+    expect(markup).not.toContain("card_images");
+    expect(markup).not.toContain("<img");
   });
 });

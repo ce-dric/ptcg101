@@ -1,17 +1,18 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import {
+  cardSource,
   cardTitle,
   cardsByCategory,
   countEntries,
   deckLinks,
   displayCardImage,
   featuredLabel,
-  koreanCardPage,
   recordedQuantity,
   visibleDeckCode,
 } from "../deckDetail";
 import { findDeck } from "../decks";
+import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "../notice";
 import type { PublicDeck } from "../types";
 
 export function DeckDetail({ deck }: { deck: PublicDeck }) {
@@ -64,7 +65,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
             <ul className="mt-2 space-y-2">
               {group.cards.map((card) => {
                 const image = displayCardImage(card);
-                const page = koreanCardPage(card.image_source);
+                const source = cardSource(card.image_source);
                 return (
                   <li
                     key={card.card_id}
@@ -88,11 +89,16 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
                       <p className="mt-1 break-all text-sm text-ink/70">
                         {card.collection_no ? card.collection_no : "컬렉션 번호 준비 중"}
                       </p>
-                      {page ? (
-                        <a className="mt-1 inline-flex min-h-11 items-center text-sm text-stamp underline" href={page}>
-                          카드 정보
-                        </a>
-                      ) : null}
+                      {source.kind === "link" ? (
+                        <p className="mt-1 break-all text-sm">
+                          출처{" "}
+                          <a className="inline-flex min-h-11 items-center text-stamp underline" href={source.href}>
+                            {source.label}
+                          </a>
+                        </p>
+                      ) : (
+                        <p className="mt-1 text-sm text-ink/70">{source.text}</p>
+                      )}
                     </div>
                   </li>
                 );
@@ -124,6 +130,9 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
       )}
 
       <h2 className="mt-6 text-sm font-bold">공식 정보</h2>
+      <p className="mt-2 text-sm text-ink/70">
+        일본 공식 덱 정보는 구성과 장수의 출처입니다. 카드 이미지가 아닙니다.
+      </p>
       <ul className="mt-2 space-y-1 text-sm">
         {deckLinks(deck).map((link) => (
           <li key={link.href}>
@@ -133,6 +142,17 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
           </li>
         ))}
       </ul>
+      <p className="mt-4 break-words text-sm text-ink/70">
+        카드명, 장수, 덱 코드가 다르면{" "}
+        <a className="text-stamp underline" href={ERROR_REPORT_URL}>
+          오류 제보
+        </a>
+        로 알려 주세요. 한국판 실물 사진은{" "}
+        <a className="text-stamp underline" href={PHOTO_REPORT_URL}>
+          카드 사진 제보
+        </a>
+        에 적어 주세요. 이 화면에는 사진을 올리는 칸이 없고, 일본판 이미지는 받지 않습니다.
+      </p>
     </main>
   );
 }
