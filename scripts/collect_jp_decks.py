@@ -20,9 +20,7 @@ from pathlib import Path
 
 FEED_URL = "https://assets.pokemon-card.com/cdn/mcms/www/exmc/decks/list.json"
 DECK_PAGE = "https://www.pokemon-card.com/ex/mc/list/{deck_no}"
-USER_AGENT = (
-    "ptcg101-research/0.1 (unofficial fan project; +https://github.com/ce-dric/ptcg101)"
-)
+USER_AGENT = "ptcg101-research/0.1 (unofficial fan project; +https://github.com/ce-dric/ptcg101)"
 REQUEST_INTERVAL_SECONDS = 1.1
 
 # 카드면에서 읽은 컬렉션 번호의 분모. 001, 085(일반/Alumi), 562, 643(일반/Alumi),
@@ -41,9 +39,7 @@ FORBIDDEN_TEXT = (
 _NUMBERED = re.compile(r"^MC_(\d+)_([A-Za-z0-9]+)$")
 _ENERGY = re.compile(r"^MC_([A-Z]+)_([A-Za-z0-9]+)$")
 _CARD_NUMBERED = re.compile(r"^MC-(\d{3})(?:-([A-Za-z0-9]+))?$")
-_CARD_ENERGY = re.compile(
-    rf"^MC-({'|'.join(ENERGY_CODES)})(?:-([A-Za-z0-9]+))?$"
-)
+_CARD_ENERGY = re.compile(rf"^MC-({'|'.join(ENERGY_CODES)})(?:-([A-Za-z0-9]+))?$")
 
 
 def card_id_from_official(official_id: str) -> str:
@@ -138,8 +134,7 @@ def transform_feed(raw: list[dict]) -> tuple[list[dict], list[dict], list[dict],
                 cards_by_id[card_id] = card
             elif existing["name_ja"] != name_ja:
                 raise ValueError(
-                    f"{card_id} 일본어 이름이 서로 다르다: "
-                    f"{existing['name_ja']} / {name_ja}"
+                    f"{card_id} 일본어 이름이 서로 다르다: {existing['name_ja']} / {name_ja}"
                 )
             if card_id not in quantities:
                 order.append(card_id)
@@ -163,9 +158,7 @@ def transform_feed(raw: list[dict]) -> tuple[list[dict], list[dict], list[dict],
             }
         )
         deck_cards.append({"deck_no": deck_no, "cards": rows})
-        main_ids = [
-            card_id_from_official(card["id"]) for card in entry.get("mainCards") or []
-        ]
+        main_ids = [card_id_from_official(card["id"]) for card in entry.get("mainCards") or []]
         type_ids = [item["id"] for item in entry.get("deckType") or [] if item.get("id")]
         meta_decks.append(
             {
@@ -212,7 +205,8 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
             raise ValueError(f"{deck['deck_no']} series가 MC가 아니다.")
         if deck["featured_pokemon"] != []:
             raise ValueError(
-                f"{deck['deck_no']} featured_pokemon은 한국어 이름이 확정되기 전에는 빈 배열이어야 한다."
+                f"{deck['deck_no']} featured_pokemon은 한국어 이름이 확정되기 전에는 "
+                "빈 배열이어야 한다."
             )
         if deck["kr_deck_code"] is not None:
             raise ValueError(f"{deck['deck_no']} 덱 코드는 아직 검증 전이라 비워야 한다.")

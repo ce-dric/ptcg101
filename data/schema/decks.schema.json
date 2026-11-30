@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "decks.json",
+  "type": "array",
+  "items": {
+    "$defs": {
+      "VerificationStatus": {
+        "description": "데이터 검증 상태. 아직 확인하지 않은 값은 pending 이다.",
+        "enum": [
+          "pending",
+          "verified",
+          "mismatch",
+          "source_missing"
+        ],
+        "title": "VerificationStatus",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "deck_no": {
+        "description": "3자리 덱 번호. 예: 019",
+        "pattern": "^(00[1-9]|0[1-9][0-9]|100|101)$",
+        "title": "Deck No",
+        "type": "string"
+      },
+      "series": {
+        "maxLength": 8,
+        "minLength": 1,
+        "pattern": "^[A-Z0-9]+$",
+        "title": "Series",
+        "type": "string"
+      },
+      "featured_pokemon": {
+        "description": "대표 포켓몬 한국어 이름. 일본어 이름은 넣지 않는다.",
+        "items": {
+          "type": "string"
+        },
+        "title": "Featured Pokemon",
+        "type": "array"
+      },
+      "total_cards": {
+        "default": 60,
+        "maximum": 60,
+        "minimum": 60,
+        "title": "Total Cards",
+        "type": "integer"
+      },
+      "kr_deck_code": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "재조회까지 끝난 한국 공식 덱 코드. 검증 전에는 null.",
+        "title": "Kr Deck Code"
+      },
+      "jp_source": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "일본 공식 덱 페이지 링크. 카드 이미지로 쓰지 않는다.",
+        "title": "Jp Source"
+      },
+      "verification_status": {
+        "$ref": "#/$defs/VerificationStatus",
+        "default": "pending"
+      }
+    },
+    "required": [
+      "deck_no",
+      "series"
+    ],
+    "title": "Deck",
+    "type": "object"
+  }
+}

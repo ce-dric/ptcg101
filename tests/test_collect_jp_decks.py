@@ -56,9 +56,7 @@ class TransformTests(unittest.TestCase):
         self.assertEqual(collector.collection_no_for("MC-001"), "001/742")
         self.assertEqual(collector.card_id_from_official("MC_085_Alumi"), "MC-085-Alumi")
         self.assertEqual(collector.collection_no_for("MC-085-Alumi"), "085/742")
-        self.assertEqual(
-            collector.card_id_from_official("MC_750_YWG135N"), "MC-750-YWG135N"
-        )
+        self.assertEqual(collector.card_id_from_official("MC_750_YWG135N"), "MC-750-YWG135N")
         self.assertEqual(collector.collection_no_for("MC-750-YWG135N"), "750/742")
         self.assertEqual(collector.card_id_from_official("MC_765_K254"), "MC-765-K254")
         self.assertIsNone(collector.collection_no_for("MC-PSY"))
@@ -158,12 +156,8 @@ class CommittedDatasetTests(unittest.TestCase):
     def test_committed_files_match_rules(self) -> None:
         decks = json.loads((ROOT / "data" / "decks.json").read_text(encoding="utf-8"))
         cards = json.loads((ROOT / "data" / "cards.json").read_text(encoding="utf-8"))
-        deck_cards = json.loads(
-            (ROOT / "data" / "deck_cards.json").read_text(encoding="utf-8")
-        )
-        meta = json.loads(
-            (ROOT / "data" / "jp" / "deck_meta.json").read_text(encoding="utf-8")
-        )
+        deck_cards = json.loads((ROOT / "data" / "deck_cards.json").read_text(encoding="utf-8"))
+        meta = json.loads((ROOT / "data" / "jp" / "deck_meta.json").read_text(encoding="utf-8"))
         collector.validate_dataset(decks, cards, deck_cards)
         self.assertEqual(len(decks), 100)
         self.assertEqual(len(meta["decks"]), 100)

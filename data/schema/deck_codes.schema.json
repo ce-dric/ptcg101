@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "deck_codes.json",
+  "type": "array",
+  "items": {
+    "$defs": {
+      "VerificationStatus": {
+        "description": "데이터 검증 상태. 아직 확인하지 않은 값은 pending 이다.",
+        "enum": [
+          "pending",
+          "verified",
+          "mismatch",
+          "source_missing"
+        ],
+        "title": "VerificationStatus",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "deck_no": {
+        "description": "3자리 덱 번호. 예: 019",
+        "pattern": "^(00[1-9]|0[1-9][0-9]|100|101)$",
+        "title": "Deck No",
+        "type": "string"
+      },
+      "kr_deck_code": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Kr Deck Code"
+      },
+      "verification_status": {
+        "$ref": "#/$defs/VerificationStatus",
+        "default": "pending"
+      },
+      "verified_at": {
+        "anyOf": [
+          {
+            "format": "date-time",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Verified At"
+      }
+    },
+    "required": [
+      "deck_no"
+    ],
+    "title": "DeckCode",
+    "type": "object"
+  }
+}

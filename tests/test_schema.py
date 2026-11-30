@@ -1,0 +1,301 @@
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+
+import pytest
+from pydantic import ValidationError
+
+from ptcg101.dataset import load_dataset
+from ptcg101.models import Dataset
+from ptcg101.schema_export import schema_documents
+from tests.conftest import ROOT, card, dataset_payload, deck
+
+MOCKUP_DECK_CODE = "-".join(("i5gN", "4zgN", "7UdU", "lpVO"))
+JP_IMAGE = "https://www.pokemon-card.com/assets/images/card/example.png"
+
+
+def test_committed_dataset_loads() -> None:
+    dataset = load_dataset(ROOT / "data")
+    assert len(dataset.decks) == 100
+    assert dataset.deck_codes == []
+    assert all(deck.verification_status.value == "pending" for deck in dataset.decks)
+    assert all(deck.kr_deck_code is None for deck in dataset.decks)
+    assert all(deck.featured_pokemon == [] for deck in dataset.decks)
+    assert all(card.image_url is None for card in dataset.cards)
+    assert all(card.name_ko is None for card in dataset.cards)
+    assert any(
+        card.category is not None and card.category.value == "energy" for card in dataset.cards
+    )
+    assert any(card.category is None for card in dataset.cards)
+
+
+def test_schema_files_match_models() -> None:
+    for filename, document in schema_documents().items():
+        saved = json.loads((ROOT / "data" / "schema" / filename).read_text(encoding="utf-8"))
+        assert saved == document
+
+
+def test_cards_schema_marks_name_ja_as_internal() -> None:
+    text = json.dumps(schema_documents()["cards.schema.json"], ensure_ascii=False)
+    assert "화면에 표시하지 않는다" in text
+    assert "pending" in text
+
+
+def test_pending_partial_deck_is_valid() -> None:
+    dataset = Dataset.model_validate(dataset_payload())
+    assert dataset.decks[0].verification_status.value == "pending"
+    assert dataset.decks[0].kr_deck_code is None
+
+
+def test_deck_no_must_be_three_digit_string() -> None:
+    with pytest.raises(ValidationError):
+        Dataset.model_validate(dataset_payload(decks=[deck(deck_no="19")]))
+    with pytest.raises(ValidationError):
+        Dataset.model_validate(dataset_payload(decks=[deck(deck_no=19)]))
+
+
+def test_featured_pokemon_rejects_japanese_name() -> None:
+    with pytest.raises(ValidationError, match="일본어"):
+        Dataset.model_validate(dataset_payload(decks=[deck(featured_pokemon=["ハピナスex"])]))
+
+
+def test_name_ko_rejects_japanese_name() -> None:
+    with pytest.raises(ValidationError, match="일본어"):
+        Dataset.model_validate(dataset_payload(cards=[card(name_ko="ハピナスex")]))
+
+
+def test_unverified_status_string_is_rejected() -> None:
+    with pytest.raises(ValidationError):
+        Dataset.model_validate(dataset_payload(decks=[deck(verification_status="unverified")]))
+
+
+def test_japanese_image_url_is_rejected() -> None:
+    with pytest.raises(ValidationError, match="일본판"):
+        Dataset.model_validate(
+            dataset_payload(
+                cards=[
+                    card(
+                        image_url=JP_IMAGE,
+                        image_source="일본 공식",
+                        image_permission="official",
+                    )
+                ]
+            )
+        )
+
+
+def test_pending_permission_cannot_store_image_url() -> None:
+    with pytest.raises(ValidationError, match="준비 중"):
+        Dataset.model_validate(
+            dataset_payload(
+                cards=[
+                    card(
+                        image_url="https://pokemoncard.co.kr/cards/example.png",
+                        image_source="한국 공식 카드 DB",
+                        image_permission="pending",
+                    )
+                ]
+            )
+        )
+
+
+def test_allowed_korean_image_url() -> None:
+    dataset = Dataset.model_validate(
+        dataset_payload(
+            cards=[
+                card(
+                    image_url="https://pokemoncard.co.kr/cards/example.png",
+                    image_source="한국 공식 카드 DB 예시. 실제 카드가 아님.",
+                    image_permission="official",
+                )
+            ]
+        )
+    )
+    assert dataset.cards[0].image_url is not None
+
+
+def test_pending_deck_cannot_store_deck_code() -> None:
+    with pytest.raises(ValidationError):
+        Dataset.model_validate(dataset_payload(decks=[deck(kr_deck_code="TEST-not-real")]))
+
+
+def test_verified_code_must_match_exactly() -> None:
+    verified_deck = deck(
+        deck_no="001",
+        featured_pokemon=["테스트몬 ex"],
+        jp_source="https://www.pokemon-card.com/ex/mc/list/001",
+        verification_status="verified",
+        kr_deck_code="TEST-not-real",
+    )
+    payload = dataset_payload(
+        decks=[verified_deck],
+        deck_cards=[{"deck_no": "001", "cards": [{"card_id": "MC-900", "quantity": 60}]}],
+        deck_codes=[
+            {
+                "deck_no": "001",
+                "kr_deck_code": "test-not-real",
+                "verification_status": "verified",
+                "verified_at": "2026-11-30T00:00:00Z",
+            }
+        ],
+    )
+    with pytest.raises(ValidationError, match="대소문자"):
+        Dataset.model_validate(payload)
+    payload["deck_codes"][0]["kr_deck_code"] = "TEST-not-real"
+    dataset = Dataset.model_validate(payload)
+    assert dataset.decks[0].kr_deck_code == "TEST-not-real"
+
+
+def test_verified_deck_without_card_list_is_rejected() -> None:
+    payload = dataset_payload(
+        decks=[
+            deck(
+                featured_pokemon=["테스트몬 ex"],
+                jp_source="https://www.pokemon-card.com/ex/mc/list/019",
+                verification_status="verified",
+            )
+        ],
+        deck_cards=[],
+    )
+    with pytest.raises(ValidationError, match="60장"):
+        Dataset.model_validate(payload)
+
+
+def test_verified_deck_requires_sixty_cards() -> None:
+    payload = dataset_payload(
+        decks=[
+            deck(
+                featured_pokemon=["테스트몬 ex"],
+                jp_source="https://www.pokemon-card.com/ex/mc/list/019",
+                verification_status="verified",
+            )
+        ]
+    )
+    with pytest.raises(ValidationError, match="60장"):
+        Dataset.model_validate(payload)
+
+
+def test_unknown_card_reference_is_rejected() -> None:
+    payload = dataset_payload(
+        deck_cards=[{"deck_no": "019", "cards": [{"card_id": "MC-901", "quantity": 1}]}]
+    )
+    with pytest.raises(ValidationError, match="cards.json"):
+        Dataset.model_validate(payload)
+
+
+def test_extra_field_is_rejected() -> None:
+    raw = card()
+    raw["name_en"] = "Testmon ex"
+    with pytest.raises(ValidationError):
+        Dataset.model_validate(dataset_payload(cards=[raw]))
+
+
+def test_source_missing_hidden_deck() -> None:
+    dataset = Dataset.model_validate(
+        dataset_payload(
+            decks=[deck(deck_no="101", verification_status="source_missing")],
+            deck_cards=[],
+        )
+    )
+    assert dataset.decks[0].jp_source is None
+
+
+def test_jp_source_cannot_be_an_image() -> None:
+    with pytest.raises(ValidationError, match="이미지"):
+        Dataset.model_validate(
+            dataset_payload(
+                decks=[deck(jp_source="https://www.pokemon-card.com/cards/example.png")]
+            )
+        )
+
+
+def test_mockup_deck_code_is_not_in_committed_data() -> None:
+    offenders: list[str] = []
+    for relative in (
+        "data/decks.json",
+        "data/cards.json",
+        "data/deck_cards.json",
+        "data/deck_codes.json",
+        "data/jp/deck_meta.json",
+    ):
+        if MOCKUP_DECK_CODE in (ROOT / relative).read_text(encoding="utf-8"):
+            offenders.append(relative)
+    assert offenders == []
+
+
+def test_readme_links_principles_first() -> None:
+    first = ROOT.joinpath("README.md").read_text(encoding="utf-8").splitlines()[0]
+    assert first == "[기본 원칙](docs/principles.md)"
+
+
+def test_principles_doc_forbids_japanese_images() -> None:
+    text = (ROOT / "docs" / "principles.md").read_text(encoding="utf-8")
+    assert "일본판 이미지를 쓰지 않고 '준비 중'으로 표시한다." in text
+    assert "검증 전 값" in text
+
+
+def test_v1_script_names_exist() -> None:
+    for name in (
+        "collect_jp_decks.py",
+        "collect_kr_cards.py",
+        "match_cards.py",
+        "generate_deck_codes.py",
+        "validate_dataset.py",
+    ):
+        assert (ROOT / "scripts" / name).is_file()
+
+
+def test_validate_cli_accepts_committed_data() -> None:
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "validate_dataset.py")],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 0, result.stderr
+
+
+def test_validate_cli_rejects_bad_data(tmp_path) -> None:
+    for name in ("decks.json", "cards.json", "deck_cards.json", "deck_codes.json"):
+        (tmp_path / name).write_text("{}", encoding="utf-8")
+    result = subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "scripts" / "validate_dataset.py"),
+            "--data-dir",
+            str(tmp_path),
+        ],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 1
+
+
+def test_unimplemented_collectors_do_not_succeed() -> None:
+    for name in (
+        "collect_kr_cards.py",
+        "match_cards.py",
+        "generate_deck_codes.py",
+    ):
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / name)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        assert result.returncode == 2
+
+
+def test_no_card_image_files_are_committed() -> None:
+    suffixes = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif"}
+    images = [
+        path.relative_to(ROOT)
+        for path in ROOT.rglob("*")
+        if path.is_file()
+        and path.suffix.lower() in suffixes
+        and not any(part in {".git", ".venv"} for part in path.parts)
+    ]
+    assert images == []
