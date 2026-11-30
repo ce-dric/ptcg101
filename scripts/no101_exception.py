@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "no101.json"
 
 HIDDEN_DECK_NO = "101"
-UNVERIFIED = "unverified"
+SOURCE_MISSING = "source_missing"
 DISPLAY_UNCONFIRMED = "미확인"
 IMAGE_PENDING = "준비 중"
 CODE_CONTENTS_STATUS = "verified_as_code_contents"
@@ -92,21 +92,31 @@ def validate(record: dict[str, Any]) -> list[str]:
     need(record.get("series") == "MC", "series는 MC여야 합니다.")
     need(record.get("exception") == "hidden_deck", "exception은 hidden_deck이어야 합니다.")
     need(
-        record.get("verification_status") == UNVERIFIED,
-        "제품 구성은 확인 전이므로 verification_status는 unverified여야 합니다.",
+        record.get("verification_status") == SOURCE_MISSING,
+        "공식 구성 페이지가 없으므로 verification_status는 source_missing이어야 합니다.",
     )
     need(record.get("display_status") == DISPLAY_UNCONFIRMED, "화면 상태는 미확인이어야 합니다.")
     need(record.get("kr_deck_code") is None, "한국 공식 덱 코드는 비어 있어야 합니다.")
     need(record.get("featured_pokemon") == [], "확인된 한국어 대표 포켓몬이 없어야 합니다.")
-    need(record.get("total_cards") is None, "확정 장수는 비워 두어야 합니다.")
+    need(record.get("total_cards") == 60, "상품 규격 장수는 60입니다.")
+    need(record.get("composition_confirmed") is False, "카드 목록은 확정되지 않아야 합니다.")
     need(record.get("image_url") is None, "덱 이미지는 비어 있어야 합니다.")
     need(record.get("image_display") == IMAGE_PENDING, "이미지는 준비 중이어야 합니다.")
 
     code = record.get("jp_deck_code") or {}
     need(code.get("is_korean_deck_code") is False, "조회한 코드는 한국 덱 코드가 아닙니다.")
-    need(code.get("attribution_to_deck_101") == UNVERIFIED, "덱 코드가 No.101이라는 연결은 unverified여야 합니다.")
-    need(code.get("lookup_verification_status") == "verified", "공식 인쇄 페이지 조회 결과가 기록되어 있어야 합니다.")
-    need(code.get("code") != record.get("kr_deck_code"), "일본 덱 코드를 한국 코드 자리에 둘 수 없습니다.")
+    need(
+        code.get("attribution_to_deck_101") == SOURCE_MISSING,
+        "덱 코드가 No.101이라는 연결은 source_missing이어야 합니다.",
+    )
+    need(
+        code.get("lookup_verification_status") == "verified",
+        "공식 인쇄 페이지 조회 결과가 기록되어 있어야 합니다.",
+    )
+    need(
+        code.get("code") != record.get("kr_deck_code"),
+        "일본 덱 코드를 한국 코드 자리에 둘 수 없습니다.",
+    )
 
     lines = record.get("lines")
     need(isinstance(lines, list) and len(lines) == 24, "대조 줄은 24개여야 합니다.")
@@ -114,14 +124,23 @@ def validate(record: dict[str, Any]) -> list[str]:
         seen: set[str] = set()
         for line in lines:
             line_id = line.get("line_id")
-            need(isinstance(line_id, str) and line_id not in seen, f"줄 식별자가 없거나 중복입니다: {line_id}")
+            need(
+                isinstance(line_id, str) and line_id not in seen,
+                f"줄 식별자가 없거나 중복입니다: {line_id}",
+            )
             seen.add(line_id)
             need(line.get("name_ko") is None, f"{line_id}의 한국 카드명은 비어 있어야 합니다.")
             need(line.get("image_url") is None, f"{line_id}의 이미지 URL은 비어 있어야 합니다.")
-            need(line.get("image_display") == IMAGE_PENDING, f"{line_id}의 이미지는 준비 중이어야 합니다.")
+            need(
+                line.get("image_display") == IMAGE_PENDING,
+                f"{line_id}의 이미지는 준비 중이어야 합니다.",
+            )
             for side in ("code_contents", "secondary"):
                 block = line.get(side) or {}
-                need(isinstance(block.get("quantity"), int) and block["quantity"] > 0, f"{line_id} {side} 장수가 없습니다.")
+                need(
+                    isinstance(block.get("quantity"), int) and block["quantity"] > 0,
+                    f"{line_id} {side} 장수가 없습니다.",
+                )
                 need(block.get("name_ja"), f"{line_id} {side} 일본어 이름이 없습니다.")
             need(
                 line["code_contents"]["quantity"] == line["secondary"]["quantity"],
@@ -132,8 +151,8 @@ def validate(record: dict[str, Any]) -> list[str]:
                 f"{line_id} 코드 조회 상태가 아닙니다.",
             )
             need(
-                line["secondary"].get("verification_status") == UNVERIFIED,
-                f"{line_id} 2차 목록은 unverified여야 합니다.",
+                line["secondary"].get("verification_status") == SOURCE_MISSING,
+                f"{line_id} 2차 목록은 source_missing이어야 합니다.",
             )
         need(_quantity_total(lines, "code_contents") == 60, "덱 코드 조회 장수 합이 60이 아닙니다.")
         need(_quantity_total(lines, "secondary") == 60, "2차 목록 장수 합이 60이 아닙니다.")
@@ -153,7 +172,10 @@ def validate(record: dict[str, Any]) -> list[str]:
             sources = line["secondary"].get("collection_no_sources") or []
             need("seesaawiki" in sources, f"{line_id}의 SAR 번호 출처에 시사위키가 없습니다.")
         differences = name_differences(record)
-        need(set(differences) == {"boss-orders"}, "이름 표기가 다른 줄은 보스의 지령뿐이어야 합니다.")
+        need(
+            set(differences) == {"boss-orders"},
+            "이름 표기가 다른 줄은 보스의 지령뿐이어야 합니다.",
+        )
 
     for text in _walk_strings(record):
         if _image_like(text):
@@ -167,6 +189,19 @@ def validate(record: dict[str, Any]) -> list[str]:
     return errors
 
 
+def exception_deck() -> dict[str, Any]:
+    """스키마에 넣는 No.101. 카드 목록은 붙이지 않는다."""
+    return {
+        "deck_no": HIDDEN_DECK_NO,
+        "series": "MC",
+        "featured_pokemon": [],
+        "total_cards": 60,
+        "kr_deck_code": None,
+        "jp_source": None,
+        "verification_status": SOURCE_MISSING,
+    }
+
+
 def public_view(record: dict[str, Any]) -> dict[str, Any]:
     errors = validate(record)
     if errors:
@@ -176,16 +211,21 @@ def public_view(record: dict[str, Any]) -> dict[str, Any]:
         "series": "MC",
         "exception": "hidden_deck",
         "display_status": DISPLAY_UNCONFIRMED,
-        "verification_status": UNVERIFIED,
+        "verification_status": SOURCE_MISSING,
+        "verification_label": DISPLAY_UNCONFIRMED,
         "featured_pokemon": [],
-        "total_cards": None,
+        "total_cards": 60,
         "kr_deck_code": None,
+        "jp_source": None,
+        "category_counts": {"포켓몬": 0, "트레이너스": 0, "에너지": 0, "미분류": 0},
         "cards": [],
         "image_url": None,
+        "image_status": IMAGE_PENDING,
         "image_display": IMAGE_PENDING,
         "summary_ko": (
             "공식 번호별 구성 페이지가 없고, 공개 자료의 카드 번호가 서로 달라 "
-            "이 덱의 구성은 확인되지 않았습니다. 카드 이미지는 준비 중입니다."
+            "이 덱의 구성은 확인되지 않았습니다. 장수 60은 상품 규격입니다. "
+            "카드 이미지는 준비 중입니다."
         ),
     }
     rendered = json.dumps(view, ensure_ascii=False)

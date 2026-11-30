@@ -1,10 +1,10 @@
 import json
+import sys
 import unittest
 from pathlib import Path
 
-import sys
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import no101_exception as hidden  # noqa: E402
@@ -21,12 +21,15 @@ class HiddenDeckTest(unittest.TestCase):
     def test_public_view_hides_unconfirmed_composition(self):
         view = hidden.public_view(self.record)
         self.assertEqual(view["display_status"], "미확인")
-        self.assertEqual(view["verification_status"], "unverified")
+        self.assertEqual(view["verification_status"], "source_missing")
+        self.assertEqual(view["verification_label"], "미확인")
         self.assertEqual(view["cards"], [])
         self.assertEqual(view["featured_pokemon"], [])
-        self.assertIsNone(view["total_cards"])
+        self.assertEqual(view["total_cards"], 60)
         self.assertIsNone(view["kr_deck_code"])
+        self.assertIsNone(view["jp_source"])
         self.assertIsNone(view["image_url"])
+        self.assertEqual(view["image_status"], "준비 중")
         self.assertEqual(view["image_display"], "준비 중")
         rendered = json.dumps(view, ensure_ascii=False)
         self.assertNotIn("チコリータ", rendered)
@@ -81,14 +84,29 @@ class HiddenDeckTest(unittest.TestCase):
         self.assertEqual(chikorita["code_contents"]["collection_no"], "016/742")
         self.assertEqual(chikorita["secondary"]["collection_no"], "016/742")
         self.assertIsNone(chikorita["name_ko"])
-        self.assertEqual(chikorita["secondary"]["verification_status"], "unverified")
+        self.assertEqual(chikorita["secondary"]["verification_status"], "source_missing")
 
     def test_japanese_deck_code_is_not_the_korean_code(self):
         code = self.record["jp_deck_code"]
         self.assertEqual(code["code"], "xx8DcJ-nD0gTO-88Y8ac")
-        self.assertEqual(code["attribution_to_deck_101"], "unverified")
+        self.assertEqual(code["attribution_to_deck_101"], "source_missing")
         self.assertFalse(code["is_korean_deck_code"])
         self.assertIsNone(self.record["kr_deck_code"])
+
+    def test_exception_deck_matches_shared_schema(self):
+        from ptcg101.models import Deck
+        from ptcg101.policy import PREPARING_LABEL, VERIFICATION_LABELS
+
+        deck = Deck.model_validate(hidden.exception_deck())
+        self.assertEqual(deck.deck_no, "101")
+        self.assertEqual(deck.verification_status.value, "source_missing")
+        self.assertIsNone(deck.jp_source)
+        self.assertIsNone(deck.kr_deck_code)
+        self.assertEqual(deck.total_cards, 60)
+        self.assertEqual(deck.featured_pokemon, [])
+        view = hidden.public_view(self.record)
+        self.assertEqual(view["verification_label"], VERIFICATION_LABELS["source_missing"])
+        self.assertEqual(view["image_status"], PREPARING_LABEL)
 
     def test_standard_checks_skip_only_a_valid_exception(self):
         self.assertTrue(hidden.standard_checks_apply("019"))
@@ -133,7 +151,8 @@ class HiddenDeckTest(unittest.TestCase):
         self.assertEqual(facts["list_page_missing"]["http_body"], "404")
         self.assertEqual(facts["list_json_omits_101"]["deck_count"], 100)
         self.assertIsNone(self.record["kr_product"]["mentions_deck_101"])
-        self.assertEqual(self.record["kr_product"]["verification_status"], "unverified")
+        self.assertEqual(self.record["kr_product"]["verification_status"], "source_missing")
+        self.assertFalse(self.record["composition_confirmed"])
 
 
 if __name__ == "__main__":

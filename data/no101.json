@@ -3,9 +3,9 @@
   "series": "MC",
   "exception": "hidden_deck",
   "display_status": "미확인",
-  "verification_status": "unverified",
+  "verification_status": "source_missing",
   "featured_pokemon": [],
-  "total_cards": null,
+  "total_cards": 60,
   "kr_deck_code": null,
   "image_url": null,
   "image_display": "준비 중",
@@ -15,7 +15,7 @@
     "code": "xx8DcJ-nD0gTO-88Y8ac",
     "lookup_url": "https://www.pokemon-card.com/deck/print.html/deckID/xx8DcJ-nD0gTO-88Y8ac/",
     "lookup_verification_status": "verified",
-    "attribution_to_deck_101": "unverified",
+    "attribution_to_deck_101": "source_missing",
     "attribution_source": "pokecahack",
     "is_korean_deck_code": false,
     "note_ko": "포케카핵이 No.101의 일본 덱 코드로 올린 값을 공식 덱 시트 인쇄 페이지에서 조회했다. 인쇄 결과는 60장이다. 공식 페이지는 이 코드를 No.101이라고 부르지 않으므로, 실물 덱과의 연결은 확인되지 않았다. 한국 공식 덱 코드가 아니다."
@@ -64,7 +64,7 @@
   "kr_product": {
     "url": "https://new.pokemonkorea.co.kr/card/864",
     "mentions_deck_101": null,
-    "verification_status": "unverified",
+    "verification_status": "source_missing",
     "direct_fetch": "timeout",
     "note_ko": "2026-11-30 공개 페이지 본문에는 발매일 2026-02-13, 가격 9,000원, 60장 덱이 100종 중 랜덤 1종이라고 되어 있고 No.101은 보이지 않았다. 이 작업 환경에서 new.pokemonkorea.co.kr 직접 접속은 TLS 시간 초과여서 같은 날 원문을 다시 열지는 못했다. 한글판 제품에 No.101이 들어 있는지는 확인되지 않았다."
   },
@@ -85,7 +85,7 @@
         "name_ja": "チコリータ",
         "collection_no": "016/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -113,7 +113,7 @@
         "name_ja": "ベイリーフ",
         "collection_no": "017/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -141,7 +141,7 @@
         "name_ja": "ポカブ",
         "collection_no": "109/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -169,7 +169,7 @@
         "name_ja": "チャオブー",
         "collection_no": "111/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -197,7 +197,7 @@
         "name_ja": "ワニノコ",
         "collection_no": "165/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -225,7 +225,7 @@
         "name_ja": "アリゲイツ",
         "collection_no": "167/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -253,7 +253,7 @@
         "name_ja": "ペラップ",
         "collection_no": "597/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -281,7 +281,7 @@
         "name_ja": "ジジーロン",
         "collection_no": "621/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -310,7 +310,7 @@
         "name_ja": "メガメガニウムex",
         "collection_no": "761/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -339,7 +339,7 @@
         "name_ja": "メガエンブオーex",
         "collection_no": "762/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -368,7 +368,7 @@
         "name_ja": "メガオーダイルex",
         "collection_no": "763/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -397,7 +397,7 @@
         "name_ja": "ハイパーボール",
         "collection_no": "651/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -425,7 +425,7 @@
         "name_ja": "ふしぎなアメ",
         "collection_no": "655/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -453,7 +453,7 @@
         "name_ja": "ポケパッド",
         "collection_no": "662/742",
         "quantity": 4,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -481,7 +481,7 @@
         "name_ja": "ポケモンいれかえ",
         "collection_no": "663/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -509,7 +509,7 @@
         "name_ja": "アイリスの闘志",
         "collection_no": "694/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -537,7 +537,7 @@
         "name_ja": "ウエートレス",
         "collection_no": "700/742",
         "quantity": 2,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -565,7 +565,7 @@
         "name_ja": "ガイ",
         "collection_no": "702/742",
         "quantity": 4,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -593,7 +593,7 @@
         "name_ja": "ジャッジマン",
         "collection_no": "711/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -621,7 +621,7 @@
         "name_ja": "ボスの指令 カラスバ",
         "collection_no": "724/742",
         "quantity": 1,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -650,7 +650,7 @@
         "name_ja": "リーリエの決心",
         "collection_no": "729/742",
         "quantity": 4,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -678,7 +678,7 @@
         "name_ja": "基本草エネルギー",
         "collection_no": null,
         "quantity": 6,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -703,7 +703,7 @@
         "name_ja": "基本炎エネルギー",
         "collection_no": null,
         "quantity": 6,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -728,7 +728,7 @@
         "name_ja": "基本水エネルギー",
         "collection_no": null,
         "quantity": 6,
-        "verification_status": "unverified",
+        "verification_status": "source_missing",
         "quantity_sources": [
           "bulbapedia",
           "pokemonwiki",
@@ -829,5 +829,7 @@
       "url": "https://premium.gamepedia.jp/pokeca/archives/17432",
       "reason_ko": "카드명이 이미지라 본문만으로는 장수 합이 60이 되지 않아 목록 대조에서 빼었다."
     }
-  ]
+  ],
+  "composition_confirmed": false,
+  "total_cards_note_ko": "60은 상품 규격이다. 카드 목록이 확인됐다는 뜻이 아니다."
 }
