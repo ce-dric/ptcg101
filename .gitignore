@@ -12,6 +12,11 @@ build/
 # 수집 원본은 커밋하지 않는다. 카드 이미지 파일, HTML, 공식 JSON 원문.
 data/jp/cache/
 *.html
+!web/**/*.html
+
+node_modules/
+web/src/generated/
+*.tsbuildinfo
 
 # 카드 이미지 파일. URL, 출처, 이용 허락만 기록한다.
 data/**/*.png

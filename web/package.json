@@ -1,0 +1,31 @@
+{
+  "name": "ptcg101-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 ../scripts/export_web_data.py",
+    "predev": "python3 ../scripts/export_web_data.py",
+    "prebuild": "python3 ../scripts/export_web_data.py",
+    "pretest": "python3 ../scripts/export_web_data.py",
+    "dev": "vite",
+    "build": "tsc -b && vite build && cp dist/index.html dist/404.html",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-kr": "^5.2.8",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6",
+    "vitest": "^3.2.4"
+  }
+}
