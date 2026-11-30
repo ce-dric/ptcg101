@@ -1,0 +1,38 @@
+name: 구현 작업
+description: 완료 기준과 의존 이슈가 있는 작업
+title: ""
+labels:
+  - status:todo
+body:
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 기준
+      description: 무엇을 보면 이 이슈가 끝났는지 적습니다.
+    validations:
+      required: true
+  - type: input
+    id: deps
+    attributes:
+      label: 의존
+      description: "의존: #번호. 없으면 없음."
+      placeholder: "의존: #8"
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 우선순위
+      options:
+        - priority:high
+        - priority:normal
+        - priority:low
+    validations:
+      required: true
+  - type: checkboxes
+    id: principle
+    attributes:
+      label: 한국판 원칙
+      options:
+        - label: 화면에 일본어 카드명과 일본판 이미지를 넣지 않습니다. 검증 전 값은 pending이고, 허락 전 이미지 URL은 저장하지 않습니다.
+          required: true
