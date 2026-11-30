@@ -27,13 +27,15 @@ PTCG101은 MEGA 스타트 덱 100 배틀컬렉션(No.001~101)의 한국판 덱 �
 
 ## 데이터
 
-No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 수집한다. 절차와 검증 범위는 [docs/jp-decks.md](docs/jp-decks.md)에 있다. 필드 의미는 [docs/schema.md](docs/schema.md)에 있다. `name_ja`는 매핑용 내부 키이고 화면에 쓰지 않는다.
+No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 수집한다. 절차와 검증 범위는 [docs/jp-decks.md](docs/jp-decks.md)에 있다. No.019 한국 카드 매핑은 [docs/kr-mapping.md](docs/kr-mapping.md)에 있다. 필드 의미는 [docs/schema.md](docs/schema.md)에 있다. `name_ja`는 매핑용 내부 키이고 화면에 쓰지 않는다.
 
 019 시안의 덱 코드와 카테고리 장수는 검증된 값이 아니므로 데이터에 넣지 않는다. 분류가 비어 있는 카드의 장수를 시안 숫자로 채우지 않는다.
 
 한국판 이미지가 없는 카드는 `python scripts/missing_images.py`로 [docs/missing-images.md](docs/missing-images.md)에 정리한다. 일본판 이미지 주소는 적지 않고, 일본판 이미지는 제보로 받지 않는다. 카드 사진과 오류는 `.github/ISSUE_TEMPLATE/`의 제보 템플릿으로 받는다.
 
 덱 운영 초안 10개는 [data/guides/README.md](data/guides/README.md)에 있다. 일본 공식 문장을 옮기지 않았고, 한국판 카드명이 없으면 미매핑으로 적는다.
+
+검증 리포트는 [docs/verification-report.md](docs/verification-report.md)이다. 화면용 파일은 `web/data/decks.json`, `web/data/decks.csv`다. `python scripts/validate_dataset.py`가 다시 만든다.
 
 ## 스크립트
 

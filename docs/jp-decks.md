@@ -12,9 +12,10 @@
 | 컬렉션 번호 | 876종. 형식은 `001/742`처럼 세 자리 분자와 분모 742 |
 | 기본 에너지 | 16종. 컬렉션 번호 없음. `category`는 `energy` |
 | 그 외 분류 | 876종은 `category`가 비어 있다 |
-| `name_ko`, `image_url` | 전부 비움 |
+| `name_ko` | No.019에서 번호와 일러스트가 맞은 16종만 채움. 나머지는 비움. [kr-mapping.md](kr-mapping.md) |
+| `image_url` | 전부 비움. 이용 허락이 `pending`이면 한국판 주소도 저장하지 않고 화면은 준비 중이다 |
 | `kr_deck_code` | 전부 비움 |
-| `featured_pokemon` | 전부 빈 배열 |
+| `featured_pokemon` | No.019만 한국어 이름 2개. 나머지는 빈 배열 |
 | `verification_status` | `pending` |
 
 실패한 덱은 없다. No.101은 이 출처에 없다.
@@ -83,7 +84,7 @@ python scripts/collect_jp_decks.py --input path/to/list.json --check-html
 
 기획서 v1의 019 덱 코드 `i5gN-4zgN-7UdU-lpVO`와 분류 장수(포켓몬 22, 트레이너스 19, 에너지 19)는 화면 시안이다. 재조회나 분류 확인 전이므로 데이터에 넣지 않았다.
 
-`featured_pokemon`은 한국어 이름 배열이다. 일본 공식 데이터에는 한국어 이름이 없어 빈 배열로 둔다. 대표 카드의 `card_id`는 `data/jp/deck_meta.json`의 `main_card_ids`에만 있다. 041, 083, 100은 공식 데이터가 같은 카드를 두 번 적어 대표 카드가 1종이다. 나머지는 2종이다.
+`featured_pokemon`은 한국어 이름 배열이다. 일본 공식 데이터만으로는 비워 두고, 한국 카드 DB에서 확인한 이름만 넣는다. No.019는 [kr-mapping.md](kr-mapping.md)의 대표 카드 두 장이다. 대표 카드의 `card_id`는 `data/jp/deck_meta.json`의 `main_card_ids`에만 있다. 041, 083, 100은 공식 데이터가 같은 카드를 두 번 적어 대표 카드가 1종이다. 나머지는 2종이다.
 
 타입은 일본어 이름을 저장하지 않고 공식 ID만 남긴다. 예: `psychic`, `colorless`. 같은 타입이 두 번 있으면 한 번만 남긴다.
 

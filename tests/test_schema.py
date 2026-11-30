@@ -22,9 +22,13 @@ def test_committed_dataset_loads() -> None:
     assert dataset.deck_codes == []
     assert all(deck.verification_status.value == "pending" for deck in dataset.decks)
     assert all(deck.kr_deck_code is None for deck in dataset.decks)
-    assert all(deck.featured_pokemon == [] for deck in dataset.decks)
+    named = [card for card in dataset.cards if card.name_ko is not None]
+    featured = [deck for deck in dataset.decks if deck.featured_pokemon]
+    assert [deck.deck_no for deck in featured] == ["019"]
+    assert featured[0].featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
+    assert len(named) == 16
     assert all(card.image_url is None for card in dataset.cards)
-    assert all(card.name_ko is None for card in dataset.cards)
+    assert all(card.image_permission.value == "pending" for card in dataset.cards)
     assert any(
         card.category is not None and card.category.value == "energy" for card in dataset.cards
     )
@@ -274,10 +278,8 @@ def test_validate_cli_rejects_bad_data(tmp_path) -> None:
     assert result.returncode == 1
 
 
-def test_unimplemented_collectors_do_not_succeed() -> None:
+def test_deck_code_generator_is_not_implemented() -> None:
     for name in (
-        "collect_kr_cards.py",
-        "match_cards.py",
         "generate_deck_codes.py",
     ):
         result = subprocess.run(
