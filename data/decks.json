@@ -2,7 +2,10 @@
   {
     "deck_no": "001",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가리자몽Y ex",
+      "레시라무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/001",
@@ -11,7 +14,10 @@
   {
     "deck_no": "002",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "블랙큐레무 ex",
+      "레지스틸 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/002",
@@ -20,7 +26,10 @@
   {
     "deck_no": "003",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "로켓단의 니드킹 ex",
+      "로켓단의 크로뱃 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/003",
@@ -29,7 +38,10 @@
   {
     "deck_no": "004",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "카디나르마 ex",
+      "핫삼 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/004",
@@ -38,7 +50,10 @@
   {
     "deck_no": "005",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "나오하 ex",
+      "로켓단의 페르시온 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/005",
@@ -47,7 +62,10 @@
   {
     "deck_no": "006",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가메가니움 ex",
+      "멜메탈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/006",
@@ -56,7 +74,10 @@
   {
     "deck_no": "007",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "꿰뚫는화염 ex",
+      "굽이치는물결 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/007",
@@ -65,7 +86,10 @@
   {
     "deck_no": "008",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "부스터 ex",
+      "케르디오 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/008",
@@ -74,7 +98,10 @@
   {
     "deck_no": "009",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가다부니 ex",
+      "밀로틱 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/009",
@@ -83,7 +110,10 @@
   {
     "deck_no": "010",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "블랙큐레무 ex",
+      "쟝고 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/010",
@@ -92,7 +122,10 @@
   {
     "deck_no": "011",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "민화의 라플레시아 ex",
+      "청목의 노고고치 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/011",
@@ -101,7 +134,10 @@
   {
     "deck_no": "012",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "N의 조로아크 ex",
+      "페퍼의 마피티프 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/012",
@@ -110,7 +146,10 @@
   {
     "deck_no": "013",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "루카리오 ex",
+      "핫삼 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/013",
@@ -119,7 +158,10 @@
   {
     "deck_no": "014",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레지락 ex",
+      "브리두라스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/014",
@@ -128,7 +170,10 @@
   {
     "deck_no": "015",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가장크로다일 ex",
+      "로켓단의 크로뱃 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/015",
@@ -137,7 +182,10 @@
   {
     "deck_no": "016",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "어써러셔 ex",
+      "레지아이스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/016",
@@ -146,7 +194,10 @@
   {
     "deck_no": "017",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "어써러셔 ex",
+      "버랜지나 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/017",
@@ -155,7 +206,10 @@
   {
     "deck_no": "018",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "개굴닌자 ex",
+      "토게데마루 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/018",
@@ -176,7 +230,10 @@
   {
     "deck_no": "020",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "에브이 ex",
+      "나오하 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/020",
@@ -185,7 +242,10 @@
   {
     "deck_no": "021",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "드래펄트 ex",
+      "로켓단의 뮤츠 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/021",
@@ -194,7 +254,10 @@
   {
     "deck_no": "022",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "오거폰 벽록의 가면 ex",
+      "오거폰 우물의 가면 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/022",
@@ -203,7 +266,10 @@
   {
     "deck_no": "023",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "케르디오 ex",
+      "라티아스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/023",
@@ -212,7 +278,10 @@
   {
     "deck_no": "024",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "미라이돈 ex",
+      "제크로무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/024",
@@ -221,7 +290,9 @@
   {
     "deck_no": "025",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "피카츄 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/025",
@@ -230,7 +301,10 @@
   {
     "deck_no": "026",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "로켓단의 니드킹 ex",
+      "레지스틸 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/026",
@@ -239,7 +313,10 @@
   {
     "deck_no": "027",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "제크로무 ex",
+      "피카츄 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/027",
@@ -248,7 +325,10 @@
   {
     "deck_no": "028",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "미라이돈 ex",
+      "호브의 자시안 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/028",
@@ -257,7 +337,10 @@
   {
     "deck_no": "029",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "요가램 ex",
+      "버랜지나 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/029",
@@ -266,7 +349,10 @@
   {
     "deck_no": "030",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "묘두기 ex",
+      "토게데마루 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/030",
@@ -275,7 +361,10 @@
   {
     "deck_no": "031",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "샤로다 ex",
+      "노고고치 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/031",
@@ -284,7 +373,10 @@
   {
     "deck_no": "032",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "모야모의 찌리배리 ex",
+      "릴리에의 삐삐 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/032",
@@ -293,7 +385,10 @@
   {
     "deck_no": "033",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가염무왕 ex",
+      "카디나르마 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/033",
@@ -302,7 +397,10 @@
   {
     "deck_no": "034",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "바우첼 ex",
+      "페퍼의 마피티프 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/034",
@@ -311,7 +409,10 @@
   {
     "deck_no": "035",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "릴리에의 삐삐 ex",
+      "마릴리 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/035",
@@ -320,7 +421,10 @@
   {
     "deck_no": "036",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "볼케니온 ex",
+      "레지스틸 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/036",
@@ -329,7 +433,10 @@
   {
     "deck_no": "037",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "전툴라 ex",
+      "아이앤트 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/037",
@@ -338,7 +445,10 @@
   {
     "deck_no": "038",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "코라이돈 ex",
+      "나오하 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/038",
@@ -347,7 +457,10 @@
   {
     "deck_no": "039",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "스코빌런 ex",
+      "코라이돈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/039",
@@ -356,7 +469,10 @@
   {
     "deck_no": "040",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "글레이시아 ex",
+      "다크라이 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/040",
@@ -365,7 +481,9 @@
   {
     "deck_no": "041",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "청목의 노고고치 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/041",
@@ -374,7 +492,10 @@
   {
     "deck_no": "042",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "마릴리 ex",
+      "게노세크트 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/042",
@@ -383,7 +504,10 @@
   {
     "deck_no": "043",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "킹드라 ex",
+      "케르디오 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/043",
@@ -392,7 +516,10 @@
   {
     "deck_no": "044",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레시라무 ex",
+      "제크로무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/044",
@@ -401,7 +528,10 @@
   {
     "deck_no": "045",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "마그카르고 ex",
+      "메더 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/045",
@@ -410,7 +540,10 @@
   {
     "deck_no": "046",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "몰드류 ex",
+      "루카리오 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/046",
@@ -419,7 +552,10 @@
   {
     "deck_no": "047",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "오거폰 벽록의 가면 ex",
+      "테라파고스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/047",
@@ -428,7 +564,10 @@
   {
     "deck_no": "048",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "코라이돈 ex",
+      "다크라이 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/048",
@@ -437,7 +576,10 @@
   {
     "deck_no": "049",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "라티아스 ex",
+      "해피너스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/049",
@@ -446,7 +588,10 @@
   {
     "deck_no": "050",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "알로라 나시 ex",
+      "올리르바 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/050",
@@ -455,7 +600,10 @@
   {
     "deck_no": "051",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "무쇠잎새 ex",
+      "마릴리 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/051",
@@ -464,7 +612,10 @@
   {
     "deck_no": "052",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "게노세크트 ex",
+      "멜메탈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/052",
@@ -473,7 +624,10 @@
   {
     "deck_no": "053",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "우렁찬꼬리 ex",
+      "코라이돈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/053",
@@ -482,7 +636,10 @@
   {
     "deck_no": "054",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "피카츄 ex",
+      "팬텀 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/054",
@@ -491,7 +648,10 @@
   {
     "deck_no": "055",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "꿰뚫는화염 ex",
+      "다크라이 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/055",
@@ -500,7 +660,10 @@
   {
     "deck_no": "056",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가장크로다일 ex",
+      "큐레무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/056",
@@ -509,7 +672,10 @@
   {
     "deck_no": "057",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "무쇠암석 ex",
+      "쟝고 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/057",
@@ -518,7 +684,10 @@
   {
     "deck_no": "058",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "무쇠잎새 ex",
+      "볼케니온 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/058",
@@ -527,7 +696,10 @@
   {
     "deck_no": "059",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "묘두기 ex",
+      "팬텀 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/059",
@@ -536,7 +708,10 @@
   {
     "deck_no": "060",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "토대부기 ex",
+      "올리르바 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/060",
@@ -545,7 +720,10 @@
   {
     "deck_no": "061",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "맘모꾸리 ex",
+      "쟝고 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/061",
@@ -554,7 +732,10 @@
   {
     "deck_no": "062",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "오거폰 주춧돌의 가면 ex",
+      "메더 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/062",
@@ -563,7 +744,10 @@
   {
     "deck_no": "063",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "에레키블 ex",
+      "메더 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/063",
@@ -572,7 +756,10 @@
   {
     "deck_no": "064",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가다부니 ex",
+      "버프론 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/064",
@@ -581,7 +768,10 @@
   {
     "deck_no": "065",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레지아이스 ex",
+      "보만다 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/065",
@@ -590,7 +780,10 @@
   {
     "deck_no": "066",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "난천의 한카리아스 ex",
+      "호브의 자시안 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/066",
@@ -599,7 +792,10 @@
   {
     "deck_no": "067",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "님피아 ex",
+      "이브이 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/067",
@@ -608,7 +804,10 @@
   {
     "deck_no": "068",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "꿈트렁 ex",
+      "토게데마루 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/068",
@@ -617,7 +816,10 @@
   {
     "deck_no": "069",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "오거폰 벽록의 가면 ex",
+      "복숭악동 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/069",
@@ -626,7 +828,10 @@
   {
     "deck_no": "070",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레지스틸 ex",
+      "토게데마루 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/070",
@@ -635,7 +840,10 @@
   {
     "deck_no": "071",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "과미드라 ex",
+      "그우린차 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/071",
@@ -644,7 +852,10 @@
   {
     "deck_no": "072",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "블래키 ex",
+      "피카츄 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/072",
@@ -653,7 +864,10 @@
   {
     "deck_no": "073",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "어흥염 ex",
+      "개굴닌자 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/073",
@@ -662,7 +876,10 @@
   {
     "deck_no": "074",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레지락 ex",
+      "버랜지나 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/074",
@@ -671,7 +888,10 @@
   {
     "deck_no": "075",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "레지아이스 ex",
+      "렌트라 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/075",
@@ -680,7 +900,10 @@
   {
     "deck_no": "076",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "삼삼드래 ex",
+      "조타구 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/076",
@@ -689,7 +912,10 @@
   {
     "deck_no": "077",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메더 ex",
+      "다투곰 붉은 달 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/077",
@@ -698,7 +924,10 @@
   {
     "deck_no": "078",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "무쇠가시 ex",
+      "미라이돈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/078",
@@ -707,7 +936,10 @@
   {
     "deck_no": "079",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "굽이치는물결 ex",
+      "쟝고 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/079",
@@ -716,7 +948,10 @@
   {
     "deck_no": "080",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "나오하 ex",
+      "카디나르마 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/080",
@@ -725,7 +960,10 @@
   {
     "deck_no": "081",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "키키링 ex",
+      "미라이돈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/081",
@@ -734,7 +972,10 @@
   {
     "deck_no": "082",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가리자몽Y ex",
+      "피카츄 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/082",
@@ -743,7 +984,9 @@
   {
     "deck_no": "083",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "민화의 라플레시아 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/083",
@@ -752,7 +995,10 @@
   {
     "deck_no": "084",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "큐레무 ex",
+      "블랙큐레무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/084",
@@ -761,7 +1007,10 @@
   {
     "deck_no": "085",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "엘풍 ex",
+      "에레키블 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/085",
@@ -770,7 +1019,10 @@
   {
     "deck_no": "086",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "미라이돈 ex",
+      "릴리에의 삐삐 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/086",
@@ -779,7 +1031,10 @@
   {
     "deck_no": "087",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "코라이돈 ex",
+      "루카리오 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/087",
@@ -788,7 +1043,10 @@
   {
     "deck_no": "088",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "게을킹 ex",
+      "버프론 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/088",
@@ -797,7 +1055,10 @@
   {
     "deck_no": "089",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "모야모의 찌리배리 ex",
+      "마릴리 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/089",
@@ -806,7 +1067,10 @@
   {
     "deck_no": "090",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가염무왕 ex",
+      "라티아스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/090",
@@ -815,7 +1079,10 @@
   {
     "deck_no": "091",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "미라이돈 ex",
+      "개굴닌자 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/091",
@@ -824,7 +1091,10 @@
   {
     "deck_no": "092",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가자리 ex",
+      "돌핀맨 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/092",
@@ -833,7 +1103,10 @@
   {
     "deck_no": "093",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "에이스번 ex",
+      "기로치 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/093",
@@ -842,7 +1115,10 @@
   {
     "deck_no": "094",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "메가메가니움 ex",
+      "엘풍 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/094",
@@ -851,7 +1127,10 @@
   {
     "deck_no": "095",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "아이앤트 ex",
+      "버랜지나 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/095",
@@ -860,7 +1139,10 @@
   {
     "deck_no": "096",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "오거폰 화덕의 가면 ex",
+      "레지아이스 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/096",
@@ -869,7 +1151,10 @@
   {
     "deck_no": "097",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "미라이돈 ex",
+      "코라이돈 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/097",
@@ -878,7 +1163,10 @@
   {
     "deck_no": "098",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "무쇠감투 ex",
+      "무쇠암석 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/098",
@@ -887,7 +1175,10 @@
   {
     "deck_no": "099",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "코라이돈 ex",
+      "레시라무 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/099",
@@ -896,7 +1187,9 @@
   {
     "deck_no": "100",
     "series": "MC",
-    "featured_pokemon": [],
+    "featured_pokemon": [
+      "찌리리공 ex"
+    ],
     "total_cards": 60,
     "kr_deck_code": null,
     "jp_source": "https://www.pokemon-card.com/ex/mc/list/100",
