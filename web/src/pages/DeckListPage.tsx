@@ -2,9 +2,9 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
 import { decks } from "../decks";
-import { confirmedNames, filterDecks, koreanImage } from "../search";
+import { confirmedNames, filterDecks, listImage, TYPE_LABELS } from "../search";
 import { homeMeta } from "../seo";
-import type { DeckKind } from "../types";
+import type { DeckKind, PublicDeck } from "../types";
 
 const KINDS: { id: DeckKind; label: string }[] = [
   { id: "all", label: "전체 덱" },
@@ -17,25 +17,37 @@ function readKind(value: string | null): DeckKind {
   return "all";
 }
 
-export default function DeckListPage() {
-  const [params, setParams] = useSearchParams();
-  const [query, setQuery] = useState(params.get("q") ?? "");
-  const kind = readKind(params.get("kind"));
-  const shown = useMemo(() => filterDecks(decks, query, kind), [query, kind]);
-
-  function writeParams(nextQuery: string, nextKind: DeckKind) {
-    const following = new URLSearchParams(params);
-    if (nextQuery) following.set("q", nextQuery);
-    else following.delete("q");
-    if (nextKind !== "all") following.set("kind", nextKind);
-    else following.delete("kind");
-    setParams(following, { replace: true });
-  }
-
-  function onQuery(value: string) {
-    setQuery(value);
-    writeParams(value, kind);
-  }
+export function DeckList({
+  decks: source,
+  query,
+  kind,
+  type,
+  keyCard,
+  onQuery,
+  onKind,
+  onType,
+  onKey,
+}: {
+  decks: PublicDeck[];
+  query: string;
+  kind: DeckKind;
+  type: string;
+  keyCard: string;
+  onQuery: (value: string) => void;
+  onKind: (value: DeckKind) => void;
+  onType: (value: string) => void;
+  onKey: (value: string) => void;
+}) {
+  const shown = useMemo(
+    () => filterDecks(source, query, kind, type, keyCard),
+    [source, query, kind, type, keyCard],
+  );
+  const types = TYPE_LABELS.filter((label) =>
+    source.some((deck) => deck.types_ko?.includes(label)),
+  );
+  const keyCards = [...new Set(source.flatMap((deck) => deck.key_cards_ko ?? []))].sort((a, b) =>
+    a.localeCompare(b, "ko"),
+  );
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-6">
@@ -65,7 +77,7 @@ export default function DeckListPage() {
             key={item.id}
             type="button"
             aria-pressed={kind === item.id}
-            onClick={() => writeParams(query, item.id)}
+            onClick={() => onKind(item.id)}
             className={`shrink-0 rounded-full border px-3 py-2 text-sm ${
               kind === item.id
                 ? "border-stamp bg-stamp text-white"
@@ -76,9 +88,50 @@ export default function DeckListPage() {
           </button>
         ))}
       </div>
+      <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="포켓몬 타입">
+        <button
+          type="button"
+          aria-pressed={type === ""}
+          onClick={() => onType("")}
+          className={`min-h-11 rounded-full border px-3 py-2 text-sm ${
+            type === "" ? "border-stamp bg-stamp text-white" : "border-line bg-card text-ink"
+          }`}
+        >
+          전체 타입
+        </button>
+        {types.map((label) => (
+          <button
+            key={label}
+            type="button"
+            aria-pressed={type === label}
+            onClick={() => onType(label)}
+            className={`min-h-11 rounded-full border px-3 py-2 text-sm ${
+              type === label ? "border-stamp bg-stamp text-white" : "border-line bg-card text-ink"
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      <label className="mt-3 block text-sm font-bold" htmlFor="key-card">
+        주요 카드
+      </label>
+      <select
+        id="key-card"
+        value={keyCards.includes(keyCard) ? keyCard : ""}
+        onChange={(event) => onKey(event.target.value)}
+        className="mt-2 min-h-11 w-full rounded-md border border-line bg-card px-3 py-3 text-base"
+      >
+        <option value="">전체 주요 카드</option>
+        {keyCards.map((name) => (
+          <option key={name} value={name}>
+            {name}
+          </option>
+        ))}
+      </select>
       <p className="mt-2 text-xs text-ink/60">
-        포켓몬 타입 필터는 한국판 카드 정보에 타입이 없어 아직 두지 않았습니다. ex와 메가진화는 한국판
-        이름이 있을 때만 나눕니다.
+        타입과 주요 카드는 확인된 한국어 값만 보여 줍니다. ex와 메가진화는 한국판 이름이 있을 때만
+        나눕니다.
       </p>
 
       <p className="mt-4 text-sm">{shown.length}개</p>
@@ -89,7 +142,7 @@ export default function DeckListPage() {
       ) : (
         <ul className="mt-3 grid gap-3 sm:grid-cols-2">
           {shown.map((deck) => {
-            const image = koreanImage(deck.image_url);
+            const image = listImage(deck);
             const names = confirmedNames(deck);
             const name = names.length > 0 ? names.slice(0, 2).join(", ") : "대표 포켓몬 준비 중";
             return (
@@ -123,5 +176,43 @@ export default function DeckListPage() {
         </ul>
       )}
     </main>
+  );
+}
+
+export default function DeckListPage() {
+  const [params, setParams] = useSearchParams();
+  const [query, setQuery] = useState(params.get("q") ?? "");
+  const kind = readKind(params.get("kind"));
+  const type = params.get("type") ?? "";
+  const keyCard = params.get("key") ?? "";
+
+  function writeParams(nextQuery: string, nextKind: DeckKind, nextType: string, nextKey: string) {
+    const following = new URLSearchParams(params);
+    if (nextQuery) following.set("q", nextQuery);
+    else following.delete("q");
+    if (nextKind !== "all") following.set("kind", nextKind);
+    else following.delete("kind");
+    if (nextType) following.set("type", nextType);
+    else following.delete("type");
+    if (nextKey) following.set("key", nextKey);
+    else following.delete("key");
+    setParams(following, { replace: true });
+  }
+
+  return (
+    <DeckList
+      decks={decks}
+      query={query}
+      kind={kind}
+      type={type}
+      keyCard={keyCard}
+      onQuery={(value) => {
+        setQuery(value);
+        writeParams(value, kind, type, keyCard);
+      }}
+      onKind={(value) => writeParams(query, value, type, keyCard)}
+      onType={(value) => writeParams(query, kind, value, keyCard)}
+      onKey={(value) => writeParams(query, kind, type, value)}
+    />
   );
 }

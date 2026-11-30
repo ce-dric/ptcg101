@@ -32,6 +32,8 @@ export type PublicDeck = {
   summary_ko: string | null;
   image_url: string | null;
   image_status: string;
+  types_ko?: string[];
+  key_cards_ko?: string[];
 };
 
 export type DeckKind = "all" | "ex" | "mega";

@@ -49,8 +49,47 @@ export function matchesQuery(deck: PublicDeck, query: string): boolean {
   return koreanNames(deck).some((name) => name.toLowerCase().includes(text));
 }
 
-export function filterDecks(decks: PublicDeck[], query: string, kind: DeckKind): PublicDeck[] {
-  return decks.filter((deck) => matchesKind(deck, kind) && matchesQuery(deck, query));
+export const TYPE_LABELS = [
+  "불",
+  "물",
+  "풀",
+  "번개",
+  "초",
+  "격투",
+  "악",
+  "강철",
+  "무색",
+  "드래곤",
+] as const;
+
+export function matchesType(deck: PublicDeck, type: string): boolean {
+  if (!type) return true;
+  return (deck.types_ko ?? []).includes(type);
+}
+
+export function matchesKeyCard(deck: PublicDeck, keyCard: string): boolean {
+  if (!keyCard) return true;
+  return (deck.key_cards_ko ?? []).includes(keyCard);
+}
+
+export function filterDecks(
+  decks: PublicDeck[],
+  query: string,
+  kind: DeckKind,
+  type = "",
+  keyCard = "",
+): PublicDeck[] {
+  return decks.filter(
+    (deck) =>
+      matchesKind(deck, kind) &&
+      matchesQuery(deck, query) &&
+      matchesType(deck, type) &&
+      matchesKeyCard(deck, keyCard),
+  );
+}
+
+export function listImage(deck: PublicDeck): string | null {
+  return koreanImage(deck.image_url);
 }
 
 export function isPageLink(url: string | null): url is string {

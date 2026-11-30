@@ -40,4 +40,15 @@ def test_export_lists_101_decks_without_japanese(tmp_path: Path) -> None:
         for card in deck_019["cards"]
     )
     assert all(card["image_url"] is None for card in deck_019["cards"])
+    assert "초" in deck_019["types_ko"]
+    assert "해피너스 ex" in deck_019["key_cards_ko"]
+    assert export_web.korean_types(["psychic", "fairy", "psychic"]) == ["초"]
+    assert export_web.korean_key_cards(
+        ["MC-1", "MC-2"],
+        {"MC-1": "해피너스 ex", "MC-2": "ハピナスex"},
+    ) == ["해피너스 ex"]
+    allowed = set(export_web.TYPE_KO.values())
+    for deck in saved["decks"]:
+        assert set(deck["types_ko"]) <= allowed
+        assert deck["image_url"] is None or "pokemon-card.com" not in deck["image_url"]
     assert "i5gN-4zgN-7UdU-lpVO" not in out.read_text(encoding="utf-8")
