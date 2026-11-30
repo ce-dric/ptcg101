@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
+import { clearDraft, readDraft, writeDraft, type Draft } from "../draft";
 import {
   cardSource,
   cardTitle,
@@ -17,11 +18,30 @@ import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "../notice";
 import { deckMeta, missingDeckMeta } from "../seo";
 import type { PublicDeck } from "../types";
 
+function initialDraft(deckNo: string): Draft {
+  if (typeof window === "undefined") return {};
+  return readDraft(window.localStorage, deckNo);
+}
+
 export function DeckDetail({ deck }: { deck: PublicDeck }) {
   const code = visibleDeckCode(deck);
   const [notice, setNotice] = useState("");
+  const [draft, setDraft] = useState<Draft>(() => initialDraft(deck.deck_no));
   const recorded = recordedQuantity(deck);
   const groups = cardsByCategory(deck);
+
+  function updateDraft(cardId: string, raw: string) {
+    const quantity = Number(raw);
+    if (!Number.isInteger(quantity) || quantity < 0 || quantity > 60) return;
+    const next = { ...draft, [cardId]: quantity };
+    setDraft(next);
+    if (typeof window !== "undefined") writeDraft(window.localStorage, deck.deck_no, next);
+  }
+
+  function resetDraft() {
+    setDraft({});
+    if (typeof window !== "undefined") clearDraft(window.localStorage, deck.deck_no);
+  }
 
   async function copyCode() {
     if (!code) return;
@@ -59,6 +79,14 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
 
       <h2 className="mt-6 text-sm font-bold">카드 {deck.total_cards}장</h2>
       <p className="mt-1 text-sm text-ink/70">기록된 카드 {recorded}장</p>
+      <p className="mt-2 text-sm">초안 장수는 이 브라우저에만 저장됩니다. 공식 덱 코드가 아닙니다.</p>
+      <button
+        type="button"
+        onClick={resetDraft}
+        className="mt-2 min-h-11 rounded-md border border-line bg-card px-3 text-sm"
+      >
+        초안 지우기
+      </button>
       {groups.length === 0 ? (
         <p className="mt-3 text-sm">카드 목록은 준비 중입니다.</p>
       ) : (
@@ -92,6 +120,19 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
                       <p className="mt-1 break-all text-sm text-ink/70">
                         {card.collection_no ? card.collection_no : "컬렉션 번호 준비 중"}
                       </p>
+                      <label className="mt-2 block text-sm" htmlFor={`draft-${card.card_id}`}>
+                        초안 장수
+                        <input
+                          id={`draft-${card.card_id}`}
+                          type="number"
+                          min={0}
+                          max={60}
+                          inputMode="numeric"
+                          value={draft[card.card_id] ?? card.quantity}
+                          onChange={(event) => updateDraft(card.card_id, event.target.value)}
+                          className="mt-1 block min-h-11 w-24 rounded-md border border-line bg-card px-2"
+                        />
+                      </label>
                       {source.kind === "link" ? (
                         <p className="mt-1 break-all text-sm">
                           출처{" "}
@@ -174,5 +215,5 @@ export default function DeckPage() {
       </main>
     );
   }
-  return <DeckDetail deck={deck} />;
+  return <DeckDetail key={deck.deck_no} deck={deck} />;
 }
