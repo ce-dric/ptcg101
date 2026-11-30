@@ -93,6 +93,10 @@ export default function DeckListPage() {
         <Link to="/cards" className="underline">
           카드 이름으로 덱 찾기
         </Link>
+        <span aria-hidden="true"> · </span>
+        <Link to="/guide" className="underline">
+          입문 가이드
+        </Link>
       </p>
 
       <form className="mt-5" role="search" onSubmit={(event) => event.preventDefault()}>
