@@ -2,7 +2,9 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { findCardsByKoreanName } from "../cardSearch";
 import DocumentMeta from "../DocumentMeta";
+import { useUiLanguage } from "../LocaleProvider";
 import { decks as siteDecks } from "../decks";
+import { displayCardName } from "../locale";
 import { homeMeta } from "../seo";
 import type { PublicDeck } from "../types";
 
@@ -13,6 +15,7 @@ const cardSearchMeta = {
 };
 
 export function CardSearch({ decks }: { decks: PublicDeck[] }) {
+  const language = useUiLanguage();
   const [params, setParams] = useSearchParams();
   const initial = params.get("q") ?? "";
   const [query, setQuery] = useState(initial);
@@ -57,7 +60,7 @@ export function CardSearch({ decks }: { decks: PublicDeck[] }) {
         <ul className="mt-6 space-y-3">
           {hits.map((hit) => (
             <li key={hit.card_id} className="min-w-0 rounded-md border border-line bg-card px-3 py-3">
-              <p className="break-words font-bold">{hit.name}</p>
+              <p className="break-words font-bold">{displayCardName(hit.name, language)}</p>
               <ul className="mt-2 space-y-1 text-sm">
                 {hit.decks.map((deck) => (
                   <li key={deck.deck_no}>

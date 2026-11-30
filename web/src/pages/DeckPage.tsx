@@ -14,6 +14,7 @@ import {
   recordedQuantity,
   visibleDeckCode,
 } from "../deckDetail";
+import { useUiLanguage } from "../LocaleProvider";
 import { findDeck } from "../decks";
 import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "../notice";
 import { deckMeta, missingDeckMeta } from "../seo";
@@ -25,6 +26,7 @@ function initialDraft(deckNo: string): Draft {
 }
 
 export function DeckDetail({ deck }: { deck: PublicDeck }) {
+  const language = useUiLanguage();
   const code = visibleDeckCode(deck);
   const [notice, setNotice] = useState("");
   const [draft, setDraft] = useState<Draft>(() => initialDraft(deck.deck_no));
@@ -73,7 +75,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
       <h1 className="break-words text-3xl font-bold">DECK No.{deck.deck_no}</h1>
       <p className="mt-2 text-sm">{deck.verification_label}</p>
       <h2 className="mt-5 text-sm font-bold">대표 포켓몬</h2>
-      <p className="mt-1 break-words">{featuredLabel(deck)}</p>
+      <p className="mt-1 break-words">{featuredLabel(deck, language)}</p>
       <p className="mt-3 text-sm text-ink/70">상품 장수 {deck.total_cards}장</p>
       {deck.summary_ko ? <p className="mt-4 break-words text-sm leading-6">{deck.summary_ko}</p> : null}
 
@@ -127,7 +129,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
                       </span>
                     )}
                     <div className="min-w-0">
-                      <p className="break-words font-bold">{cardTitle(card)}</p>
+                      <p className="break-words font-bold">{cardTitle(card, language)}</p>
                       <p className="mt-1 break-all text-sm text-ink/70">
                         {card.collection_no ? card.collection_no : "컬렉션 번호 준비 중"}
                       </p>

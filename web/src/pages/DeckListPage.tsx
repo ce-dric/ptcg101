@@ -1,7 +1,9 @@
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
+import { useUiLanguage } from "../LocaleProvider";
 import { decks } from "../decks";
+import { displayCardName } from "../locale";
 import { filterDeckList, listImageSrc, presentMainCards, presentTypes } from "../listFilters";
 import { confirmedNames } from "../search";
 import { homeMeta } from "../seo";
@@ -24,8 +26,11 @@ const chipClass = (selected: boolean) =>
   }`;
 
 export function DeckListItem({ deck }: { deck: PublicDeck }) {
+  const language = useUiLanguage();
   const image = listImageSrc(deck);
-  const names = confirmedNames(deck);
+  const names = confirmedNames(deck)
+    .map((name) => displayCardName(name, language))
+    .filter((name) => name !== "준비 중");
   const name = names.length > 0 ? names.slice(0, 2).join(", ") : "대표 포켓몬 준비 중";
   const alt = names.length > 0 ? names.slice(0, 2).join(", ") : "준비 중";
   return (

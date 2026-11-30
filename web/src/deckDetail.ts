@@ -1,3 +1,5 @@
+import { displayCardName } from "./locale";
+import type { UiLanguage } from "./locale";
 import { cardPageUrl, isPageLink, koreanImage } from "./search";
 import type { CategoryCounts, PublicCard, PublicDeck } from "./types";
 
@@ -21,17 +23,20 @@ export function displayCardImage(
   if (!ALLOWED_IMAGE_PERMISSIONS.has(card.image_permission)) return null;
   const url = koreanImage(card.image_url);
   if (!url) return null;
-  const name = card.name_ko?.trim();
-  return { url, alt: name || "준비 중" };
+  return { url, alt: displayCardName(card.name_ko, "ko") };
 }
 
-export function cardTitle(card: Pick<PublicCard, "name_ko" | "quantity">): string {
-  const name = card.name_ko?.trim() || "준비 중";
-  return `${name} ×${card.quantity}`;
+export function cardTitle(
+  card: Pick<PublicCard, "name_ko" | "quantity">,
+  language: UiLanguage = "ko",
+): string {
+  return `${displayCardName(card.name_ko, language)} ×${card.quantity}`;
 }
 
-export function featuredLabel(deck: Pick<PublicDeck, "featured_pokemon">): string {
-  const names = deck.featured_pokemon.map((name) => name.trim()).filter((name) => name.length > 0);
+export function featuredLabel(deck: Pick<PublicDeck, "featured_pokemon">, language: UiLanguage = "ko"): string {
+  const names = deck.featured_pokemon
+    .map((name) => displayCardName(name, language))
+    .filter((name) => name !== "준비 중");
   return names.length > 0 ? names.join(", ") : "준비 중";
 }
 

@@ -1,6 +1,5 @@
+import { displayCardName } from "./locale";
 import type { PublicCard, PublicDeck } from "./types";
-
-const FOREIGN = /[\u3040-\u30ff\uff66-\uff9d\u4e00-\u9fff]/;
 
 export type DeckDiff = {
   card_id: string;
@@ -10,9 +9,7 @@ export type DeckDiff = {
 };
 
 export function cardLabel(card: PublicCard): string {
-  const name = card.name_ko?.trim() ?? "";
-  if (!name || FOREIGN.test(name)) return "준비 중";
-  return name;
+  return displayCardName(card.name_ko, "ko");
 }
 
 export function diffDecks(left: PublicDeck, right: PublicDeck): DeckDiff[] {
