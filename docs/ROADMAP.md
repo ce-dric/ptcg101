@@ -1,6 +1,6 @@
 # PTCG101 로드맵
 
-최종 갱신: 2026-11-30. 기준 커밋은 main `fe0cebc`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
+최종 갱신: 2026-11-30. 기준 커밋은 main `3b3dd1e`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
 
 원칙은 [docs/principles.md](principles.md)다. 화면에 나오는 카드명과 카드 이미지는 한국판만 쓴다. 일본 공식 사이트는 덱 번호, 구성, 장수, 컬렉션 번호의 출처다. `jp_source`는 출처 링크이고 카드 이미지가 아니다. 검증 전 값은 `pending`이다. 019 시안 덱 코드와 분류 장수 22/19/19는 확정값이 아니다. 이미지 이용을 확인하기 전에는 `image_url`을 저장하지 않는다.
 
@@ -11,7 +11,7 @@
 | 1 | No.001~100 일본 데이터 수집 | 완료 | [#2](https://github.com/ce-dric/ptcg101/issues/2), [PR #16](https://github.com/ce-dric/ptcg101/pull/16). 100개 덱 모두 60장. 번호 근거는 [#37](https://github.com/ce-dric/ptcg101/issues/37), [PR #41](https://github.com/ce-dric/ptcg101/pull/41). face 11, id-rule 865, none 16. id-rule은 검증 완료로 올리지 않음 |
 | 2 | No.101 별도 자료 확보·검증 | 완료(미확인) | [#7](https://github.com/ce-dric/ptcg101/issues/7), [PR #19](https://github.com/ce-dric/ptcg101/pull/19). 공개 자료의 번호가 서로 달라 `source_missing`. 구성을 확정값으로 넣지 않음 |
 | 3 | 전체 60장 검증 | 완료 | [#6](https://github.com/ce-dric/ptcg101/issues/6), [PR #22](https://github.com/ce-dric/ptcg101/pull/22). 100개 덱 모두 60장. 한일 구성 차이는 확인 전. 상태는 `pending` |
-| 4 | 한국판 카드명·번호 매핑 | 완료 | [#5](https://github.com/ce-dric/ptcg101/issues/5), [PR #51](https://github.com/ce-dric/ptcg101/pull/51). 그림 거리가 60을 넘는 24장은 이름을 비웠고, 근거 있는 기본 에너지 Alumi 5장은 넣었다. 한국어 이름 761장. 이미지 URL 없음. 분류는 포켓몬 743, 트레이너스 5, 에너지 16, 미분류 128 |
+| 4 | 한국판 카드명·번호 매핑 | 완료 | [#5](https://github.com/ce-dric/ptcg101/issues/5), [PR #51](https://github.com/ce-dric/ptcg101/pull/51), 그림 거리 재확인 [PR #76](https://github.com/ce-dric/ptcg101/pull/76). 거리가 60을 넘는 24장은 이름을 비웠고, 근거 있는 기본 에너지 Alumi 5장은 넣었다. 한국어 이름 761장. 이미지 URL 없음. 분류는 포켓몬 743, 트레이너스 5, 에너지 16, 미분류 128 |
 | 5 | 한국판 이미지 확보·이용 조건 확인 | 막힘 | 미확보 목록은 [#15](https://github.com/ce-dric/ptcg101/issues/15), [PR #18](https://github.com/ce-dric/ptcg101/pull/18). 892장 모두 URL 없음. 준비 중 표시는 [PR #39](https://github.com/ce-dric/ptcg101/pull/39), [PR #45](https://github.com/ce-dric/ptcg101/pull/45). 이용 허락 문의와 이미지 확보는 사용자 결정 |
 | 6 | 한국 덱 코드 생성·조회 검증 | 막힘 | [#4](https://github.com/ce-dric/ptcg101/issues/4), [PR #21](https://github.com/ce-dric/ptcg101/pull/21). 발급은 공식 서버 수동. 시안 코드는 구성 미확인이라 데이터에 없음. 남은 수동 발급은 사용자 작업 |
 | 7 | 덱 번호·포켓몬 이름 검색 | 완료 | [#43](https://github.com/ce-dric/ptcg101/issues/43), [PR #49](https://github.com/ce-dric/ptcg101/pull/49). 타입·주요 카드는 [#33](https://github.com/ce-dric/ptcg101/issues/33), [PR #50](https://github.com/ce-dric/ptcg101/pull/50) |
