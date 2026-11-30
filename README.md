@@ -35,6 +35,8 @@ No.001~100 일본 공식 덱 구성은 `python scripts/collect_jp_decks.py`로 �
 
 덱 운영 초안 10개는 [data/guides/README.md](data/guides/README.md)에 있다. 일본 공식 문장을 옮기지 않았고, 한국판 카드명이 없으면 미매핑으로 적는다.
 
+검증 리포트는 [docs/verification-report.md](docs/verification-report.md)이다. 화면용 파일은 `web/data/decks.json`, `web/data/decks.csv`다. `python scripts/validate_dataset.py`가 다시 만든다.
+
 ## 스크립트
 
 - `scripts/collect_jp_decks.py`
