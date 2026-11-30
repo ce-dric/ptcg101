@@ -1,0 +1,52 @@
+name: 카드 사진 제보
+description: 한국판 카드 실물 사진을 제보합니다. 일본판 이미지는 받지 않습니다.
+title: "[이미지 제보] "
+labels: ["area:data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        한국판 카드의 실물 사진만 받습니다.
+        일본판 카드 이미지, 일본판을 번역하거나 합성한 그림, 일본 공식 사이트의 화면 캡처는 제보 대상이 아닙니다.
+        사진은 카드 번호와 그림이 맞는지 확인한 뒤, 허락된 범위에서만 씁니다.
+  - type: input
+    id: card_no
+    attributes:
+      label: 카드 번호
+      description: 컬렉션 번호나 카드 ID. 예시는 562/742, MC-562 입니다.
+      placeholder: MC-562
+    validations:
+      required: true
+  - type: textarea
+    id: photo
+    attributes:
+      label: 사진
+      description: 한국판 실물 사진을 이 칸에 첨부하거나, 사진을 볼 수 있는 위치를 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: photographer
+    attributes:
+      label: 촬영자
+      description: 사진을 찍은 사람입니다. 본인이 아니면 촬영자에게 허락을 받았는지 적어 주세요.
+      placeholder: 홍길동
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: 이용 허락
+      description: 동의해야 제보를 검토합니다.
+      options:
+        - label: 이 사진을 PTCG101에 한국판 카드 이미지로 공개하는 이용 허락을 확인했습니다.
+          required: true
+        - label: 일본판 이미지가 아니라는 점을 확인했습니다.
+          required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 출처
+      description: 촬영 일자, 국내 SNS 게시 주소, 또는 사진을 받은 경로를 적어 주세요.
+      placeholder: 2026-11-30 직접 촬영
+    validations:
+      required: true

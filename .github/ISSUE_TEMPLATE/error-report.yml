@@ -1,0 +1,47 @@
+name: 오류 제보
+description: 덱 구성, 한국판 카드명, 장수, 덱 코드가 잘못된 곳을 알립니다.
+title: "[오류] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        카드명과 카드 이미지는 한국판을 기준으로 확인합니다.
+        일본판 이미지나 일본판 카드명만으로 오류를 확정하지 않습니다. 한국 공식 카드 DB, 실물 카드, 한국 공식 덱 코드처럼 다시 볼 수 있는 출처를 함께 적어 주세요.
+  - type: input
+    id: deck_no
+    attributes:
+      label: 덱 번호
+      description: 예시는 019 입니다. 특정 덱과 관계없으면 비워 두세요.
+      placeholder: "019"
+    validations:
+      required: false
+  - type: input
+    id: card
+    attributes:
+      label: 카드
+      description: 카드 번호나 한국판 카드명.
+      placeholder: MC-562 / 해피너스 ex
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: 잘못된 내용
+      description: 화면이나 데이터에서 본 내용을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 올바른 내용
+      description: 한국판 기준으로 맞다고 보는 내용을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 출처
+      description: 한국 공식 카드 DB, 실물, 공식 덱 코드 주소 등. 일본판 페이지만 있으면 한국판과 다를 수 있어 검증 전으로 남깁니다.
+    validations:
+      required: true
