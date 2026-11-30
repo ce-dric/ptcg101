@@ -1,7 +1,9 @@
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import DocumentMeta from "../DocumentMeta";
 import { decks } from "../decks";
 import { confirmedNames, filterDecks, koreanImage } from "../search";
+import { homeMeta } from "../seo";
 import type { DeckKind } from "../types";
 
 const KINDS: { id: DeckKind; label: string }[] = [
@@ -37,6 +39,7 @@ export default function DeckListPage() {
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-6">
+      <DocumentMeta meta={homeMeta()} />
       <h1 className="text-xl font-bold">나의 첫 번째 덱을 찾아보세요.</h1>
       <p className="mt-2 text-sm text-ink/70">
         MEGA 스타트 덱 100 배틀컬렉션 No.001~101. 대표 포켓몬 이름이 없으면 준비 중으로 둡니다.

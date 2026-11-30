@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 배포 도메인이 정해지면 Sitemap 절대 주소를 넣습니다.
