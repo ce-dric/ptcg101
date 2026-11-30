@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { decks } from "../decks";
 import { confirmedNames, filterDecks, koreanImage } from "../search";
@@ -17,19 +17,22 @@ function readKind(value: string | null): DeckKind {
 
 export default function DeckListPage() {
   const [params, setParams] = useSearchParams();
-  const query = params.get("q") ?? "";
+  const [query, setQuery] = useState(params.get("q") ?? "");
   const kind = readKind(params.get("kind"));
   const shown = useMemo(() => filterDecks(decks, query, kind), [query, kind]);
 
-  function update(next: { q?: string; kind?: DeckKind }) {
+  function writeParams(nextQuery: string, nextKind: DeckKind) {
     const following = new URLSearchParams(params);
-    const q = next.q ?? query;
-    const nextKind = next.kind ?? kind;
-    if (q) following.set("q", q);
+    if (nextQuery) following.set("q", nextQuery);
     else following.delete("q");
     if (nextKind !== "all") following.set("kind", nextKind);
     else following.delete("kind");
     setParams(following, { replace: true });
+  }
+
+  function onQuery(value: string) {
+    setQuery(value);
+    writeParams(value, kind);
   }
 
   return (
@@ -46,7 +49,7 @@ export default function DeckListPage() {
         <input
           id="deck-query"
           value={query}
-          onChange={(event) => update({ q: event.target.value })}
+          onChange={(event) => onQuery(event.target.value)}
           inputMode="search"
           placeholder="예: 019"
           className="mt-2 w-full rounded-md border border-line bg-card px-3 py-3 text-base"
@@ -59,7 +62,7 @@ export default function DeckListPage() {
             key={item.id}
             type="button"
             aria-pressed={kind === item.id}
-            onClick={() => update({ kind: item.id })}
+            onClick={() => writeParams(query, item.id)}
             className={`shrink-0 rounded-full border px-3 py-2 text-sm ${
               kind === item.id
                 ? "border-stamp bg-stamp text-white"
