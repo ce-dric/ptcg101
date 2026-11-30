@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
@@ -341,12 +343,18 @@ def test_deck_code_generator_is_not_implemented() -> None:
 
 
 def test_no_card_image_files_are_committed() -> None:
+    # 공유용 글자 이미지 한 장만 허용한다. 카드 사진이 아니다.
+    text_og = Path("web/public/og/text.png")
+    text_og_sha256 = "84785390425bdbbd9e94b43a735223bd4d6d50b1eb0693d4f607020770248ede"
     suffixes = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif"}
+    skipped = {".git", ".venv", "node_modules", "dist"}
     images = [
         path.relative_to(ROOT)
         for path in ROOT.rglob("*")
         if path.is_file()
         and path.suffix.lower() in suffixes
-        and not any(part in {".git", ".venv"} for part in path.parts)
+        and not any(part in skipped for part in path.parts)
     ]
-    assert images == []
+    assert images == [text_og]
+    digest = hashlib.sha256((ROOT / text_og).read_bytes()).hexdigest()
+    assert digest == text_og_sha256
