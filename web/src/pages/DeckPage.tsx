@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import DocumentMeta from "../DocumentMeta";
 import {
   cardSource,
   cardTitle,
@@ -13,6 +14,7 @@ import {
 } from "../deckDetail";
 import { findDeck } from "../decks";
 import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "../notice";
+import { deckMeta, missingDeckMeta } from "../seo";
 import type { PublicDeck } from "../types";
 
 export function DeckDetail({ deck }: { deck: PublicDeck }) {
@@ -33,6 +35,7 @@ export function DeckDetail({ deck }: { deck: PublicDeck }) {
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-6">
+      <DocumentMeta meta={deckMeta(deck)} />
       <Link to="/" className="inline-flex min-h-11 items-center text-sm text-stamp">
         목록으로
       </Link>
@@ -163,6 +166,7 @@ export default function DeckPage() {
   if (!deck) {
     return (
       <main className="mx-auto max-w-5xl px-4 py-8">
+        <DocumentMeta meta={missingDeckMeta()} />
         <h1 className="text-xl font-bold">없는 덱입니다.</h1>
         <Link to="/" className="mt-4 inline-flex min-h-11 items-center text-sm text-stamp">
           목록으로

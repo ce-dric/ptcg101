@@ -14,6 +14,8 @@ React, TypeScript, Vite, Tailwind 목록 앱이다.
 - `name_ja`를 화면에 쓰지 않는다. 빌드는 `scripts/export_web_data.py`가 `ptcg101.public`으로 만든 JSON만 쓴다.
 - `web/data/decks.json`과 `web/data/decks.csv`는 `python scripts/validate_dataset.py`가 만든 No.001~100 스냅샷이다. 사이트 번들은 그 파일을 그대로 읽지 않고, 빌드 때 현재 `data/`와 No.101을 다시 합친다.
 - 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
+- 공유 미리보기의 글자 이미지는 `public/og/text.png`다. 카드 사진이 아니다. 한국판 카드 이미지가 없거나 일본판 주소면 이 글자 이미지를 쓴다.
+- `public/robots.txt`와 `public/sitemap.xml`은 배포 도메인이 없어서 절대 주소를 비워 둔다. canonical도 두지 않는다. 도메인이 정해지면 빌드에 `VITE_SITE_ORIGIN=https://호스트`를 준다.
 
 ```bash
 cd web

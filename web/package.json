@@ -8,7 +8,7 @@
     "prebuild": "python3 ../scripts/export_web_data.py",
     "pretest": "python3 ../scripts/export_web_data.py",
     "dev": "vite",
-    "build": "tsc -b && vite build && cp dist/index.html dist/404.html",
+    "build": "tsc -b && vite build && cp dist/index.html dist/404.html && node --experimental-strip-types scripts/write-head.ts",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "test": "vitest run"
   },
@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
