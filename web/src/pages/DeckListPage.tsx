@@ -29,7 +29,7 @@ export function DeckListItem({ deck }: { deck: PublicDeck }) {
   const name = names.length > 0 ? names.slice(0, 2).join(", ") : "대표 포켓몬 준비 중";
   const alt = names.length > 0 ? names.slice(0, 2).join(", ") : "준비 중";
   return (
-    <Link to={`/deck/${deck.deck_no}`} className="flex gap-3 rounded-md border border-line bg-card p-3">
+    <Link to={`/deck/${deck.deck_no}`} className="flex w-full min-w-0 gap-3 rounded-md border border-line bg-card p-3">
       {image ? (
         <img src={image} alt={alt} className="h-24 w-16 shrink-0 rounded-sm object-cover" />
       ) : (
@@ -79,7 +79,7 @@ export default function DeckListPage() {
   }
 
   return (
-    <main className="mx-auto max-w-5xl px-4 py-6">
+    <main className="mx-auto w-full min-w-0 max-w-5xl overflow-x-clip px-4 py-6">
       <DocumentMeta meta={homeMeta()} />
       <h1 className="text-xl font-bold">나의 첫 번째 덱을 찾아보세요.</h1>
       <p className="mt-2 text-sm text-ink/70">
@@ -103,7 +103,7 @@ export default function DeckListPage() {
         />
       </form>
 
-      <div className="mt-4 flex gap-2 overflow-x-auto p-1" role="group" aria-label="덱 종류">
+      <div className="mt-4 flex min-w-0 max-w-full gap-2 overflow-x-auto p-1" role="group" aria-label="덱 종류">
         {KINDS.map((item) => (
           <button
             key={item.id}
@@ -120,7 +120,7 @@ export default function DeckListPage() {
           </button>
         ))}
       </div>
-      <div className="mt-3 flex gap-2 overflow-x-auto p-1" role="group" aria-label="포켓몬 타입">
+      <div className="mt-3 flex min-w-0 max-w-full gap-2 overflow-x-auto p-1" role="group" aria-label="포켓몬 타입">
         <button type="button" aria-pressed={!type} onClick={() => writeParams({ type: null })} className={chipClass(!type)}>
           모든 타입
         </button>
@@ -136,7 +136,7 @@ export default function DeckListPage() {
           </button>
         ))}
       </div>
-      <div className="mt-3 flex gap-2 overflow-x-auto p-1" role="group" aria-label="주요 카드">
+      <div className="mt-3 flex min-w-0 max-w-full gap-2 overflow-x-auto p-1" role="group" aria-label="주요 카드">
         <button type="button" aria-pressed={!card} onClick={() => writeParams({ card: null })} className={chipClass(!card)}>
           모든 주요 카드
         </button>
@@ -162,9 +162,9 @@ export default function DeckListPage() {
           해당하는 덱이 없습니다. 한국판 카드명이 준비 중이면 번호로 찾아 주세요.
         </p>
       ) : (
-        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+        <ul className="mt-3 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2">
           {shown.map((deck) => (
-            <li key={deck.deck_no}>
+            <li key={deck.deck_no} className="min-w-0">
               <DeckListItem deck={deck} />
             </li>
           ))}
