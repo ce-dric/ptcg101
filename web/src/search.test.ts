@@ -1,0 +1,85 @@
+import { describe, expect, it } from "vitest";
+import { filterDecks, koreanImage, matchesKind, matchesQuery } from "./search";
+import type { PublicDeck } from "./types";
+
+function deck(partial: Partial<PublicDeck> & Pick<PublicDeck, "deck_no">): PublicDeck {
+  return {
+    series: "MC",
+    featured_pokemon: [],
+    total_cards: 60,
+    kr_deck_code: null,
+    jp_source: null,
+    verification_status: "pending",
+    verification_label: "검증 전",
+    category_counts: { 포켓몬: 0, 트레이너스: 0, 에너지: 0, 미분류: 60 },
+    cards: [],
+    summary_ko: null,
+    image_url: null,
+    image_status: "준비 중",
+    ...partial,
+  };
+}
+
+const decks = [
+  deck({ deck_no: "001" }),
+  deck({
+    deck_no: "019",
+    featured_pokemon: ["해피너스 ex"],
+    cards: [
+      {
+        card_id: "MC-562",
+        collection_no: "562/742",
+        name_ko: "해피너스 ex",
+        name_status: null,
+        category: "포켓몬",
+        quantity: 1,
+        image_url: null,
+        image_status: "준비 중",
+        image_source: null,
+        image_permission: "pending",
+      },
+    ],
+  }),
+  deck({
+    deck_no: "020",
+    featured_pokemon: ["메가루카리오 ex"],
+  }),
+  deck({
+    deck_no: "101",
+    verification_status: "source_missing",
+    verification_label: "미확인",
+    summary_ko: "구성은 확인되지 않았습니다.",
+  }),
+];
+
+describe("matchesQuery", () => {
+  it("finds a deck by the printed number", () => {
+    expect(filterDecks(decks, "019", "all").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "19", "all").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "101", "all").map((item) => item.deck_no)).toEqual(["101"]);
+  });
+
+  it("finds a deck by a Korean name and ignores an unmapped name", () => {
+    expect(matchesQuery(decks[0], "해피너스")).toBe(false);
+    expect(filterDecks(decks, "해피너스", "all").map((item) => item.deck_no)).toEqual(["019"]);
+  });
+});
+
+describe("matchesKind", () => {
+  it("separates pokemon ex from mega evolution ex by Korean names", () => {
+    expect(filterDecks(decks, "", "ex").map((item) => item.deck_no)).toEqual(["019"]);
+    expect(filterDecks(decks, "", "mega").map((item) => item.deck_no)).toEqual(["020"]);
+    expect(matchesKind(decks[0], "ex")).toBe(false);
+  });
+});
+
+describe("koreanImage", () => {
+  it("drops Japanese card image hosts", () => {
+    expect(koreanImage(null)).toBeNull();
+    expect(koreanImage("https://www.pokemon-card.com/assets/images/card.png")).toBeNull();
+    expect(koreanImage("https://pokecahack.com/wp-content/uploads/mc.png")).toBeNull();
+    expect(koreanImage("https://pokemoncard.co.kr/example/card.png")).toBe(
+      "https://pokemoncard.co.kr/example/card.png",
+    );
+  });
+});

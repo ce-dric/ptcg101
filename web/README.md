@@ -1,13 +1,23 @@
 # web
 
-React, TypeScript, Vite, Tailwind 앱은 이슈 #8에서 만든다.
+React, TypeScript, Vite, Tailwind 목록 앱이다.
 
-- 검색은 덱 번호와 대표 포켓몬의 한국어 이름이다.
-- 목록 필터는 전체 덱, 포켓몬 ex, 메가진화 ex, 포켓몬 타입, 주요 카드다.
-- 목록은 한국판 대표 카드 이미지를 쓴다. 이미지가 없으면 '준비 중'이다.
+- 검색은 덱 번호와 대표 포켓몬의 한국어 이름이다. 카드의 한국판 이름으로도 찾는다.
+- 목록 필터는 전체 덱, 포켓몬 ex, 메가진화 ex다. 한국판 이름이 없으면 ex 필터에 걸리지 않는다.
+- 포켓몬 타입 필터는 저장 데이터에 타입이 없어 두지 않았다. 이름을 추측해 나누지 않는다.
+- 목록의 대표 이미지가 없으면 '준비 중'이다. 일본판 이미지 호스트는 그리지 않는다.
 - 슬로건은 '포켓몬 카드 게임의 시작', 영문은 Your First Deck, Your First Battle. 메인 문구는 '나의 첫 번째 덱을 찾아보세요.'
-- 상세 화면은 DECK No.xxx, 대표 포켓몬, 포켓몬·트레이너스·에너지 장수 요약, 60장(카드명 ×n), 검증된 한국 덱 코드 복사, 한국 공식 덱메이커·카드 정보·일본 공식 덱 정보 링크, 주요 카드와 운영 방법이다.
+- No.101은 미확인이다. 카드 목록을 비우고 준비 중으로 보여 준다.
+- 덱 화면은 번호, 확인된 한국판 이름, 분류별 장수, 출처 링크를 보여 준다. 60장 전체 목록과 덱 코드 복사는 이슈 #9다.
 - 일본 공식 링크는 출처 연결만 한다. 일본판 카드 이미지를 보여 주지 않는다.
-- `name_ja`를 화면에 쓰지 않는다. 카드 데이터는 `ptcg101.public.to_public_dataset` 결과만 렌더한다.
-- 데이터가 없어도 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
-- 화면이 읽을 파일은 `web/data/decks.json`과 `web/data/decks.csv`다. `python scripts/validate_dataset.py`가 만든다. 일본어 카드명은 없다.
+- `name_ja`를 화면에 쓰지 않는다. 빌드는 `scripts/export_web_data.py`가 `ptcg101.public`으로 만든 JSON만 쓴다.
+- `web/data/decks.json`과 `web/data/decks.csv`는 `python scripts/validate_dataset.py`가 만든 No.001~100 스냅샷이다. 사이트 번들은 그 파일을 그대로 읽지 않고, 빌드 때 현재 `data/`와 No.101을 다시 합친다.
+- 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
+
+```bash
+cd web
+npm install
+npm test
+npm run build
+npm run dev
+```
