@@ -10,14 +10,14 @@
 | --- | --- | --- | --- |
 | 1 | No.001~100 일본 데이터 수집 | 완료 | [#2](https://github.com/ce-dric/ptcg101/issues/2), [PR #16](https://github.com/ce-dric/ptcg101/pull/16). 100개 덱 모두 60장. 컬렉션 번호 근거는 [#37](https://github.com/ce-dric/ptcg101/issues/37) |
 | 2 | No.101 별도 자료 확보·검증 | 완료(미확인) | [#7](https://github.com/ce-dric/ptcg101/issues/7), [PR #19](https://github.com/ce-dric/ptcg101/pull/19). 공개 자료의 번호가 서로 달라 `source_missing`. 구성을 확정값으로 넣지 않음 |
-| 3 | 전체 60장 검증 | 완료 | [#6](https://github.com/ce-dric/ptcg101/issues/6), [PR #22](https://github.com/ce-dric/ptcg101/pull/22). 100개 덱 모두 60장. 한일 구성 차이는 한국판 덱 목록이 없어 확인 전으로 남김 |
+| 3 | 전체 60장 검증 | 완료 | [#6](https://github.com/ce-dric/ptcg101/issues/6), [PR #22](https://github.com/ce-dric/ptcg101/pull/22). 100개 덱 모두 60장. 한일 구성 차이는 한국판 덱 목록이 없어 확인 전. 화면용 파일의 한국판 카드명 수가 0으로 남은 것은 후속 이슈 |
 | 4 | 한국판 카드명·번호 매핑 | 진행 중 | No.019는 [#3](https://github.com/ce-dric/ptcg101/issues/3), [PR #23](https://github.com/ce-dric/ptcg101/pull/23). 이름 16장, 이미지 URL 없음. 전체 덱은 [#5](https://github.com/ce-dric/ptcg101/issues/5). 남은 분류는 [#38](https://github.com/ce-dric/ptcg101/issues/38) |
-| 5 | 한국판 이미지 확보·이용 조건 확인 | 진행 중 | 미확보 목록은 [#15](https://github.com/ce-dric/ptcg101/issues/15), [PR #18](https://github.com/ce-dric/ptcg101/pull/18). 892장 모두 이미지 없음. 이용 허락 확정은 사용자 결정. 허락 전 URL은 저장하지 않음 |
+| 5 | 한국판 이미지 확보·이용 조건 확인 | 막힘 | 미확보 목록은 [#15](https://github.com/ce-dric/ptcg101/issues/15), [PR #18](https://github.com/ce-dric/ptcg101/pull/18). 892장 모두 URL 없음. 준비 중 표시는 [#8](https://github.com/ce-dric/ptcg101/issues/8), [#9](https://github.com/ce-dric/ptcg101/issues/9). 이용 허락 문의와 이미지 확보는 사용자 결정 |
 | 6 | 한국 덱 코드 생성·조회 검증 | 막힘 | [#4](https://github.com/ce-dric/ptcg101/issues/4), [PR #21](https://github.com/ce-dric/ptcg101/pull/21). 발급은 공식 서버 수동. 시안 코드는 구성 미확인이라 데이터에 없음. 남은 수동 발급은 사용자 작업 |
-| 7 | 덱 번호·포켓몬 이름 검색 | 할 일 | [#8](https://github.com/ce-dric/ptcg101/issues/8). 필터는 [#33](https://github.com/ce-dric/ptcg101/issues/33) |
-| 8 | 모바일 상세 페이지 | 할 일 | [#9](https://github.com/ce-dric/ptcg101/issues/9). 검증은 [#36](https://github.com/ce-dric/ptcg101/issues/36). 접근성은 [#34](https://github.com/ce-dric/ptcg101/issues/34) |
+| 7 | 덱 번호·포켓몬 이름 검색 | 진행 중 | [#8](https://github.com/ce-dric/ptcg101/issues/8). 필터는 [#33](https://github.com/ce-dric/ptcg101/issues/33) |
+| 8 | 모바일 상세 페이지 | 진행 중 | [#9](https://github.com/ce-dric/ptcg101/issues/9)는 [#8](https://github.com/ce-dric/ptcg101/issues/8) 머지 뒤에 착수. 검증은 [#36](https://github.com/ce-dric/ptcg101/issues/36). 접근성은 [#34](https://github.com/ce-dric/ptcg101/issues/34) |
 | 9 | GitHub 데이터셋 공개 | 진행 중 | JSON은 main에 있음. 체크리스트는 [#35](https://github.com/ce-dric/ptcg101/issues/35). 저장소 public 전환은 사용자 결정 |
-| 10 | 웹사이트 배포 | 할 일 | [#11](https://github.com/ce-dric/ptcg101/issues/11). 도메인은 사용자 결정. CI는 아직 없음 |
+| 10 | 웹사이트 배포 | 막힘 | CI 준비는 [#11](https://github.com/ce-dric/ptcg101/issues/11). 배포 도메인은 사용자 결정이라 실제 배포는 여기서 막혀 있다 |
 
 스키마와 원칙은 [#1](https://github.com/ce-dric/ptcg101/issues/1), [PR #17](https://github.com/ce-dric/ptcg101/pull/17). 운영 초안 10개는 [#14](https://github.com/ce-dric/ptcg101/issues/14), [PR #20](https://github.com/ce-dric/ptcg101/pull/20). 카드명은 미매핑이고 일본어 카드명을 본문에 넣지 않았다.
 
