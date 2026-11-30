@@ -1,6 +1,6 @@
 # PTCG101 로드맵
 
-최종 갱신: 2026-11-30. 기준 커밋은 main `6f694a0`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
+최종 갱신: 2026-11-30. 기준 커밋은 main `28ec8a8`. 10개 항목의 점검 결과는 [qa.md](qa.md)다.
 
 원칙은 [docs/principles.md](principles.md)다. 화면에 나오는 카드명과 카드 이미지는 한국판만 쓴다. 일본 공식 사이트는 덱 번호, 구성, 장수, 컬렉션 번호의 출처다. `jp_source`는 출처 링크이고 카드 이미지가 아니다. 검증 전 값은 `pending`이다. 019 시안 덱 코드와 분류 장수 22/19/19는 확정값이 아니다. 이미지 이용을 확인하기 전에는 `image_url`을 저장하지 않는다.
 
@@ -23,13 +23,13 @@
 
 ## 열린 일
 
-[PR #68](https://github.com/ce-dric/ptcg101/pull/68)이 입문 안내(#30)를 만든다. 한국 공식 덱메이커와 카드 정보 링크만 쓴다. [PR #64](https://github.com/ce-dric/ptcg101/pull/64)는 닫혔다. #27은 [PR #63](https://github.com/ce-dric/ptcg101/pull/63)이 맡았다. [PR #44](https://github.com/ce-dric/ptcg101/pull/44)도 닫혔다.
+[PR #70](https://github.com/ce-dric/ptcg101/pull/70)이 다른 시리즈 확장 지점(#31)을 문서만으로 적는다. 새 제품 데이터는 넣지 않는다. 입문 안내는 [PR #68](https://github.com/ce-dric/ptcg101/pull/68)로 머지되었다. [PR #64](https://github.com/ce-dric/ptcg101/pull/64)와 [PR #44](https://github.com/ce-dric/ptcg101/pull/44)는 닫혔다.
 
 ## 우선순위
 
 - `priority:high`: #5, #9, #10, #35, #36, #38, #43, #59는 머지됨.
 - `priority:normal`: #12, #13, #14, #33, #34는 머지됨.
-- `priority:low`: #25 [PR #61](https://github.com/ce-dric/ptcg101/pull/61), #26 [PR #62](https://github.com/ce-dric/ptcg101/pull/62), #27 [PR #63](https://github.com/ce-dric/ptcg101/pull/63), #28 [PR #65](https://github.com/ce-dric/ptcg101/pull/65), #29 [PR #66](https://github.com/ce-dric/ptcg101/pull/66)는 머지됨. 남은 일은 #30 입문 가이드, #31 다른 시리즈, #32 다국어 UI.
+- `priority:low`: #25 [PR #61](https://github.com/ce-dric/ptcg101/pull/61), #26 [PR #62](https://github.com/ce-dric/ptcg101/pull/62), #27 [PR #63](https://github.com/ce-dric/ptcg101/pull/63), #28 [PR #65](https://github.com/ce-dric/ptcg101/pull/65), #29 [PR #66](https://github.com/ce-dric/ptcg101/pull/66), #30 [PR #68](https://github.com/ce-dric/ptcg101/pull/68)는 머지됨. 남은 일은 #31 다른 시리즈, #32 다국어 UI.
 
 제목에 `대기:`가 있으면 의존 이슈가 머지되기 전에 집지 않는다. 지금 열린 이슈에는 그 접두가 없다. high와 normal은 남아 있지 않다.
 
