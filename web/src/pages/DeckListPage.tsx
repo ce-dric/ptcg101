@@ -89,6 +89,10 @@ export default function DeckListPage() {
         <Link to="/compare" className="underline">
           두 덱 비교
         </Link>
+        <span aria-hidden="true"> · </span>
+        <Link to="/cards" className="underline">
+          카드 이름으로 덱 찾기
+        </Link>
       </p>
 
       <form className="mt-5" role="search" onSubmit={(event) => event.preventDefault()}>
