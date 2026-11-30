@@ -43,6 +43,48 @@ export function recordedQuantity(deck: Pick<PublicDeck, "cards">): number {
   return deck.cards.reduce((sum, card) => sum + card.quantity, 0);
 }
 
+export type CardSource =
+  | { kind: "link"; href: string; label: string }
+  | { kind: "text"; text: string };
+
+function pageHost(url: string): string | null {
+  try {
+    return new URL(url).hostname.toLowerCase();
+  } catch {
+    return null;
+  }
+}
+
+function matchesHost(host: string, domain: string): boolean {
+  return host === domain || host.endsWith(`.${domain}`);
+}
+
+export function cardSource(source: string | null): CardSource {
+  const raw = source?.trim() ?? "";
+  if (!raw || /[\u3040-\u30ff]/.test(raw)) return { kind: "text", text: "출처 준비 중" };
+  const page = cardPageUrl(raw);
+  if (page) {
+    const host = pageHost(page);
+    if (!host) return { kind: "text", text: "출처 준비 중" };
+    if (matchesHost(host, "pokemoncard.co.kr") || matchesHost(host, "pokemonkorea.co.kr")) {
+      return { kind: "link", href: page, label: "한국 공식 카드 정보" };
+    }
+    if (matchesHost(host, "pokemon-card.com")) {
+      return { kind: "link", href: page, label: "일본 공식 페이지" };
+    }
+    if (koreanImage(page)) return { kind: "link", href: page, label: "출처" };
+    return { kind: "text", text: "출처 준비 중" };
+  }
+  if (/^https?:\/\//i.test(raw)) {
+    const host = pageHost(raw);
+    if (host && (matchesHost(host, "pokemon-card.com") || matchesHost(host, "pokecahack.com"))) {
+      return { kind: "text", text: "일본판 이미지는 쓰지 않습니다" };
+    }
+    return { kind: "text", text: "출처 준비 중" };
+  }
+  return { kind: "text", text: raw };
+}
+
 export function koreanCardPage(url: string | null): string | null {
   const page = cardPageUrl(url);
   if (!page) return null;
