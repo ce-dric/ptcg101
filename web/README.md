@@ -8,7 +8,7 @@ React, TypeScript, Vite, Tailwind 목록 앱이다.
 - 목록의 대표 이미지가 없으면 '준비 중'이다. 일본판 이미지 호스트는 그리지 않는다.
 - 슬로건은 '포켓몬 카드 게임의 시작', 영문은 Your First Deck, Your First Battle. 메인 문구는 '나의 첫 번째 덱을 찾아보세요.'
 - No.101은 미확인이다. 카드 목록을 비우고 준비 중으로 보여 준다.
-- 덱 화면은 번호, 확인된 한국판 이름, 분류별 장수, 출처 링크를 보여 준다. 60장 전체 목록과 덱 코드 복사는 이슈 #9다.
+- 덱 화면은 DECK No., 한국어 대표 포켓몬, 데이터로 합산한 분류 장수, 기록된 카드의 이름 ×장수와 컬렉션 번호를 보여 준다. 덱 코드 복사는 verification_status가 verified이고 코드가 있을 때만 한다.
 - 일본 공식 링크는 출처 연결만 한다. 일본판 카드 이미지를 보여 주지 않는다.
 - `name_ja`를 화면에 쓰지 않는다. 빌드는 `scripts/export_web_data.py`가 `ptcg101.public`으로 만든 JSON만 쓴다.
 - `web/data/decks.json`과 `web/data/decks.csv`는 `python scripts/validate_dataset.py`가 만든 No.001~100 스냅샷이다. 사이트 번들은 그 파일을 그대로 읽지 않고, 빌드 때 현재 `data/`와 No.101을 다시 합친다.

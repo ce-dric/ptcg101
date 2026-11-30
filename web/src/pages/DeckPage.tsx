@@ -1,8 +1,141 @@
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import {
+  cardTitle,
+  cardsByCategory,
+  countEntries,
+  deckLinks,
+  displayCardImage,
+  featuredLabel,
+  koreanCardPage,
+  recordedQuantity,
+  visibleDeckCode,
+} from "../deckDetail";
 import { findDeck } from "../decks";
-import { cardPageUrl, isPageLink, koreanImage } from "../search";
+import type { PublicDeck } from "../types";
 
-const COUNT_LABELS = ["포켓몬", "트레이너스", "에너지", "미분류"] as const;
+export function DeckDetail({ deck }: { deck: PublicDeck }) {
+  const code = visibleDeckCode(deck);
+  const [notice, setNotice] = useState("");
+  const recorded = recordedQuantity(deck);
+  const groups = cardsByCategory(deck);
+
+  async function copyCode() {
+    if (!code) return;
+    try {
+      await navigator.clipboard.writeText(code);
+      setNotice("복사했습니다.");
+    } catch {
+      setNotice("복사하지 못했습니다. 코드를 길게 눌러 선택해 주세요.");
+    }
+  }
+
+  return (
+    <main className="mx-auto max-w-5xl px-4 py-6">
+      <Link to="/" className="inline-flex min-h-11 items-center text-sm text-stamp">
+        목록으로
+      </Link>
+      <p className="mt-4 text-sm text-ink/60">{deck.series}</p>
+      <h1 className="break-words text-3xl font-bold">DECK No.{deck.deck_no}</h1>
+      <p className="mt-2 text-sm">{deck.verification_label}</p>
+      <h2 className="mt-5 text-sm font-bold">대표 포켓몬</h2>
+      <p className="mt-1 break-words">{featuredLabel(deck)}</p>
+      <p className="mt-3 text-sm text-ink/70">상품 장수 {deck.total_cards}장</p>
+      {deck.summary_ko ? <p className="mt-4 break-words text-sm leading-6">{deck.summary_ko}</p> : null}
+
+      <h2 className="mt-6 text-sm font-bold">분류별 장수</h2>
+      <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
+        {countEntries(deck.category_counts).map((item) => (
+          <li key={item.label} className="min-w-0 rounded-md border border-line bg-card px-3 py-2">
+            <span className="block text-xs text-ink/60">{item.label}</span>
+            <span className="font-bold">{item.count}장</span>
+          </li>
+        ))}
+      </ul>
+
+      <h2 className="mt-6 text-sm font-bold">카드 {deck.total_cards}장</h2>
+      <p className="mt-1 text-sm text-ink/70">기록된 카드 {recorded}장</p>
+      {groups.length === 0 ? (
+        <p className="mt-3 text-sm">카드 목록은 준비 중입니다.</p>
+      ) : (
+        groups.map((group) => (
+          <section key={group.category} className="mt-4">
+            <h3 className="text-sm font-bold">{group.category}</h3>
+            <ul className="mt-2 space-y-2">
+              {group.cards.map((card) => {
+                const image = displayCardImage(card);
+                const page = koreanCardPage(card.image_source);
+                return (
+                  <li
+                    key={card.card_id}
+                    className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-3 rounded-md border border-line bg-card p-3"
+                  >
+                    {image ? (
+                      <img
+                        src={image.url}
+                        alt={image.alt}
+                        width={56}
+                        height={78}
+                        className="h-[4.875rem] w-14 rounded-sm object-cover"
+                      />
+                    ) : (
+                      <span className="flex h-[4.875rem] w-14 items-center justify-center rounded-sm border border-dashed border-line text-center text-xs">
+                        준비 중
+                      </span>
+                    )}
+                    <div className="min-w-0">
+                      <p className="break-words font-bold">{cardTitle(card)}</p>
+                      <p className="mt-1 break-all text-sm text-ink/70">
+                        {card.collection_no ? card.collection_no : "컬렉션 번호 준비 중"}
+                      </p>
+                      {page ? (
+                        <a className="mt-1 inline-flex min-h-11 items-center text-sm text-stamp underline" href={page}>
+                          카드 정보
+                        </a>
+                      ) : null}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ))
+      )}
+
+      <h2 className="mt-6 text-sm font-bold">한국 덱 코드</h2>
+      {code ? (
+        <div className="mt-2">
+          <p className="break-all rounded-md border border-line bg-card px-3 py-3 font-mono text-base">{code}</p>
+          <button
+            type="button"
+            className="mt-2 min-h-11 w-full rounded-md bg-stamp px-3 text-sm font-bold text-white"
+            onClick={() => void copyCode()}
+          >
+            덱 코드 복사
+          </button>
+          {notice ? (
+            <p className="mt-2 text-sm" role="status">
+              {notice}
+            </p>
+          ) : null}
+        </div>
+      ) : (
+        <p className="mt-2 text-sm">{deck.verification_label || "검증 전"}</p>
+      )}
+
+      <h2 className="mt-6 text-sm font-bold">공식 정보</h2>
+      <ul className="mt-2 space-y-1 text-sm">
+        {deckLinks(deck).map((link) => (
+          <li key={link.href}>
+            <a className="inline-flex min-h-11 items-center break-all text-stamp underline" href={link.href}>
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </main>
+  );
+}
 
 export default function DeckPage() {
   const params = useParams();
@@ -11,101 +144,11 @@ export default function DeckPage() {
     return (
       <main className="mx-auto max-w-5xl px-4 py-8">
         <h1 className="text-xl font-bold">없는 덱입니다.</h1>
-        <Link to="/" className="mt-4 inline-block text-sm text-stamp">
+        <Link to="/" className="mt-4 inline-flex min-h-11 items-center text-sm text-stamp">
           목록으로
         </Link>
       </main>
     );
   }
-
-  const image = koreanImage(deck.image_url);
-  const namedCards = deck.cards.filter((card) => card.name_ko);
-  const pendingQuantity =
-    deck.cards.reduce((sum, card) => sum + card.quantity, 0) -
-    namedCards.reduce((sum, card) => sum + card.quantity, 0);
-  const names =
-    deck.featured_pokemon.length > 0
-      ? deck.featured_pokemon.join(", ")
-      : namedCards.length > 0
-        ? namedCards
-            .slice(0, 2)
-            .map((card) => card.name_ko)
-            .join(", ")
-        : "준비 중";
-
-  return (
-    <main className="mx-auto max-w-5xl px-4 py-6">
-      <Link to="/" className="text-sm text-stamp">
-        목록으로
-      </Link>
-      <p className="mt-4 text-sm text-ink/60">{deck.series}</p>
-      <h1 className="text-3xl font-bold">DECK No.{deck.deck_no}</h1>
-      <p className="mt-2 text-sm">{deck.verification_label}</p>
-      <div className="mt-5 flex gap-4">
-        {image ? (
-          <img src={image} alt="" className="h-36 w-24 rounded-sm object-cover" />
-        ) : (
-          <span className="flex h-36 w-24 items-center justify-center rounded-sm border border-dashed border-line text-center text-sm">
-            준비 중
-          </span>
-        )}
-        <div>
-          <h2 className="text-sm font-bold">대표 포켓몬</h2>
-          <p className="mt-1">{names}</p>
-          <p className="mt-3 text-sm text-ink/70">상품 장수 {deck.total_cards}장</p>
-        </div>
-      </div>
-      {deck.summary_ko ? <p className="mt-5 text-sm leading-6">{deck.summary_ko}</p> : null}
-      {namedCards.length > 0 ? (
-        <>
-          <h2 className="mt-6 text-sm font-bold">확인된 한국판 이름</h2>
-          <ul className="mt-2 space-y-1 text-sm">
-            {namedCards.map((card) => {
-              const href = cardPageUrl(card.image_source);
-              const label = `${card.name_ko} ×${card.quantity}`;
-              return (
-                <li key={card.card_id}>
-                  {href ? (
-                    <a className="text-stamp underline" href={href}>
-                      {label}
-                    </a>
-                  ) : (
-                    label
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </>
-      ) : null}
-      {pendingQuantity > 0 ? (
-        <p className="mt-3 text-sm">이름이 없는 {pendingQuantity}장은 준비 중입니다.</p>
-      ) : null}
-      <h2 className="mt-6 text-sm font-bold">분류별 장수</h2>
-      <ul className="mt-2 grid grid-cols-2 gap-2 text-sm sm:grid-cols-4">
-        {COUNT_LABELS.map((label) => (
-          <li key={label} className="rounded-md border border-line bg-card px-3 py-2">
-            <span className="block text-xs text-ink/60">{label}</span>
-            <span className="font-bold">{deck.category_counts[label]}</span>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-5 text-sm leading-6">
-        한국판 카드명과 이미지가 없으면 준비 중으로 둡니다. 60장 목록과 덱 코드 복사는 상세 화면에서
-        이어서 붙입니다.
-      </p>
-      <p className="mt-3 text-sm">
-        {deck.kr_deck_code
-          ? `한국 덱 코드 ${deck.kr_deck_code}`
-          : "한국 덱 코드는 아직 없습니다."}
-      </p>
-      {isPageLink(deck.jp_source) ? (
-        <p className="mt-3 text-sm">
-          <a className="text-stamp underline" href={deck.jp_source}>
-            일본 공식 덱 정보
-          </a>
-        </p>
-      ) : null}
-    </main>
-  );
+  return <DeckDetail deck={deck} />;
 }
