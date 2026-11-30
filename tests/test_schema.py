@@ -37,10 +37,32 @@ def test_committed_dataset_loads() -> None:
         and card.image_source.startswith("https://pokemoncard.co.kr/cards/detail/")
         for card in named
     )
-    assert any(
-        card.category is not None and card.category.value == "energy" for card in dataset.cards
+    by_id = {card.card_id: card for card in dataset.cards}
+    energy = [card for card in dataset.cards if card.category and card.category.value == "energy"]
+    assert len(energy) == 16
+    assert all(card.collection_no is None for card in energy)
+    pokemon = [
+        card for card in dataset.cards if card.category and card.category.value == "포켓몬"
+    ]
+    trainers = [
+        card for card in dataset.cards if card.category and card.category.value == "트레이너스"
+    ]
+    assert len(pokemon) == 743
+    assert len(trainers) == 29
+    assert all(card.name_ko for card in pokemon + trainers)
+    unclassified = [card for card in dataset.cards if card.category is None]
+    assert len(unclassified) == 104
+    assert all(card.name_ko is None for card in unclassified)
+    assert by_id["MC-562"].category is not None and by_id["MC-562"].category.value == "포켓몬"
+    assert by_id["MC-639"].category is None and by_id["MC-639"].name_ko is None
+    assert by_id["MC-651"].category is None
+    assert all(by_id[f"MC-{number}"].category is None for number in range(736, 743))
+    stored = json.dumps(
+        {"decks": [deck.model_dump() for deck in dataset.decks]},
+        ensure_ascii=False,
     )
-    assert any(card.category is None for card in dataset.cards)
+    assert "pokemon_count" not in stored
+    assert "22/19/19" not in stored
 
 
 def test_collection_no_basis_separates_face_samples_from_id_rule() -> None:

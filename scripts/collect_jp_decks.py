@@ -85,6 +85,20 @@ def category_for(card_id: str) -> str | None:
     raise ValueError(f"분류를 정할 수 없는 card_id: {card_id}")
 
 
+_CONFIRMED_CATEGORIES = frozenset({"포켓몬", "트레이너스", "에너지"})
+
+
+def _category_is_confirmed(card: dict) -> bool:
+    """기본 에너지는 energy로 둔다. 번호 카드는 확인된 한국 분류만 더할 수 있다."""
+    expected = category_for(card["card_id"])
+    category = card["category"]
+    if expected == "energy":
+        return category == "energy"
+    if category == expected:
+        return True
+    return bool(card.get("name_ko")) and category in _CONFIRMED_CATEGORIES
+
+
 def blank_card(card_id: str, name_ja: str) -> dict:
     collection_no = collection_no_for(card_id)
     return {
@@ -279,7 +293,7 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
             raise ValueError(
                 f"{card['card_id']} collection_no_basis는 {expected_basis}이어야 한다."
             )
-        if card["category"] != category_for(card["card_id"]):
+        if not _category_is_confirmed(card):
             raise ValueError(f"{card['card_id']} category가 규칙과 다르다.")
 
     blob = json.dumps(

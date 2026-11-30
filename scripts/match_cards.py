@@ -151,6 +151,32 @@ def is_korean_image_url(url: str | None) -> bool:
     return lowered.startswith(kr.ORIGIN + "/public-assets/") and "pokemon-card.com" not in lowered
 
 
+_KIND_PREFIX = "카드 종류 : "
+_TRAINER_HEADS = frozenset({"아이템", "서포트", "포켓몬의 도구"})
+_ENERGY_HEADS = frozenset({"기본 에너지", "특수 에너지"})
+_POKEMON_HEADS = frozenset({"기본 포켓몬", "1진화 포켓몬", "2진화 포켓몬"})
+
+
+def category_from_kind(kind: str) -> str:
+    """한국 상세의 카드 종류를 화면 분류로 바꾼다. 모르는 종류는 추정하지 않는다."""
+    if not kind.startswith(_KIND_PREFIX):
+        raise ValueError(f"한국 카드 종류를 읽지 못했다: {kind}")
+    head = kind[len(_KIND_PREFIX) :].split("|", 1)[0].strip()
+    if head in _TRAINER_HEADS:
+        return "트레이너스"
+    if head in _ENERGY_HEADS:
+        return "에너지"
+    if head in _POKEMON_HEADS:
+        return "포켓몬"
+    raise ValueError(f"확인하지 않은 카드 종류다: {kind}")
+
+
+def _clear_unconfirmed_category(card: dict) -> None:
+    """기본 에너지의 energy만 남긴다. 확인되지 않은 분류는 비운다."""
+    if card.get("category") != "energy":
+        card["category"] = None
+
+
 def apply_match(card: dict, kr_card: dict, *, accept: bool, page_url: str | None = None) -> dict:
     """받아들이면 한국어 이름과 상세 페이지를 남긴다. 이미지 주소는 저장하지 않는다."""
     updated = dict(card)
@@ -158,6 +184,7 @@ def apply_match(card: dict, kr_card: dict, *, accept: bool, page_url: str | None
         updated["name_ko"] = None
         updated["image_url"] = None
         updated["image_source"] = None
+        _clear_unconfirmed_category(updated)
         return updated
     image_url = kr_card["image_url"]
     if not is_korean_image_url(image_url):
@@ -173,6 +200,9 @@ def apply_match(card: dict, kr_card: dict, *, accept: bool, page_url: str | None
     updated["image_url"] = None
     updated["image_source"] = page_url
     updated["image_permission"] = "pending"
+    # 기본 에너지 ID는 energy를 유지한다. 그 외에는 같은 카드의 한국 종류만 적는다.
+    if updated.get("category") != "energy" and kr_card.get("kind"):
+        updated["category"] = category_from_kind(kr_card["kind"])
     return updated
 
 
@@ -218,7 +248,6 @@ def apply_verified_019(cards: list[dict]) -> list[dict]:
             "illustrator": record["jp_illustrator"],
             "goods": f"MEGA 「{kr.SET_NAME}」",
             "name_ko": record["name_ko"],
-            "kind": "카드 종류 : 포켓몬",
             "image_url": _image_for(record["card_num"], expected_number),
         }
         if not same_card(
@@ -346,6 +375,7 @@ def clear_korean(card: dict) -> dict:
     updated["image_url"] = None
     updated["image_source"] = None
     updated["image_permission"] = "pending"
+    _clear_unconfirmed_category(updated)
     return updated
 
 

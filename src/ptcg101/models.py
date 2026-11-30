@@ -248,7 +248,10 @@ class Card(BaseModel):
     )
     category: CardCategory | None = Field(
         default=None,
-        description="포켓몬, 트레이너스, 에너지. 기본 에너지만 energy로 둔다. 미확인은 null.",
+        description=(
+            "한국 카드 DB에서 같은 카드로 확인한 분류. "
+            "포켓몬, 트레이너스, 에너지. 기본 에너지는 energy. 미확인은 null."
+        ),
     )
     image_url: str | None = Field(
         default=None,
