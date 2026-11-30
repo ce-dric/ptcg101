@@ -1,0 +1,413 @@
+{
+  "labels": [
+    {
+      "name": "priority:high",
+      "color": "b60205",
+      "description": "MVP 핵심 경로 또는 원칙 위반 수정"
+    },
+    {
+      "name": "priority:normal",
+      "color": "d4c5f9",
+      "description": "v1에 필요. MVP 핵심 경로 다음"
+    },
+    {
+      "name": "priority:low",
+      "color": "c5def5",
+      "description": "MVP 이후. high/normal이 있으면 착수하지 않음"
+    }
+  ],
+  "add_labels": [
+    {
+      "number": 1,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 2,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 3,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 4,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 5,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 6,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 7,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 8,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 9,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 10,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 11,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 15,
+      "labels": [
+        "priority:high"
+      ]
+    },
+    {
+      "number": 12,
+      "labels": [
+        "priority:normal"
+      ]
+    },
+    {
+      "number": 13,
+      "labels": [
+        "priority:normal"
+      ]
+    },
+    {
+      "number": 14,
+      "labels": [
+        "priority:normal"
+      ]
+    }
+  ],
+  "health_check": {
+    "enabled": true,
+    "stale_in_progress_minutes": 60
+  },
+  "close_issues": [
+    {
+      "number": 40,
+      "marker": "<!-- orch:close-40 -->",
+      "comment": "<!-- orch:close-40 -->\n오케스트레이터: 이 이슈는 PR #41이 이미 처리했다. `docs/verification-report.md`와 `web/data/decks.json`, `web/data/decks.csv`를 현재 데이터로 다시 썼고, 다시 생성한 내용과 커밋된 파일이 같다. 한국판 카드명 있음 16, 없음 876, 표시 가능한 이미지 0이다. 이 이슈를 닫는다.\n"
+    },
+    {
+      "number": 44,
+      "marker": "<!-- orch:close-44 -->",
+      "comment": "<!-- orch:close-44 -->\n오케스트레이터: 이 PR은 머지하지 마세요. 닫습니다.\n\n#3은 PR #23으로 이미 main에 있습니다. 이 브랜치의 `data/cards.json`에는 `collection_no_basis`가 없습니다. 충돌을 풀면서 이 파일을 고르면 PR #41이 넣은 face / id-rule / none이 빠집니다. 이미지 주소는 양쪽 모두 비어 있어 그 부분은 원칙을 지켰습니다.\n\n트레이너 11종의 다른 한국 번호는 #5 코멘트에 옮겨 두었습니다. 그 번호로 같은 자리를 채우지 마세요.\n"
+    }
+  ],
+  "comments": [
+    {
+      "number": 3,
+      "marker": "<!-- orch:c-3-image-permission -->",
+      "body": "<!-- orch:c-3-image-permission -->\n오케스트레이터 확인. PR #23이 `image_url` 없이 머지되었다. 한국어 이름 16장, 이미지 주소 0장, `image_permission`은 pending이다. 아래 본문의 머지 전 경고는 그때의 지적이고, 머지 결과는 그 경고를 지켰다. 재배포 허락은 여전히 사용자 결정이다.\n"
+    },
+    {
+      "number": 5,
+      "marker": "<!-- orch:c-5-cards-order -->",
+      "body": "<!-- orch:c-5-cards-order -->\n오케스트레이터: #37도 `data/cards.json`을 수정합니다. 먼저 PR을 연 쪽이 머지되고, 다른 쪽이 rebase합니다. 두 PR을 동시에 머지하지 마세요. 이 이슈는 `collection_no_basis`를 넣지 마세요. 그건 #37입니다.\n\n`web/data/decks.json`, `web/data/decks.csv`, `docs/verification-report.md`, `tests/test_schema.py`는 화면용 파일 갱신 이슈가 맡습니다. 이 이슈에서 그 파일을 고치지 마세요. `validate_dataset.py`를 인자 없이 실행하면 그 파일이 바뀝니다. 바뀐 파일은 커밋하지 말고 되돌리세요.\n"
+    },
+    {
+      "number": 8,
+      "marker": "<!-- orch:c-8-no-sample -->",
+      "body": "<!-- orch:c-8-no-sample -->\n오케스트레이터: 본문의 '샘플(019)'는 저장소에 있는 No.019 데이터를 읽으라는 뜻입니다. 시안 덱 코드 `i5gN-4zgN-7UdU-lpVO`와 분류 장수 22/19/19는 넣지 마세요. 데이터에 없는 한국어 이름을 만들지 마세요. 한국어 이름이 없으면 준비 중입니다.\n"
+    },
+    {
+      "number": 37,
+      "marker": "<!-- orch:c-37-cards-order -->",
+      "body": "<!-- orch:c-37-cards-order -->\n오케스트레이터: #5도 `data/cards.json`을 수정합니다. #5 PR이 먼저 열려 있으면 이 이슈는 그 머지 뒤에 rebase하세요. 두 PR을 동시에 머지하지 마세요. `name_ko`는 이 이슈에서 새로 채우지 마세요.\n"
+    },
+    {
+      "number": 5,
+      "marker": "<!-- orch:c-5-after-41 -->",
+      "body": "<!-- orch:c-5-after-41 -->\n오케스트레이터: #37은 PR #41로 머지되었다. `collection_no_basis`는 main에 있다. 이 이슈에서 그 필드를 지우거나 `id-rule`을 verified로 올리지 마세요. `data/cards.json`은 지금 이 이슈가 수정한다.\n\n이전 코멘트의 화면용 파일 금지 대신, `name_ko` 수가 바뀌면 `docs/verification-report.md`, `web/data/decks.json`, `web/data/decks.csv`를 같은 PR에서 다시 생성하세요. 이미지 URL은 넣지 마세요. PR #42는 머지되었습니다. 현재 main에서 시작하세요.\n"
+    },
+    {
+      "number": 5,
+      "marker": "<!-- orch:c-5-trainer-numbers -->",
+      "body": "<!-- orch:c-5-trainer-numbers -->\nPR #42는 main에 있다. 현재 main에서 시작하세요. PR #44는 머지하지 않습니다.\n\nPR #44에 적힌 확인입니다. 아래 트레이너는 일러스트가 같은 한국 카드의 번호가 달랐고, `cards.json`의 기존 자리에는 넣지 않았습니다. 이 번호로 같은 `card_id`를 덮어쓰지 마세요. 번호와 일러스트와 제품명이 모두 맞을 때만 `name_ko`를 넣습니다.\n\n- MC-651 하이퍼볼은 673/742\n- MC-662 포켓패드는 669/742\n- MC-663 포켓몬 교체는 665/742\n- MC-688 풍선은 689/742\n- MC-694 아이리스의 투지는 718/742\n- MC-700 웨이트리스는 721/742\n- MC-702 가이는 695/742\n- MC-711 저지맨은 723/742\n- MC-716 타로는 730/742\n- MC-724 보스의 지령은 709/742\n- MC-729 릴리에의 결심은 706/742\n"
+    }
+  ],
+  "body_patches": [
+    {
+      "number": 3,
+      "marker": "<!-- orch:body-3 -->",
+      "prepend": "<!-- orch:body-3 -->\n**진행 중:** 브랜치 `issue-3-kr-mapping`. 다른 사람이 이 이슈를 다시 집지 마세요.\n\nmain 스키마는 `image_permission`이 pending이면 `image_url`을 거부합니다. 한국 DB URL 16장은 머지 전에 비우세요. 허락을 `official`이나 `granted`로 바꾸지 마세요. 재배포 허락은 사용자 결정입니다. 확인된 `name_ko`와 한국 카드 상세 `image_source`만 남기세요.\n\n`data/cards.json`, `data/decks.json`, `scripts/collect_jp_decks.py`, `scripts/collect_kr_cards.py`, `scripts/match_cards.py`를 고치는 다른 PR은 이 브랜치가 main에 반영된 뒤에 rebase하세요.\n"
+    },
+    {
+      "number": 3,
+      "marker": "<!-- orch:body-3-resolved -->",
+      "prepend": "<!-- orch:body-3-resolved -->\n**해결:** PR #23은 `image_url` 없이 머지되었다. 한국어 이름 16장, 이미지 주소 0장. 아래 머지 전 경고는 그때의 지적이고, 결과는 그 경고를 지켰다.\n\n"
+    },
+    {
+      "number": 5,
+      "marker": "<!-- orch:body-5 -->",
+      "prepend": "<!-- orch:body-5 -->\n**지금 착수 가능.** #3은 PR #23으로 머지되었습니다.\n\n의존: #2, #3\n\n#1, #2, #3은 머지되었습니다. No.019에서 확인된 방법만 확장하세요. 컬렉션 번호와 일러스트레이터와 제품명이 모두 맞을 때만 `name_ko`를 넣습니다. 번호만 같은 카드는 비웁니다. Alumi와 YWG135N은 다른 `card_id`로 둡니다.\n`featured_pokemon`은 그 덱의 한국어 `name_ko`만 담습니다. `main_card_ids`를 일본어 이름으로 채우지 마세요.\n`image_permission`이 `official` 또는 `granted`가 아니면 `image_url`은 null입니다. 허락 값은 사용자 확인 없이 바꾸지 마세요.\n확인된 카드만 `category`를 채우고 나머지는 null로 둡니다. 시안 장수 22/19/19는 넣지 마세요. 전체 덱을 `verified`로 올리지 마세요.\n컬렉션 번호 근거는 #{{issue:collection-no-basis}}, 남은 분류는 #{{issue:card-categories}}입니다. 그 PR과 이 파일을 동시에 머지하지 마세요.\n"
+    },
+    {
+      "number": 8,
+      "marker": "<!-- orch:body-8 -->",
+      "prepend": "<!-- orch:body-8 -->\n**지금 착수 가능.** #1은 머지되었습니다.\n\n의존: #1\n\n슬로건: 포켓몬 카드 게임의 시작 / Your First Deck, Your First Battle. 메인 문구: 나의 첫 번째 덱을 찾아보세요.\n검색은 덱 번호(1, 01, 001은 같은 덱)와 한국어 포켓몬 이름 부분 일치입니다. 검색 입력에 label을 다세요.\n필터와 대표 카드 지연 로딩은 #{{issue:list-filters}}입니다. 이 이슈는 목록과 검색 골격만 합니다.\n데이터 파일은 읽기만 하세요. #3은 머지되었고 카드 16장의 한국어 이름이 들어 있습니다.\n화면은 `name_ja`를 렌더하지 않습니다. 이미지는 `image_permission`이 `official` 또는 `granted`일 때만 보여주고, 아니면 준비 중입니다. 덱 코드는 `verified`일 때만 보여 줍니다. 샘플에도 예시 코드를 넣지 마세요.\n번호 정규화와 부분 일치 테스트를 포함하세요.\n"
+    },
+    {
+      "number": 9,
+      "marker": "<!-- orch:body-9 -->",
+      "prepend": "<!-- orch:body-9 -->\n**착수 금지:** #8이 main에 머지되기 전에는 착수하지 마세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #8\n\n320px에서 가로 스크롤 없이 DECK No., 한국어 대표 포켓몬, 데이터로 합산한 분류 장수, 60장(카드명 ×n), 컬렉션 번호가 보여야 합니다. 미분류는 미분류로 두고 22/19/19를 상수로 쓰지 마세요.\n덱 코드 복사는 `verification_status`가 verified이고 `kr_deck_code`가 있을 때만 됩니다. 예시 코드는 넣지 마세요.\n이미지는 허락이 `official` 또는 `granted`일 때만, 아니면 준비 중입니다. 일본 공식 링크는 텍스트만 둡니다.\n모바일 검증 테스트는 #{{issue:mobile-detail-check}}가 이 이슈 머지 후에 추가합니다. 이 이슈에서 320px 레이아웃까지 구현하세요.\n"
+    },
+    {
+      "number": 10,
+      "marker": "<!-- orch:body-10 -->",
+      "prepend": "<!-- orch:body-10 -->\n**착수 금지:** #8이 main에 머지되기 전에는 착수하지 마세요.\n\n의존: #8\n\n포켓몬코리아와 무관한 비공식 팬 프로젝트 안내, 카드별 출처, 오류 제보 안내를 넣습니다. 제보 템플릿은 `.github/ISSUE_TEMPLATE/`에 있습니다(#15). 일본 공식 페이지는 출처 링크만 두고 이미지는 싣지 마세요.\n"
+    },
+    {
+      "number": 11,
+      "marker": "<!-- orch:body-11 -->",
+      "prepend": "<!-- orch:body-11 -->\n**지금 착수 가능.** pytest와 `scripts/validate_dataset.py`는 #8 전에도 CI에 넣으세요. 웹 빌드 스텝만 #8 머지 후로 미뤄도 됩니다.\n\n의존: #1, #8\n\nCI는 아직 없습니다. 배포 도메인을 정하지 마세요. 비공개 저장소에서 GitHub Pages 또는 Cloudflare Pages가 되는지만 문서화하세요. 저장소를 public으로 바꾸지 마세요. SEO 메타는 #13입니다. 덱 코드 발급 요청을 CI에서 보내지 마세요.\n"
+    },
+    {
+      "number": 12,
+      "marker": "<!-- orch:body-12 -->",
+      "prepend": "<!-- orch:body-12 -->\n**착수 금지:** #6, #9, #10, #11이 main에 머지되기 전에는 착수하지 마세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #6, #9, #10, #11\n\nMVP 체크리스트 10개를 점검하고 남은 문제는 새 이슈로 등록합니다. 덱 비교, 개조, 역검색, 컬렉션, 제보 화면, 입문 가이드, 신규 구축덱, 다국어는 MVP 이후입니다.\n"
+    },
+    {
+      "number": 13,
+      "marker": "<!-- orch:body-13 -->",
+      "prepend": "<!-- orch:body-13 -->\n**착수 금지:** #8이 main에 머지되기 전에는 착수하지 마세요.\n\n의존: #8\n\n덱별 title, description, OG, sitemap.xml, robots.txt를 넣습니다. OG 이미지는 한국판만 쓰고, 없으면 텍스트형으로 만듭니다. 일본판 카드 이미지는 쓰지 마세요. 배포 도메인이 없으면 canonical은 비워 두고 도메인을 확정하지 마세요.\n"
+    },
+    {
+      "number": 35,
+      "marker": "<!-- orch:body-35 -->",
+      "prepend": "<!-- orch:body-35 -->\n**지금 착수 가능.** #6은 PR #22로 머지되었다. 검증 리포트와 `web/data`가 main에 있다.\n\n의존: #6\n\n저장소 visibility는 바꾸지 마세요.\n"
+    },
+    {
+      "number": 37,
+      "marker": "<!-- orch:body-37 -->",
+      "prepend": "<!-- orch:body-37 -->\n**지금 착수 가능.** #3은 PR #23으로 머지되었다. #5가 `data/cards.json`을 수정하는 PR을 열기 전에 이 필드를 넣으세요. 그 PR이 이미 있으면 그 머지 뒤로 rebase하세요.\n\n의존: #3\n"
+    },
+    {
+      "number": 9,
+      "marker": "<!-- orch:body-9-open -->",
+      "prepend": "<!-- orch:body-9-open -->\n**지금 착수 가능.** #8은 PR #39로 머지되었다. 목록과 검색, 짧은 상세가 `web/`에 있다. 이 이슈는 60장 목록, 컬렉션 번호, 320px 레이아웃, verified일 때만 덱 코드 복사를 붙인다.\n\nPR #42가 `web/src/main.tsx`와 `web/vite.config.ts`를 수정 중이다. 그 두 파일은 건드리지 말고, 겹치면 #42가 머지된 뒤 rebase하세요. `web/src/search.ts`의 번호 검색 보정은 #{{issue:deck-number-search}}다.\n\n"
+    },
+    {
+      "number": 10,
+      "marker": "<!-- orch:body-10-open -->",
+      "prepend": "<!-- orch:body-10-open -->\n**지금 착수 가능.** #8은 PR #39로 머지되었다. 머리글과 바닥글에 비공식 안내가 있다. 이 이슈는 카드별 출처와 오류 제보 안내를 붙인다. 이미지 업로드는 받지 않는다.\n\n푸터의 비공식 문단을 지우지 마세요. PR #42의 `web/src/main.tsx`, `web/vite.config.ts`와 겹치면 #42 머지 뒤에 rebase하세요.\n\n"
+    },
+    {
+      "number": 13,
+      "marker": "<!-- orch:body-13-open -->",
+      "prepend": "<!-- orch:body-13-open -->\n**지금 착수 가능.** #8은 PR #39로 머지되었다. 배포 도메인은 정하지 말고 canonical은 비워 두세요. OG 이미지는 한국판만, 없으면 텍스트형입니다.\n\nPR #42와 `web/vite.config.ts`가 겹치면 #42 머지 뒤에 rebase하세요.\n\n"
+    },
+    {
+      "number": 9,
+      "marker": "<!-- orch:body-9-main -->",
+      "prepend": "<!-- orch:body-9-main -->\n**지금 착수 가능.** PR #42도 main에 반영되었다. 현재 main에서 시작하세요. 아래의 'PR #42가 수정 중'은 지난 지시다.\n\n"
+    },
+    {
+      "number": 10,
+      "marker": "<!-- orch:body-10-main -->",
+      "prepend": "<!-- orch:body-10-main -->\n**지금 착수 가능.** PR #42도 main에 반영되었다. 현재 main에서 시작하세요.\n\n"
+    },
+    {
+      "number": 13,
+      "marker": "<!-- orch:body-13-main -->",
+      "prepend": "<!-- orch:body-13-main -->\n**지금 착수 가능.** PR #42도 main에 반영되었다. 현재 main에서 시작하세요. 도메인은 정하지 마세요.\n\n"
+    },
+    {
+      "number": 33,
+      "marker": "<!-- orch:body-33-open -->",
+      "prepend": "<!-- orch:body-33-open -->\n**지금 착수 가능.** #8은 PR #39로 머지되었다. 전체 / 포켓몬 ex / 메가진화 ex 필터와 URL 쿼리 `kind`, `q`는 이미 있다. 그 필터를 다시 만들지 마세요.\n\n남은 일은 타입 필터와 주요 카드 필터, 그리고 목록이 덱 60장 이미지를 미리 받지 않는 것이다. `deck_type_ids`의 영어 값은 화면 라벨이 아니다. 있는 값만 다음 한국어로 보여 주세요. fire 불, water 물, grass 풀, lightning 번개, psychic 초, fighting 격투, darkness 악, metal 강철, colorless 무색, dragon 드래곤. 이 목록에 없는 타입은 만들지 마세요. 일본어 타입명은 쓰지 마세요.\n\n"
+    }
+  ],
+  "create_issues": [
+    {
+      "title": "MVP 이후: 두 덱의 카드 차이",
+      "marker": "<!-- orch:issue:post-compare -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-compare -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #5, #9\n\n두 덱 번호를 고르면 카드 차집합을 한국어 카드명과 장수로 보여 줍니다. 검증 전 덱은 배지로 표시합니다. 일본어 이름과 일본판 이미지는 쓰지 않습니다.\n\n## 완료 기준\n- 구성이 같은 두 덱은 빈 차이로 표시됩니다.\n- 구성이 다른 쌍의 테스트가 있습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 로컬 덱 개조 초안",
+      "marker": "<!-- orch:issue:post-tweak -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-tweak -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #9\n\n브라우저 로컬에만 장수 초안을 저장합니다. 서버는 없습니다. 공식 덱 코드를 만들거나 추측하지 않습니다. 화면에는 공식 코드가 아니라고 표시합니다.\n\n## 완료 기준\n- 새로고침 후 초안이 남습니다.\n- `data/deck_codes.json`은 변하지 않습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 카드 이름으로 덱 찾기",
+      "marker": "<!-- orch:issue:post-reverse -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-reverse -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #5, #8\n\n한국어 카드명으로 그 카드가 들어 있는 덱을 찾습니다. 번호 검색 화면과 섞지 않습니다. 찾는 데 `name_ja`를 쓰더라도 결과 카드명은 `name_ko`만 보여 줍니다.\n\n## 완료 기준\n- 이름이 있는 카드로 덱이 걸러지는 테스트가 있습니다.\n- 화면에 일본어 카드명이 없습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 로컬 보유 체크",
+      "marker": "<!-- orch:issue:post-owned -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-owned -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #9\n\n계정 없이 브라우저 로컬에 카드 보유 여부만 저장합니다.\n\n## 완료 기준\n- 새로고침 후 체크가 남습니다.\n- 서버로 보유 정보를 보내지 않습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 제보 안내 화면",
+      "marker": "<!-- orch:issue:post-report-ui -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-report-ui -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #10, #15\n\n#15 템플릿으로 가는 안내만 만듭니다. 이미지 업로드는 만들지 않습니다. 일본판 이미지는 제보 대상이 아니라고 적습니다.\n\n## 완료 기준\n- 푸터 또는 상세에서 제보 안내로 이동합니다.\n- 파일 입력이 없습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 입문 가이드 페이지",
+      "marker": "<!-- orch:issue:post-guide -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-guide -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #8\n\n첫 덱을 고르는 짧은 한국어 안내를 만듭니다. 카드 효과를 지어내지 않고 공식 덱메이커와 카드 DB 링크만 둡니다. #14 덱 운영 가이드와 파일을 섞지 않습니다.\n\n## 완료 기준\n- `/guide`가 있습니다.\n- 일본판 카드 이미지가 없습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 다른 제품 시리즈 확장 지점",
+      "marker": "<!-- orch:issue:post-series -->",
+      "labels": [
+        "status:todo",
+        "area:data",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-series -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #6\n\nMC 스타트 덱 100 외의 제품을 수집하지 않습니다. `series`가 바뀔 때 스크립트가 어디서 갈라지는지만 `docs/expansion-series.md`에 적습니다.\n\n## 완료 기준\n- 문서만 추가됩니다.\n- 새 시리즈 레코드는 없습니다.\n"
+    },
+    {
+      "title": "MVP 이후: 다국어 UI에서 카드명은 한국판 유지",
+      "marker": "<!-- orch:issue:post-i18n -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:low"
+      ],
+      "body": "<!-- orch:issue:post-i18n -->\n**착수 금지:** `priority:high` 또는 `priority:normal` 이슈가 열려 있으면 이 이슈를 집지 마세요. 집었다면 `status:todo`로 되돌리세요. MVP 이후 기능입니다.\n\n의존: #9\n\nUI 문구의 다른 언어 자리만 둡니다. 카드명과 이미지는 언어 설정과 관계없이 한국판만 씁니다. 일본어 UI에서도 `name_ja`를 카드명으로 쓰지 않습니다. 카드명 번역 데이터는 추가하지 않습니다.\n\n## 완료 기준\n- 언어를 바꿔도 카드명이 한국판인 테스트가 있습니다.\n"
+    },
+    {
+      "title": "대기: 덱 목록 필터와 대표 카드만 로드",
+      "marker": "<!-- orch:issue:list-filters -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:normal"
+      ],
+      "body": "<!-- orch:issue:list-filters -->\n**착수 금지:** #8이 main에 머지되기 전에는 착수하지 마세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #8\n\n목록 필터는 전체 / 포켓몬 ex / 메가진화 ex / 포켓몬 타입 / 주요 카드입니다. 타입은 `data/jp/deck_meta.json`의 `deck_type_ids`처럼 이미 있는 값만 쓰고, 없는 타입을 추측하지 않습니다.\n목록에서는 대표 카드 이미지만 요청합니다. 덱 60장을 목록에서 미리 받지 않습니다.\n`image_permission`이 `official` 또는 `granted`가 아니면 준비 중입니다. 일본판 이미지와 `name_ja`는 표시하지 않습니다.\n필터는 URL 쿼리에 남기고, 375px에서 조작할 수 있어야 합니다.\n\n## 완료 기준\n- 필터 조합이 새로고침 후 유지됩니다.\n- 목록 테스트에서 덱당 이미지 요청이 1장을 넘지 않습니다.\n"
+    },
+    {
+      "title": "대기: 웹 접근성 최소 기준",
+      "marker": "<!-- orch:issue:a11y-baseline -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:normal"
+      ],
+      "body": "<!-- orch:issue:a11y-baseline -->\n**착수 금지:** #8과 #9가 main에 머지되기 전에는 착수하지 마세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #8, #9\n\n검색 입력에 보이는 이름을 붙입니다. 카드 이미지 alt는 한국어 카드명이고, 없으면 준비 중입니다. 덱 코드 복사 버튼에 이름을 붙입니다. 키보드만으로 검색, 상세, 복사 또는 검증 전 안내까지 이동합니다. 포커스가 보여야 하고 본문과 배경의 대비를 맞춥니다. 시각 디자인을 새로 만들지 않습니다. 결과는 `docs/a11y.md`에 남깁니다.\n\n## 완료 기준\n- 위 항목이 동작하고 `docs/a11y.md`에 적혀 있습니다.\n- `name_ja`와 일본판 이미지는 화면에 없습니다.\n"
+    },
+    {
+      "title": "대기: 데이터셋 공개 체크리스트 (저장소 공개 전환 없음)",
+      "marker": "<!-- orch:issue:dataset-release -->",
+      "labels": [
+        "status:todo",
+        "area:infra",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:dataset-release -->\n**착수 금지:** #6이 main에 머지되기 전에는 착수하지 마세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #6\n\nMVP의 GitHub 데이터셋 공개 중 저장소 안에서 할 일만 합니다. 저장소 visibility를 public으로 바꾸지 않습니다.\n`docs/dataset-release.md`에 파일 목록, `verification_status` 의미, 이미지 바이너리를 커밋하지 않는 이유, 비공식 고지를 적습니다. README와 모순되지 않게 링크만 보강합니다. 저장소 public 전환과 배포 도메인은 비워 두고 사용자 결정이라고 적습니다. 검증 전 덱 코드와 시안 장수를 예시 확정값으로 넣지 않습니다.\n\n## 완료 기준\n- 문서만으로 데이터 위치와 한계가 보입니다.\n- visibility 변경이 없습니다.\n"
+    },
+    {
+      "title": "대기: 모바일 상세 페이지 검증",
+      "marker": "<!-- orch:issue:mobile-detail-check -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:mobile-detail-check -->\n**착수 금지:** #9가 main에 머지되기 전에는 착수하지 마세요. 상세 페이지를 다시 만들지 말고, 테스트가 실패할 때만 최소 수정합니다.\n\n의존: #9\n\n320px와 768px에서 다음을 검증하는 테스트를 추가합니다.\n- DECK No., 한국어 대표 포켓몬, 데이터로 합산한 장수, 카드명 ×n, 컬렉션 번호\n- 검증 전 덱 코드는 복사 버튼 대신 검증 전. 예시 코드 `i5gN-4zgN-7UdU-lpVO` 없음\n- 준비 중 자리에 일본 공식 이미지 없음\n- 본문이 가로로 잘리지 않음\n- 복사 버튼이 있을 때 터치 영역 44px 이상\n- 렌더 결과에 일본어 카드명 없음\n\n## 완료 기준\n- 테스트 명령이 PR에 있고 통과합니다. CI가 없으면 로컬 명령을 PR에 적습니다.\n"
+    },
+    {
+      "title": "대기: 컬렉션 번호가 카드면 확인인지 규칙 추정인지 구분",
+      "marker": "<!-- orch:issue:collection-no-basis -->",
+      "labels": [
+        "status:todo",
+        "area:data",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:collection-no-basis -->\n**착수 금지:** #3이 main에 머지되기 전에는 착수하지 마세요. #5가 `data/cards.json` PR을 연 뒤에는 그 PR이 머지된 다음 rebase하세요. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #3\n\n`collection_no` 분모 742는 카드면 표본으로 정한 규칙입니다. 전 카드를 카드면으로 읽지는 않았습니다. 번호만 맞다고 한국 카드를 붙이면 No.019 트레이너에서 다른 카드가 됩니다.\n\n스키마에 `collection_no_basis`를 추가합니다. `face`는 카드면에서 읽은 번호, `id-rule`은 ID 숫자와 분모 742 규칙, `none`은 기본 에너지처럼 번호가 없는 카드입니다. 기존 100개 덱과 60장 합계는 유지하고 카드 데이터를 비우지 않습니다. `id-rule` 카드를 verified로 올리지 않습니다. 일본판 이미지는 저장하지 않습니다. `image_permission`이 pending이면 `image_url`을 넣지 않습니다.\n\n## 완료 기준\n- 892장 모두 basis가 있습니다.\n- face 목록이 `docs/jp-decks.md`의 표본과 모순되지 않습니다.\n- pytest와 `python scripts/validate_dataset.py`가 통과합니다.\n"
+    },
+    {
+      "title": "대기: 남은 카드의 포켓몬·트레이너스·에너지 분류",
+      "marker": "<!-- orch:issue:card-categories -->",
+      "labels": [
+        "status:todo",
+        "area:data",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:card-categories -->\n**착수 금지:** #5가 main에 머지되기 전에는 착수하지 마세요. #5가 확인한 카드의 분류를 이미 채웠으면 남은 null만 출처와 함께 채웁니다. 집었다면 `status:todo`로 되돌리세요.\n\n의존: #5\n\n기본 에너지 16장만 `category`가 `energy`이고 나머지는 비어 있습니다. 상세 장수 요약은 확인된 분류만 더합니다. 시안 숫자 포켓몬 22, 트레이너스 19, 에너지 19는 확정값이 아닙니다. No.019의 MC-PSY 19장은 그 덱의 실제 장수일 뿐 다른 덱에 복사하지 않습니다.\n\n한국 카드 DB나 카드면에서 확인한 카드만 `포켓몬`, `트레이너스`, `에너지`로 적습니다. 기본 에너지의 `energy` 값은 유지해도 됩니다. 이름에 エネルギー가 있어도 트레이너스인 카드가 있습니다(예: MC-639). 이름만으로 나누지 않습니다. MC-736~MC-742는 확인 전이면 null로 둡니다. `name_ko`와 `image_url`은 이 이슈에서 새로 채우지 않습니다.\n\n## 완료 기준\n- 분류를 넣은 카드는 출처가 docs에 있습니다.\n- null 분류는 검증 실패가 아닙니다.\n- 22/19/19 상수가 데이터에 없습니다.\n- 100개 덱이 각 60장입니다.\n"
+    },
+    {
+      "title": "대기: 검증 리포트와 화면용 파일을 #23 이후 데이터로 다시 만든다",
+      "marker": "<!-- orch:issue:refresh-public-export -->",
+      "labels": [
+        "status:todo",
+        "area:data",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:refresh-public-export -->\n**지금 착수 가능.**\n\n의존: #3, #6\n\nmain의 `docs/verification-report.md`와 `web/data/decks.json`, `web/data/decks.csv`는 #23이 한국어 이름 16장을 넣기 전 수치다. 리포트는 한국판 카드명 있음을 0으로 적는다. `data/cards.json`의 한국어 이름은 16장이고 이미지 URL은 0장이다.\n\n`tests/test_schema.py`의 `test_validate_cli_accepts_committed_data`가 `scripts/validate_dataset.py`를 인자 없이 실행해 그 세 파일을 작업 트리에 다시 쓴다. 그 다음에 도는 `tests/test_verification.py`는 다시 쓴 파일과 비교하므로 전체 pytest는 통과한다. `test_verification.py`만 깨끗한 트리에서 돌리면 실패한다.\n\n이 이슈에서 세 파일을 현재 데이터로 다시 만들고, CLI 테스트가 커밋된 파일을 덮어쓰지 않게 하세요. 임시 디렉터리로 리포트와 JSON/CSV를 쓰게 하거나, 같은 효과를 내는 방식으로 테스트 순서에 의존하지 않게 하세요. 덱을 verified로 바꾸지 마세요. `image_url`을 넣지 마세요. `name_ja`와 일본어를 화면용 파일에 넣지 마세요. 한일 구성 차이는 확인 전으로 유지하세요.\n\n## 완료 기준\n- 리포트의 한국판 카드명 있음이 16, 없음이 876, 표시 가능한 이미지가 0입니다.\n- 화면용 JSON/CSV에 `name_ja`, 일본어, 이미지 주소가 없습니다.\n- `pytest tests/test_verification.py`가 다른 테스트보다 먼저 돌아도 통과합니다.\n- `pytest` 이후 `git status`가 깨끗합니다.\n"
+    },
+    {
+      "title": "대기: 덱 번호 1·01·001은 그 덱만 찾는다",
+      "marker": "<!-- orch:issue:deck-number-search -->",
+      "labels": [
+        "status:todo",
+        "area:web",
+        "priority:high"
+      ],
+      "body": "<!-- orch:issue:deck-number-search -->\n**지금 착수 가능.** #8은 PR #39로 머지되었다.\n\n의존: #8\n\n`web/src/search.ts`의 숫자 검색이 접두사로 맞춘다. `1`은 No.001뿐 아니라 100, 101도 찾고, `01`은 001과 010~019를 찾는다. 요구는 `1`, `01`, `001`이 모두 No.001만 찾는 것이다.\n\n숫자만 입력하면 세 자리로 맞춰 덱 번호와 완전히 같아야 한다. `19`와 `019`는 No.019만, `100`은 100만, `101`은 101만이다. 없는 번호는 빈 목록이다. 한국어 이름 부분 일치는 유지한다. 데이터에 없는 이름을 만들지 마세요.\n\n이 이슈는 `web/src/search.ts`와 `web/src/search.test.ts`만 수정한다. 상세 페이지는 #9, CI와 `web/src/main.tsx`, `web/vite.config.ts`는 PR #42다. 그 파일과 겹치면 #42 머지 뒤에 rebase하세요.\n\n## 완료 기준\n- `1`, `01`, `001`의 결과가 No.001뿐이다.\n- `19`, `019`의 결과가 No.019뿐이다.\n- `100`과 `101`은 각각 그 덱만이다.\n- 이름 검색 테스트가 그대로 통과한다.\n- 화면에 일본어 카드명과 일본판 이미지가 없다.\n"
+    }
+  ]
+}

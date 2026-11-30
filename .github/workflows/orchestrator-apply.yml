@@ -1,0 +1,32 @@
+name: orchestrator-apply
+
+on:
+  push:
+    branches:
+      - main
+      - cursor/orch-roadmap-fba7
+    paths:
+      - ".github/orchestrator/**"
+      - ".github/workflows/orchestrator-apply.yml"
+
+permissions:
+  issues: write
+  pull-requests: write
+  contents: read
+
+concurrency:
+  group: orchestrator-apply
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply issue manifest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 .github/orchestrator/apply.py
