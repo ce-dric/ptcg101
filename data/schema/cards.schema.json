@@ -15,6 +15,16 @@
         "title": "CardCategory",
         "type": "string"
       },
+      "CollectionNoBasis": {
+        "description": "컬렉션 번호를 정한 근거. id-rule 은 카드면 확인이 아니다.",
+        "enum": [
+          "face",
+          "id-rule",
+          "none"
+        ],
+        "title": "CollectionNoBasis",
+        "type": "string"
+      },
       "ImagePermission": {
         "description": "이미지 이용 상태. 확인 전에는 pending 이며 URL 을 두지 않는다.",
         "enum": [
@@ -47,6 +57,10 @@
         "default": null,
         "description": "컬렉션 번호. 예: 562/742. 기본 에너지는 null.",
         "title": "Collection No"
+      },
+      "collection_no_basis": {
+        "$ref": "#/$defs/CollectionNoBasis",
+        "description": "번호의 근거. face는 카드면에서 읽은 번호, id-rule은 카드 ID 숫자와 분모 742 규칙, none은 번호가 없는 카드."
       },
       "name_ko": {
         "anyOf": [
@@ -118,7 +132,8 @@
       }
     },
     "required": [
-      "card_id"
+      "card_id",
+      "collection_no_basis"
     ],
     "title": "Card",
     "type": "object"

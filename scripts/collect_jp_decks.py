@@ -14,9 +14,16 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import time
 import urllib.request
 from pathlib import Path
+
+_SRC = Path(__file__).resolve().parents[1] / "src"
+if str(_SRC) not in sys.path:
+    sys.path.insert(0, str(_SRC))
+
+from ptcg101.models import collection_no_basis_for  # noqa: E402
 
 FEED_URL = "https://assets.pokemon-card.com/cdn/mcms/www/exmc/decks/list.json"
 DECK_PAGE = "https://www.pokemon-card.com/ex/mc/list/{deck_no}"
@@ -79,9 +86,11 @@ def category_for(card_id: str) -> str | None:
 
 
 def blank_card(card_id: str, name_ja: str) -> dict:
+    collection_no = collection_no_for(card_id)
     return {
         "card_id": card_id,
-        "collection_no": collection_no_for(card_id),
+        "collection_no": collection_no,
+        "collection_no_basis": collection_no_basis_for(card_id, collection_no).value,
         "name_ko": None,
         "name_ja": name_ja,
         "category": category_for(card_id),
@@ -265,6 +274,11 @@ def validate_dataset(decks: list[dict], cards: list[dict], deck_cards: list[dict
             raise ValueError(f"{card['card_id']} image_permission은 pending이어야 한다.")
         if card["collection_no"] != collection_no_for(card["card_id"]):
             raise ValueError(f"{card['card_id']} collection_no가 규칙과 다르다.")
+        expected_basis = collection_no_basis_for(card["card_id"], card["collection_no"]).value
+        if card.get("collection_no_basis") != expected_basis:
+            raise ValueError(
+                f"{card['card_id']} collection_no_basis는 {expected_basis}이어야 한다."
+            )
         if card["category"] != category_for(card["card_id"]):
             raise ValueError(f"{card['card_id']} category가 규칙과 다르다.")
 

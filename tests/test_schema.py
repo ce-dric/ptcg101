@@ -8,7 +8,8 @@ import pytest
 from pydantic import ValidationError
 
 from ptcg101.dataset import load_dataset
-from ptcg101.models import Dataset
+from ptcg101.models import FACE_COLLECTION_CARD_IDS, Dataset
+from ptcg101.public import to_public_dataset
 from ptcg101.schema_export import schema_documents
 from tests.conftest import ROOT, card, dataset_payload, deck
 
@@ -33,6 +34,54 @@ def test_committed_dataset_loads() -> None:
         card.category is not None and card.category.value == "energy" for card in dataset.cards
     )
     assert any(card.category is None for card in dataset.cards)
+
+
+def test_collection_no_basis_separates_face_samples_from_id_rule() -> None:
+    dataset = load_dataset(ROOT / "data")
+    cards = dataset.cards
+    assert len(cards) == 892
+    by_id = {card.card_id: card for card in cards}
+    assert set(FACE_COLLECTION_CARD_IDS) <= set(by_id)
+    face = [card for card in cards if card.collection_no_basis.value == "face"]
+    assert {card.card_id for card in face} == set(FACE_COLLECTION_CARD_IDS)
+    assert all(
+        card.collection_no is not None and card.collection_no.endswith("/742") for card in face
+    )
+    numbered = [card for card in cards if card.collection_no is not None]
+    assert all(
+        card.collection_no_basis.value == "id-rule"
+        for card in numbered
+        if card.card_id not in FACE_COLLECTION_CARD_IDS
+    )
+    assert all(
+        card.collection_no is None and card.collection_no_basis.value == "none"
+        for card in cards
+        if card.collection_no is None
+    )
+    assert all(deck.verification_status.value == "pending" for deck in dataset.decks)
+    public = json.dumps(to_public_dataset(dataset), ensure_ascii=False)
+    assert "collection_no_basis" not in public
+    assert "id-rule" not in public
+
+
+def test_collection_basis_rejects_face_label_on_an_unsampled_card() -> None:
+    with pytest.raises(ValidationError, match="id-rule"):
+        Dataset.model_validate(dataset_payload(cards=[card(collection_no_basis="face")]))
+
+
+def test_collection_basis_rejects_id_rule_for_a_face_sample() -> None:
+    with pytest.raises(ValidationError, match="face"):
+        Dataset.model_validate(
+            dataset_payload(
+                cards=[
+                    card(
+                        card_id="MC-562",
+                        collection_no="562/742",
+                        collection_no_basis="id-rule",
+                    )
+                ]
+            )
+        )
 
 
 def test_schema_files_match_models() -> None:

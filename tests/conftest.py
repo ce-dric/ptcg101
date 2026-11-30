@@ -31,6 +31,8 @@ def card(**overrides: object) -> dict[str, object]:
         "image_permission": "pending",
     }
     data.update(overrides)
+    if "collection_no_basis" not in overrides:
+        data["collection_no_basis"] = "none" if data["collection_no"] is None else "id-rule"
     return data
 
 

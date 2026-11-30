@@ -1459,13 +1459,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -5391,7 +5391,10 @@
     {
       "deck_no": "019",
       "series": "MC",
-      "featured_pokemon": [],
+      "featured_pokemon": [
+        "우렁찬꼬리 ex",
+        "해피너스 ex"
+      ],
       "total_cards": 60,
       "kr_deck_code": null,
       "jp_source": "https://www.pokemon-card.com/ex/mc/list/019",
@@ -5407,169 +5410,169 @@
         {
           "card_id": "MC-285",
           "collection_no": "285/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "삐삐",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001285",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-286",
           "collection_no": "286/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "픽시",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001286",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-303",
           "collection_no": "303/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "블루",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001303",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-304",
           "collection_no": "304/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "그랑블루",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001304",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-317",
           "collection_no": "317/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "크레세리아",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001317",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-333",
           "collection_no": "333/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나룸퍼프",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001333",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-334",
           "collection_no": "334/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나루림",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001334",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-336",
           "collection_no": "336/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "춤추새",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001336",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-342",
           "collection_no": "342/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "카푸나비나",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001342",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-353",
           "collection_no": "353/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "우렁찬꼬리 ex",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001353",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-561",
           "collection_no": "561/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "럭키",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001561",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-562",
           "collection_no": "562/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "해피너스 ex",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-584",
           "collection_no": "584/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "에나비",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001584",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-601",
           "collection_no": "601/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "다부니",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001601",
           "image_permission": "pending"
         },
         {
@@ -5707,25 +5710,25 @@
         {
           "card_id": "MC-750-YWG135N",
           "collection_no": "750/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나루림",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001750",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 19,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -6013,13 +6016,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -6355,13 +6358,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 12,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -7051,13 +7054,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -10249,13 +10252,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -10531,13 +10534,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 19,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -11881,13 +11884,13 @@
         {
           "card_id": "MC-601",
           "collection_no": "601/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "다부니",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001601",
           "image_permission": "pending"
         },
         {
@@ -12427,13 +12430,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -12517,25 +12520,25 @@
         {
           "card_id": "MC-333",
           "collection_no": "333/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나룸퍼프",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001333",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-334",
           "collection_no": "334/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나루림",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001334",
           "image_permission": "pending"
         },
         {
@@ -12745,13 +12748,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -13189,13 +13192,13 @@
         {
           "card_id": "MC-601",
           "collection_no": "601/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "다부니",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001601",
           "image_permission": "pending"
         },
         {
@@ -14755,25 +14758,25 @@
         {
           "card_id": "MC-561",
           "collection_no": "561/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "럭키",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001561",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-562",
           "collection_no": "562/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "해피너스 ex",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
           "image_permission": "pending"
         },
         {
@@ -14923,13 +14926,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -15607,13 +15610,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -15943,13 +15946,13 @@
         {
           "card_id": "MC-353",
           "collection_no": "353/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "우렁찬꼬리 ex",
+          "name_status": null,
           "category": "미분류",
           "quantity": 1,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001353",
           "image_permission": "pending"
         },
         {
@@ -16219,13 +16222,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -16381,13 +16384,13 @@
         {
           "card_id": "MC-601",
           "collection_no": "601/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "다부니",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001601",
           "image_permission": "pending"
         },
         {
@@ -18019,13 +18022,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 11,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -18619,13 +18622,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 6,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -22069,13 +22072,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 4,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -23965,13 +23968,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 6,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {
@@ -24667,25 +24670,25 @@
         {
           "card_id": "MC-333",
           "collection_no": "333/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나룸퍼프",
+          "name_status": null,
           "category": "미분류",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001333",
           "image_permission": "pending"
         },
         {
           "card_id": "MC-334",
           "collection_no": "334/742",
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "나루림",
+          "name_status": null,
           "category": "미분류",
           "quantity": 2,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001334",
           "image_permission": "pending"
         },
         {
@@ -24895,13 +24898,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -26341,13 +26344,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 9,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -27271,13 +27274,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -27565,13 +27568,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 7,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         }
       ]
@@ -30061,13 +30064,13 @@
         {
           "card_id": "MC-PSY",
           "collection_no": null,
-          "name_ko": null,
-          "name_status": "준비 중",
+          "name_ko": "기본 초 에너지",
+          "name_status": null,
           "category": "에너지",
           "quantity": 3,
           "image_url": null,
           "image_status": "준비 중",
-          "image_source": null,
+          "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001771",
           "image_permission": "pending"
         },
         {

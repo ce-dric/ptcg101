@@ -28,6 +28,7 @@
 | --- | --- | --- |
 | `card_id` | `"MC-562"`, `"MC-085-Alumi"`, `"MC-PSY"` | 공식 ID를 이 형식으로 바꾼 식별자. 가공이 다르면 접미사를 붙인다 |
 | `collection_no` | `"562/742"` 또는 `null` | 컬렉션 번호. 기본 에너지는 `null` |
+| `collection_no_basis` | `face`, `id-rule`, `none` | `face`는 카드면에서 읽은 번호. `id-rule`은 카드 ID 숫자와 분모 742 규칙이라 카드면 확인이 아니다. `none`은 기본 에너지처럼 번호가 없는 카드 |
 | `name_ko` | 문자열 또는 `null` | 화면에 쓰는 한국어 카드명 |
 | `name_ja` | 문자열 또는 `null` | 내부 매핑 키. 화면에 표시하지 않는다 |
 | `category` | `포켓몬`, `트레이너스`, `에너지`, `energy`, `null` | 공식 피드에 분류가 없다. 기본 에너지만 `energy`이고, 나머지는 확인 전 `null` |
@@ -60,7 +61,7 @@
 
 사이트는 `cards.json`을 그대로 그리지 않는다. `ptcg101.public.to_public_dataset` 결과만 쓴다.
 
-- `name_ja` 키는 없다. 한국어 이름이 없으면 `name_status`가 `준비 중`이다.
+- `name_ja`와 `collection_no_basis` 키는 없다. 한국어 이름이 없으면 `name_status`가 `준비 중`이다. `id-rule` 번호는 화면에서 확정된 카드면 번호로 쓰지 않는다.
 - 보여 줄 한국판 이미지가 없으면 `image_url`은 `null`이고 `image_status`는 `준비 중`이다.
 - `category_counts`는 카드 장수를 합산한다. `energy`는 화면에서 `에너지`로 바꾼다. 분류가 `null`이면 `미분류`이며, 시안 숫자로 채우지 않는다.
 - `jp_source`는 '일본 공식 덱 정보' 링크일 뿐, 이미지 주소가 아니다.
