@@ -71,7 +71,7 @@ class DeckGuideTests(unittest.TestCase):
                 for name_ja in self.japanese_names:
                     self.assertNotIn(name_ja, text)
 
-    def test_table_matches_deck_list_and_hides_korean_name(self):
+    def test_table_matches_deck_list_and_stored_korean_name(self):
         for deck_no in DECKS:
             text = guide_text(deck_no)
             rows = table_rows(text)
@@ -83,10 +83,10 @@ class DeckGuideTests(unittest.TestCase):
                     card_id, collection_no, quantity, name_ko, _role = cells
                     self.assertNotIn(card_id, seen)
                     seen.add(card_id)
-                    self.assertEqual(name_ko, "미매핑")
+                    card = self.cards[card_id]
+                    self.assertEqual(name_ko, card["name_ko"] or "미매핑")
                     self.assertIn(card_id, self.decks[deck_no])
                     self.assertEqual(int(quantity), self.decks[deck_no][card_id])
-                    card = self.cards[card_id]
                     expected = card["collection_no"] or "없음"
                     self.assertEqual(collection_no, expected)
                 for card_id in CARD_ID_RE.findall(text):
