@@ -20,8 +20,8 @@ React, TypeScript, Vite, Tailwind 목록 앱이다.
 - UI 언어는 주소의 `lang`이다. 기본은 한국어이고 `en`, `ja`만 더 있다. 카드명과 이미지는 언어와 관계없이 한국판만 보여 준다. 일본어 화면에서도 `name_ja`를 카드명으로 쓰지 않고, 카드명 번역 데이터는 없다.
 - `web/data/decks.json`과 `web/data/decks.csv`는 `python scripts/validate_dataset.py`가 만든 No.001~100 스냅샷이다. 사이트 번들은 그 파일을 그대로 읽지 않고, 빌드 때 현재 `data/`와 No.101을 다시 합친다.
 - 019 시안의 덱 코드와 카테고리 장수를 샘플 확정값으로 넣지 않는다.
-- 공유 미리보기의 글자 이미지는 `public/og/text.png`다. 카드 사진이 아니다. 한국판 카드 이미지가 없거나 일본판 주소면 이 글자 이미지를 쓴다.
-- `public/robots.txt`와 `public/sitemap.xml`은 배포 도메인이 없어서 절대 주소를 비워 둔다. canonical도 두지 않는다. 도메인이 정해지면 빌드에 `VITE_SITE_ORIGIN=https://호스트`를 준다.
+- 공유 미리보기의 글자 이미지는 `public/og/text.png`다. 카드 사진이 아니다. 한국판 카드 이미지가 없거나 일본판 주소면 이 글자 이미지를 쓴다. 주소는 `https://ce-dric.github.io/ptcg101/og/text.png`다.
+- 저장소의 `public/robots.txt`와 `public/sitemap.xml`은 절대 주소를 비워 둔다. canonical도 두지 않는다. Pages 빌드는 `VITE_SITE_ORIGIN=https://ce-dric.github.io`를 주고, 사이트맵 경로는 `/ptcg101/`을 붙인다.
 - 검색 라벨, 이미지 대체 텍스트, 복사 버튼 이름, 키보드 이동, 포커스, 글자 대비는 `docs/a11y.md`에 적는다.
 
 ```bash

@@ -1,12 +1,12 @@
 import { Link } from "react-router-dom";
 import DocumentMeta from "../DocumentMeta";
 import { ERROR_REPORT_URL, PHOTO_REPORT_URL } from "../notice";
-import type { PageMeta } from "../seo";
+import { SHARE_IMAGE_URL, type PageMeta } from "../seo";
 
 const meta: PageMeta = {
   title: "제보 안내 | 포켓몬 카드 게임의 시작",
   description: "카드명, 장수, 덱 코드의 오류와 한국판 실물 사진 제보 방법을 안내합니다. 일본판 이미지는 받지 않습니다.",
-  image: "/og/text.png",
+  image: SHARE_IMAGE_URL,
   imageAlt: "한국판 카드 이미지는 준비 중입니다",
   jsonLd: {
     "@context": "https://schema.org",
