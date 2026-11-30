@@ -64,6 +64,26 @@ class TransformTests(unittest.TestCase):
         self.assertEqual(collector.category_for("MC-PSY"), "energy")
         self.assertEqual(collector.category_for("MC-FIR-Alumi"), "energy")
         self.assertIsNone(collector.category_for("MC-639"))
+        self.assertTrue(
+            collector._category_is_confirmed(
+                {"card_id": "MC-562", "category": "포켓몬", "name_ko": "해피너스 ex"}
+            )
+        )
+        self.assertFalse(
+            collector._category_is_confirmed(
+                {"card_id": "MC-639", "category": "트레이너스", "name_ko": None}
+            )
+        )
+        self.assertTrue(
+            collector._category_is_confirmed(
+                {"card_id": "MC-639", "category": None, "name_ko": None}
+            )
+        )
+        self.assertFalse(
+            collector._category_is_confirmed(
+                {"card_id": "MC-PSY", "category": "에너지", "name_ko": "기본 초 에너지"}
+            )
+        )
 
     def test_feed_drops_images_codes_and_japanese_display_names(self) -> None:
         raw = [one_full_deck(f"{number:03d}") for number in range(1, 101)]

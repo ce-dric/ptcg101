@@ -74,6 +74,18 @@ class ParseTests(unittest.TestCase):
 
 
 class MatchTests(unittest.TestCase):
+    def test_kind_maps_tools_to_trainers_and_refuses_unknown(self) -> None:
+        self.assertEqual(matcher.category_from_kind("카드 종류 : 기본 포켓몬"), "포켓몬")
+        self.assertEqual(
+            matcher.category_from_kind("카드 종류 : 1진화 포켓몬 | 포켓몬 ex"),
+            "포켓몬",
+        )
+        self.assertEqual(matcher.category_from_kind("카드 종류 : 포켓몬의 도구"), "트레이너스")
+        self.assertEqual(matcher.category_from_kind("카드 종류 : 아이템 | 고대"), "트레이너스")
+        self.assertEqual(matcher.category_from_kind("카드 종류 : 특수 에너지"), "에너지")
+        with self.assertRaises(ValueError):
+            matcher.category_from_kind("카드 종류 : 알 수 없음")
+
     def test_accepts_same_number_and_illustrator(self) -> None:
         parsed = kr.parse_detail_html(BLISSEY_HTML)
         self.assertTrue(
@@ -106,7 +118,9 @@ class MatchTests(unittest.TestCase):
         updated = matcher.apply_match(card, parsed, accept=False)
         self.assertIsNone(updated["name_ko"])
         self.assertIsNone(updated["image_url"])
+        self.assertIsNone(updated["category"])
         self.assertNotIn("에너지 리사이클", json.dumps(updated, ensure_ascii=False))
+        self.assertNotIn("트레이너스", json.dumps(updated, ensure_ascii=False))
         self.assertEqual(matcher.display_name(updated), "준비 중")
         self.assertIsNone(matcher.display_image(updated))
 
@@ -215,9 +229,12 @@ class NumberedObservationTests(unittest.TestCase):
         by_id = {card["card_id"]: card for card in updated}
         self.assertEqual(accepted, ["MC-562", "MC-562-Alumi"])
         self.assertEqual(by_id["MC-562"]["name_ko"], "해피너스 ex")
+        self.assertEqual(by_id["MC-562"]["category"], "포켓몬")
         self.assertIsNone(by_id["MC-562"]["image_url"])
         self.assertEqual(by_id["MC-562-Alumi"]["name_ko"], "해피너스 ex")
+        self.assertEqual(by_id["MC-562-Alumi"]["category"], "포켓몬")
         self.assertIsNone(by_id["MC-651"]["name_ko"])
+        self.assertIsNone(by_id["MC-651"]["category"])
         self.assertIsNone(by_id["MC-651"]["image_source"])
 
     def test_two_illustrators_for_one_number_are_not_used(self) -> None:
@@ -231,7 +248,8 @@ class NumberedObservationTests(unittest.TestCase):
                 "card_id": "MC-562",
                 "collection_no": "562/742",
                 "name_ko": "해피너스 ex",
-                "name_ja": "ハピナスex",
+                "name_ja": "ハピ너스ex",
+                "category": "포켓몬",
                 "image_url": None,
                 "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
                 "image_permission": "pending",
@@ -245,6 +263,7 @@ class NumberedObservationTests(unittest.TestCase):
         self.assertEqual(reasons["ambiguous"], 1)
         self.assertEqual(accepted, [])
         self.assertIsNone(updated[0]["name_ko"])
+        self.assertIsNone(updated[0]["category"])
         self.assertIsNone(updated[0]["image_source"])
 
     def test_basic_energy_uses_face_mark_and_skips_alumi(self) -> None:
@@ -263,10 +282,12 @@ class NumberedObservationTests(unittest.TestCase):
         ]
         updated = matcher.apply_basic_energies(cards)
         self.assertEqual(updated[0]["name_ko"], "기본 풀 에너지")
+        self.assertEqual(updated[0]["category"], "energy")
         self.assertIsNone(updated[0]["collection_no"])
         self.assertIsNone(updated[0]["image_url"])
         self.assertIn("BS2026001767", updated[0]["image_source"])
         self.assertIsNone(updated[1]["name_ko"])
+        self.assertEqual(updated[1]["category"], "energy")
         self.assertIsNone(updated[1]["image_source"])
 
     def test_featured_names_wait_until_every_main_card_is_named(self) -> None:
@@ -304,8 +325,23 @@ class DatasetTests(unittest.TestCase):
         self.assertIsNone(by_id["MC-PSY"]["collection_no"])
         self.assertIsNone(by_id["MC-PSY"]["image_url"])
         self.assertIsNone(by_id["MC-651"]["name_ko"])
+        self.assertIsNone(by_id["MC-651"]["category"])
         self.assertIsNone(by_id["MC-651"]["image_url"])
         self.assertIsNone(by_id["MC-651"]["image_source"])
+        self.assertEqual(by_id["MC-562"]["category"], "포켓몬")
+        self.assertEqual(by_id["MC-PSY"]["category"], "energy")
+        self.assertEqual(by_id["MC-GRA-Alumi"]["category"], "energy")
+        self.assertIsNone(by_id["MC-GRA-Alumi"]["name_ko"])
+        for number in range(736, 743):
+            special = by_id[f"MC-{number}"]
+            self.assertIsNone(special["name_ko"], special["card_id"])
+            self.assertIsNone(special["category"], special["card_id"])
+        korean = {"포켓몬", "트레이너스", "에너지"}
+        for card in cards:
+            if card["name_ko"] and card["collection_no"]:
+                self.assertIn(card["category"], korean, card["card_id"])
+            elif card["collection_no"]:
+                self.assertIsNone(card["category"], card["card_id"])
         self.assertEqual(matcher.display_name(by_id["MC-651"]), "준비 중")
         for card_id in (
             "MC-662",

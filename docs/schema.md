@@ -31,7 +31,7 @@
 | `collection_no_basis` | `face`, `id-rule`, `none` | `face`는 카드면에서 읽은 번호. `id-rule`은 카드 ID 숫자와 분모 742 규칙이라 카드면 확인이 아니다. `none`은 기본 에너지처럼 번호가 없는 카드 |
 | `name_ko` | 문자열 또는 `null` | 화면에 쓰는 한국어 카드명 |
 | `name_ja` | 문자열 또는 `null` | 내부 매핑 키. 화면에 표시하지 않는다 |
-| `category` | `포켓몬`, `트레이너스`, `에너지`, `energy`, `null` | 공식 피드에 분류가 없다. 기본 에너지만 `energy`이고, 나머지는 확인 전 `null` |
+| `category` | `포켓몬`, `트레이너스`, `에너지`, `energy`, `null` | 한국 카드 DB에서 같은 카드로 확인한 분류. 기본 에너지는 `energy`. 확인 전은 `null`이며 실패가 아니다 |
 | `image_url` | URL 또는 `null` | 한국판 이미지. 일본판 호스트는 거부 |
 | `image_source` | 문자열 또는 `null` | 출처 설명 또는 출처 URL |
 | `image_permission` | `pending`, `official`, `granted`, `denied` | 기본값은 `pending` |
