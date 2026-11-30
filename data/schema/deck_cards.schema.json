@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "deck_cards.json",
+  "type": "array",
+  "items": {
+    "$defs": {
+      "DeckCardLine": {
+        "additionalProperties": false,
+        "properties": {
+          "card_id": {
+            "description": "카드 식별자. 예: MC-562, MC-085-Alumi, MC-PSY.",
+            "pattern": "^MC-(?:[0-9]{3}|[A-Z]{3})(?:-[A-Za-z0-9]+)?$",
+            "title": "Card Id",
+            "type": "string"
+          },
+          "quantity": {
+            "maximum": 60,
+            "minimum": 1,
+            "title": "Quantity",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "card_id",
+          "quantity"
+        ],
+        "title": "DeckCardLine",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "description": "deck_cards.json 의 한 덱. 평탄한 행이 아니라 카드 배열을 가진다.",
+    "properties": {
+      "deck_no": {
+        "description": "3자리 덱 번호. 예: 019",
+        "pattern": "^(00[1-9]|0[1-9][0-9]|100|101)$",
+        "title": "Deck No",
+        "type": "string"
+      },
+      "cards": {
+        "items": {
+          "$ref": "#/$defs/DeckCardLine"
+        },
+        "title": "Cards",
+        "type": "array"
+      }
+    },
+    "required": [
+      "deck_no",
+      "cards"
+    ],
+    "title": "DeckCards",
+    "type": "object"
+  }
+}

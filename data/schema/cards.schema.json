@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cards.json",
+  "type": "array",
+  "items": {
+    "$defs": {
+      "CardCategory": {
+        "description": "화면 분류는 한국어다. energy는 기본 에너지로 확인된 수집값이다.",
+        "enum": [
+          "포켓몬",
+          "트레이너스",
+          "에너지",
+          "energy"
+        ],
+        "title": "CardCategory",
+        "type": "string"
+      },
+      "ImagePermission": {
+        "description": "이미지 이용 상태. 확인 전에는 pending 이며 URL 을 두지 않는다.",
+        "enum": [
+          "pending",
+          "official",
+          "granted",
+          "denied"
+        ],
+        "title": "ImagePermission",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "card_id": {
+        "description": "카드 식별자. 예: MC-562, MC-085-Alumi, MC-PSY.",
+        "pattern": "^MC-(?:[0-9]{3}|[A-Z]{3})(?:-[A-Za-z0-9]+)?$",
+        "title": "Card Id",
+        "type": "string"
+      },
+      "collection_no": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "컬렉션 번호. 예: 562/742. 기본 에너지는 null.",
+        "title": "Collection No"
+      },
+      "name_ko": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "화면에 쓰는 한국어 카드명.",
+        "title": "Name Ko"
+      },
+      "name_ja": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "내부 매핑 키. 화면에 표시하지 않는다.",
+        "title": "Name Ja"
+      },
+      "category": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/CardCategory"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "포켓몬, 트레이너스, 에너지. 기본 에너지만 energy로 둔다. 미확인은 null."
+      },
+      "image_url": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "한국판 이미지 URL. 없거나 일본판이면 null이고 화면은 준비 중이다.",
+        "title": "Image Url"
+      },
+      "image_source": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "이미지 출처. 파일은 저장하지 않는다.",
+        "title": "Image Source"
+      },
+      "image_permission": {
+        "$ref": "#/$defs/ImagePermission",
+        "default": "pending"
+      }
+    },
+    "required": [
+      "card_id"
+    ],
+    "title": "Card",
+    "type": "object"
+  }
+}
