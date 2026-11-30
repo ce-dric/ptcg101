@@ -8,6 +8,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -140,18 +141,7 @@ def same_card(
 
 def same_basic_psychic_energy(kr_card: dict) -> bool:
     """기본 초 에너지는 분수 번호가 없고 카드면에 PSY가 있다."""
-    if kr_card.get("collection_no") != "PSY":
-        return False
-    if kr_card.get("name_ko") != BASIC_PSYCHIC_NAME:
-        return False
-    if "기본 에너지" not in (kr_card.get("kind") or ""):
-        return False
-    if kr.SET_NAME not in (kr_card.get("goods") or ""):
-        return False
-    if kr_card.get("illustrator"):
-        return False
-    image = kr_card.get("image_url") or ""
-    return image.startswith(kr.ORIGIN + "/") and "pokemon-card.com" not in image
+    return same_basic_energy(kr_card, "PSY", BASIC_PSYCHIC_NAME)
 
 
 def is_korean_image_url(url: str | None) -> bool:
@@ -261,6 +251,47 @@ def _image_for(card_num: str, collection_no: str) -> str:
     )
 
 
+CONFIRMED_BASIC_ENERGIES = (
+    ("MC-GRA", "GRA", "기본 풀 에너지", "BS2026001767", "MC_767.webp"),
+    ("MC-FIR", "FIR", "기본 불꽃 에너지", "BS2026001768", "MC_768.webp"),
+    ("MC-WAT", "WAT", "기본 물 에너지", "BS2026001769", "MC_769.webp"),
+    ("MC-LIG", "LIG", "기본 번개 에너지", "BS2026001770", "MC_770.webp"),
+    ("MC-PSY", "PSY", "기본 초 에너지", "BS2026001771", "MC_771.webp"),
+    ("MC-FIG", "FIG", "기본 격투 에너지", "BS2026001772", "MC_772.webp"),
+    ("MC-DAR", "DAR", "기본 악 에너지", "BS2026001773", "MC_773.webp"),
+    ("MC-MET", "MET", "기본 강철 에너지", "BS2026001774", "MC_774.webp"),
+)
+
+
+def apply_basic_energies(cards: list[dict]) -> list[dict]:
+    """카드면 기호가 맞은 기본 에너지만 채운다. Alumi 가공은 비워 둔다."""
+    by_id = {row[0]: row for row in CONFIRMED_BASIC_ENERGIES}
+    updated: list[dict] = []
+    for card in cards:
+        spec = by_id.get(card["card_id"])
+        if spec is None:
+            updated.append(card)
+            continue
+        _card_id, mark, name, card_num, image_name = spec
+        parsed = {
+            "name_ko": name,
+            "collection_no": mark,
+            "illustrator": None,
+            "kind": "카드 종류 : 기본 에너지",
+            "goods": f"MEGA 「{kr.SET_NAME}」",
+            "image_url": (
+                kr.ORIGIN
+                + "/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MC/"
+                + image_name
+                + "?w=512"
+            ),
+        }
+        if not same_basic_energy(parsed, mark, name):
+            raise ValueError(f"{card['card_id']} 기본 에너지 기록이 규칙과 맞지 않는다.")
+        updated.append(apply_match(card, parsed, accept=True, page_url=kr.page_url(card_num)))
+    return updated
+
+
 def apply_verified_energy(cards: list[dict]) -> list[dict]:
     """MC-PSY만 한국 기본 초 에너지로 채운다. 컬렉션 번호는 비워 둔다."""
     parsed = {
@@ -300,6 +331,106 @@ def featured_pokemon_019() -> list[str]:
     return list(FEATURED_019)
 
 
+def jp_identity(rows: list[dict]) -> tuple[str, str] | None:
+    """한 컬렉션 번호에 이름과 일러스트가 하나씩일 때만 그 카드를 쓴다."""
+    names = {row.get("name") for row in rows if row.get("name")}
+    illustrators = {row.get("illustrator") for row in rows if row.get("illustrator")}
+    if len(names) != 1 or len(illustrators) != 1:
+        return None
+    return next(iter(names)), next(iter(illustrators))
+
+
+def clear_korean(card: dict) -> dict:
+    updated = dict(card)
+    updated["name_ko"] = None
+    updated["image_url"] = None
+    updated["image_source"] = None
+    updated["image_permission"] = "pending"
+    return updated
+
+
+def apply_numbered_observations(
+    cards: list[dict],
+    jp_records: list[dict],
+    kr_by_number: dict,
+) -> tuple[list[dict], list[str]]:
+    """번호가 있는 카드만 대조한다. 기본 에너지는 건드리지 않는다.
+
+    맞는 카드는 한국어 이름과 한국 상세 주소만 남긴다. 나머지는 비운다.
+    """
+    grouped: dict[str, list[dict]] = {}
+    for row in jp_records:
+        number = row.get("collection_no")
+        if number:
+            grouped.setdefault(number, []).append(row)
+    updated: list[dict] = []
+    accepted: list[str] = []
+    reasons = {"accepted": 0, "ambiguous": 0, "name": 0, "missing": 0, "different": 0}
+    for card in cards:
+        number = card.get("collection_no")
+        if not number:
+            updated.append(card)
+            continue
+        identity = jp_identity(grouped.get(number, []))
+        kr_row = kr_by_number.get(number) if isinstance(kr_by_number, dict) else None
+        parsed = kr_row.get("parsed") if isinstance(kr_row, dict) else None
+        page_num = kr_row.get("card_num") if isinstance(kr_row, dict) else None
+        if identity is None:
+            updated.append(clear_korean(card))
+            reasons["ambiguous"] += 1
+            continue
+        if card.get("name_ja") != identity[0]:
+            updated.append(clear_korean(card))
+            reasons["name"] += 1
+            continue
+        if not parsed or not page_num:
+            updated.append(clear_korean(card))
+            reasons["missing"] += 1
+            continue
+        _jp_name, illustrator = identity
+        if not same_card(
+            jp_collection_no=number,
+            jp_illustrator=illustrator,
+            kr_card=parsed,
+        ):
+            updated.append(clear_korean(card))
+            reasons["different"] += 1
+            continue
+        updated.append(apply_match(card, parsed, accept=True, page_url=kr.page_url(page_num)))
+        accepted.append(card["card_id"])
+        reasons["accepted"] += 1
+    return updated, accepted, reasons
+
+
+def featured_names(main_card_ids: list[str], cards_by_id: dict[str, dict]) -> list[str]:
+    """대표 카드가 모두 한국어 이름을 가질 때만 그 이름을 순서대로 돌려준다."""
+    names: list[str] = []
+    for card_id in main_card_ids:
+        card = cards_by_id.get(card_id) or {}
+        name = card.get("name_ko")
+        if not name:
+            return []
+        if name not in names:
+            names.append(name)
+    return names
+
+
+def same_basic_energy(kr_card: dict, mark: str, name: str) -> bool:
+    """기본 에너지는 분수 번호 대신 카드면의 기호로 맞춘다."""
+    if kr_card.get("collection_no") != mark:
+        return False
+    if kr_card.get("name_ko") != name:
+        return False
+    if "기본 에너지" not in (kr_card.get("kind") or ""):
+        return False
+    if kr.SET_NAME not in (kr_card.get("goods") or ""):
+        return False
+    if kr_card.get("illustrator"):
+        return False
+    image = kr_card.get("image_url") or ""
+    return image.startswith(kr.ORIGIN + "/") and "pokemon-card.com" not in image
+
+
 def load_json(path: Path) -> object:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -311,8 +442,77 @@ def dump_json(path: Path, payload: object) -> None:
     )
 
 
-def main() -> None:
+UNMAPPED_GUIDE_SENTENCE = "한국판 카드명과 기술명은 아직 없어 카드 ID로 적고 미매핑으로 표시한다."
+MAPPED_GUIDE_SENTENCE = "확인된 한국판 카드명만 적고, 나머지 카드와 기술명은 미매핑이다."
+
+
+def refresh_guide_names(root: Path, cards_by_id: dict[str, dict]) -> int:
+    """운영 초안 표의 카드명을 확인된 한국어 이름으로 바꾼다."""
+    changed = 0
+    guide_dir = root / "data" / "guides"
+    for path in sorted(guide_dir.glob("[0-9][0-9][0-9].md")):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        has_name = False
+        new_lines: list[str] = []
+        dirty = False
+        for line in lines:
+            if line.startswith("| MC-"):
+                cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+                card = cards_by_id.get(cells[0])
+                if card and card.get("name_ko"):
+                    has_name = True
+                    if cells[3] != card["name_ko"]:
+                        cells[3] = card["name_ko"]
+                        line = "| " + " | ".join(cells) + " |"
+                        dirty = True
+            new_lines.append(line)
+        text = "\n".join(new_lines) + "\n"
+        if has_name and UNMAPPED_GUIDE_SENTENCE in text:
+            text = text.replace(UNMAPPED_GUIDE_SENTENCE, MAPPED_GUIDE_SENTENCE)
+            dirty = True
+        if dirty:
+            path.write_text(text, encoding="utf-8")
+            changed += 1
+    return changed
+
+
+def apply_observation_files(root: Path, jp_path: Path, kr_path: Path) -> dict[str, int]:
+    _updated, _accepted, reasons = apply_numbered_observations(
+        load_json(root / "data" / "cards.json"),
+        load_json(jp_path),
+        load_json(kr_path),
+    )
+    cards = apply_basic_energies(_updated)
+    decks = load_json(root / "data" / "decks.json")
+    meta = load_json(root / "data" / "jp" / "deck_meta.json")
+    cards_by_id = {card["card_id"]: card for card in cards}
+    meta_by_no = {row["deck_no"]: row for row in meta["decks"]}
+    for deck in decks:
+        row = meta_by_no.get(deck["deck_no"])
+        if row is None:
+            continue
+        deck["featured_pokemon"] = featured_names(row["main_card_ids"], cards_by_id)
+        deck["kr_deck_code"] = None
+        deck["verification_status"] = "pending"
+    dump_json(root / "data" / "cards.json", cards)
+    dump_json(root / "data" / "decks.json", decks)
+    reasons["guides"] = refresh_guide_names(root, cards_by_id)
+    reasons["named"] = sum(card["name_ko"] is not None for card in cards)
+    return reasons
+
+
+def main(argv: list[str] | None = None) -> None:
     root = Path(__file__).resolve().parents[1]
+    parser = argparse.ArgumentParser(description="한국 카드 이름과 상세 페이지를 대조합니다.")
+    parser.add_argument("--jp", type=Path, help="일본 공식 상세 파싱 JSON")
+    parser.add_argument("--kr", type=Path, help="한국 공식 상세 파싱 JSON")
+    args = parser.parse_args(argv)
+    if args.jp or args.kr:
+        if not args.jp or not args.kr:
+            raise SystemExit("일본 기록과 한국 기록을 같이 지정해야 합니다.")
+        reasons = apply_observation_files(root, args.jp, args.kr)
+        print(reasons)
+        return
     cards_path = root / "data" / "cards.json"
     decks_path = root / "data" / "decks.json"
     cards = apply_deck_019(load_json(cards_path))

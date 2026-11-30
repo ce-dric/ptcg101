@@ -26,12 +26,17 @@ def test_committed_dataset_loads() -> None:
     assert all(deck.verification_status.value == "pending" for deck in dataset.decks)
     assert all(deck.kr_deck_code is None for deck in dataset.decks)
     named = [card for card in dataset.cards if card.name_ko is not None]
-    featured = [deck for deck in dataset.decks if deck.featured_pokemon]
-    assert [deck.deck_no for deck in featured] == ["019"]
-    assert featured[0].featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
-    assert len(named) == 16
+    deck_019 = next(deck for deck in dataset.decks if deck.deck_no == "019")
+    assert len(named) == 780
+    assert all(deck.featured_pokemon for deck in dataset.decks)
+    assert deck_019.featured_pokemon == ["우렁찬꼬리 ex", "해피너스 ex"]
     assert all(card.image_url is None for card in dataset.cards)
     assert all(card.image_permission.value == "pending" for card in dataset.cards)
+    assert all(
+        card.image_source
+        and card.image_source.startswith("https://pokemoncard.co.kr/cards/detail/")
+        for card in named
+    )
     assert any(
         card.category is not None and card.category.value == "energy" for card in dataset.cards
     )

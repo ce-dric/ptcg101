@@ -167,6 +167,121 @@ class MatchTests(unittest.TestCase):
         self.assertNotIn("ハピナス", json.dumps(public, ensure_ascii=False))
 
 
+class NumberedObservationTests(unittest.TestCase):
+    def test_accepts_one_illustrator_and_rejects_a_different_one(self) -> None:
+        parsed = kr.parse_detail_html(BLISSEY_HTML)
+        jp_records = [
+            {"name": "ハピナスex", "collection_no": "562/742", "illustrator": "Iwamoto05"}
+        ]
+        kr_by_number = {
+            "562/742": {"card_num": "BS2026001562", "parsed": parsed},
+            "651/742": {"card_num": "BS2026001651", "parsed": kr.parse_detail_html(RECYCLER_HTML)},
+        }
+        cards = [
+            {
+                "card_id": "MC-562",
+                "collection_no": "562/742",
+                "name_ko": None,
+                "name_ja": "ハピナスex",
+                "category": None,
+                "image_url": None,
+                "image_source": None,
+                "image_permission": "pending",
+            },
+            {
+                "card_id": "MC-562-Alumi",
+                "collection_no": "562/742",
+                "name_ko": None,
+                "name_ja": "ハピナスex",
+                "category": None,
+                "image_url": None,
+                "image_source": None,
+                "image_permission": "pending",
+            },
+            {
+                "card_id": "MC-651",
+                "collection_no": "651/742",
+                "name_ko": None,
+                "name_ja": "ハイパーボール",
+                "category": None,
+                "image_url": None,
+                "image_source": None,
+                "image_permission": "pending",
+            },
+        ]
+        updated, accepted, _reasons = matcher.apply_numbered_observations(
+            cards, jp_records, kr_by_number
+        )
+        by_id = {card["card_id"]: card for card in updated}
+        self.assertEqual(accepted, ["MC-562", "MC-562-Alumi"])
+        self.assertEqual(by_id["MC-562"]["name_ko"], "해피너스 ex")
+        self.assertIsNone(by_id["MC-562"]["image_url"])
+        self.assertEqual(by_id["MC-562-Alumi"]["name_ko"], "해피너스 ex")
+        self.assertIsNone(by_id["MC-651"]["name_ko"])
+        self.assertIsNone(by_id["MC-651"]["image_source"])
+
+    def test_two_illustrators_for_one_number_are_not_used(self) -> None:
+        parsed = kr.parse_detail_html(BLISSEY_HTML)
+        jp_records = [
+            {"name": "ハピナスex", "collection_no": "562/742", "illustrator": "Iwamoto05"},
+            {"name": "ハピナスex", "collection_no": "562/742", "illustrator": "Other"},
+        ]
+        cards = [
+            {
+                "card_id": "MC-562",
+                "collection_no": "562/742",
+                "name_ko": "해피너스 ex",
+                "name_ja": "ハピナスex",
+                "image_url": None,
+                "image_source": "https://pokemoncard.co.kr/cards/detail/BS2026001562",
+                "image_permission": "pending",
+            }
+        ]
+        updated, accepted, reasons = matcher.apply_numbered_observations(
+            cards,
+            jp_records,
+            {"562/742": {"card_num": "BS2026001562", "parsed": parsed}},
+        )
+        self.assertEqual(reasons["ambiguous"], 1)
+        self.assertEqual(accepted, [])
+        self.assertIsNone(updated[0]["name_ko"])
+        self.assertIsNone(updated[0]["image_source"])
+
+    def test_basic_energy_uses_face_mark_and_skips_alumi(self) -> None:
+        blank = {
+            "collection_no": None,
+            "name_ko": None,
+            "name_ja": "基本【草】エネルギー",
+            "category": "energy",
+            "image_url": None,
+            "image_source": None,
+            "image_permission": "pending",
+        }
+        cards = [
+            {"card_id": "MC-GRA", **blank},
+            {"card_id": "MC-GRA-Alumi", **blank},
+        ]
+        updated = matcher.apply_basic_energies(cards)
+        self.assertEqual(updated[0]["name_ko"], "기본 풀 에너지")
+        self.assertIsNone(updated[0]["collection_no"])
+        self.assertIsNone(updated[0]["image_url"])
+        self.assertIn("BS2026001767", updated[0]["image_source"])
+        self.assertIsNone(updated[1]["name_ko"])
+        self.assertIsNone(updated[1]["image_source"])
+
+    def test_featured_names_wait_until_every_main_card_is_named(self) -> None:
+        cards = {
+            "MC-353": {"name_ko": "우렁찬꼬리 ex"},
+            "MC-562": {"name_ko": None},
+        }
+        self.assertEqual(matcher.featured_names(["MC-353", "MC-562"], cards), [])
+        cards["MC-562"] = {"name_ko": "해피너스 ex"}
+        self.assertEqual(
+            matcher.featured_names(["MC-353", "MC-562"], cards),
+            ["우렁찬꼬리 ex", "해피너스 ex"],
+        )
+
+
 class DatasetTests(unittest.TestCase):
     def test_deck_019_korean_names_and_no_japanese_images(self) -> None:
         cards = json.loads((ROOT / "data" / "cards.json").read_text(encoding="utf-8"))
