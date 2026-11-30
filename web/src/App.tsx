@@ -1,4 +1,5 @@
 import { Route, Routes } from "react-router-dom";
+import ComparePage from "./pages/ComparePage";
 import DeckListPage from "./pages/DeckListPage";
 import DeckPage from "./pages/DeckPage";
 import SiteFooter from "./SiteFooter";
@@ -10,6 +11,7 @@ export default function App() {
       <SiteHeader />
       <Routes>
         <Route path="/" element={<DeckListPage />} />
+        <Route path="/compare" element={<ComparePage />} />
         <Route path="/deck/:deckNo" element={<DeckPage />} />
       </Routes>
       <SiteFooter />

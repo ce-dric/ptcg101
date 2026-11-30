@@ -85,6 +85,11 @@ export default function DeckListPage() {
       <p className="mt-2 text-sm text-ink/70">
         MEGA 스타트 덱 100 배틀컬렉션 No.001~101. 대표 포켓몬 이름이 없으면 준비 중으로 둡니다.
       </p>
+      <p className="mt-2 text-sm">
+        <Link to="/compare" className="underline">
+          두 덱 비교
+        </Link>
+      </p>
 
       <form className="mt-5" role="search" onSubmit={(event) => event.preventDefault()}>
         <label htmlFor="deck-query" className="block text-sm font-bold">
